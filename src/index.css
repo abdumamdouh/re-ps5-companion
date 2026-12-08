@@ -279,3 +279,6 @@ table.cmp { width: 100%; border-collapse: collapse; font-size: .88rem; }
 select, .input, .chip, .seg, .btn-ghost { border-color: #5c5c68; } /* 1.4.11 non-text contrast >= 3:1 */
 .top .btn-sm { min-width: 36px; justify-content: center; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+.clamp { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.plan .facts { grid-template-columns: 1fr 1fr; }
+.plan .fact { padding: 8px 10px; }

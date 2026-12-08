@@ -34,7 +34,7 @@ export function candidates(gameId, s) {
     if (!o.gameIds?.includes(gameId) || o.priceEGP == null) continue
     if (/sold out/i.test(o.availability ?? '')) continue
     const store = stores.stores.find((x) => x.id === o.storeId)
-    out.push({ src: store?.name ?? o.storeId, label: o.product, edition: o.edition, egp: o.priceEGP, kind: o.kind, url: o.url,
+    out.push({ src: store?.name ?? o.storeId, label: o.product, edition: o.edition, egp: o.priceEGP, max: o.priceMaxEGP, kind: o.kind, url: o.url,
       dlc: o.dlc, bundle: o.gameIds.length > 1 ? o.gameIds : null, verified: o.verified, offer: o })
   }
   for (const p of psplus.storePrices) {
@@ -107,7 +107,7 @@ export function plan(state, strategy) {
   const remainingRows = rows.filter((r) => !isDone(state, r.g.id))
   const remaining = remainingRows.reduce((a, r) => a + (r.egp ?? 0), 0) + applied.filter((b) => b.contents.some((id) => !isDone(state, id))).reduce((a, b) => a + b.egp, 0)
   const hours = rows.reduce((a, r) => a + (r.g.hltb?.main ?? (r.g.hltb?.dlc?.[0]?.hours ?? 0)), 0)
-  const tierCost = psplus.tiers?.[s.region]?.[s.tier] ?? null
+  const tierCost = tierPrice(s.region, s.tier)
   return {
     rows, applied, total, remaining, individual, savings: individual - total, hours,
     perGame: rows.filter((r) => r.status === 'buy' || r.status === 'bundle').length ? Math.round(total / rows.filter((r) => r.status === 'buy' || r.status === 'bundle').length) : 0,
@@ -115,6 +115,14 @@ export function plan(state, strategy) {
     free: rows.filter((r) => r.status === 'psplus' || r.status === 'owned' || r.status === 'included'),
     unverified: rows.filter((r) => r.status === 'unverified'), tierCost,
   }
+}
+
+// PS Plus tier price for a region, e.g. "USD 16.99/mo · 134.99/yr" (null when unverified)
+export function tierPrice(region, tier) {
+  const r = psplus.tiers?.[region]
+  const t = r?.[tier?.toLowerCase()]
+  if (!t) return null
+  return [t.m1 && `${r.currency} ${t.m1}/mo`, t.m12 && `${t.m12}/yr`].filter(Boolean).join(' · ') || null
 }
 
 export const fmtEgp = (n) => (n == null ? 'Unverified' : `EGP ${Math.round(n).toLocaleString('en-US')}`)

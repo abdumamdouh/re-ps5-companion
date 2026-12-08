@@ -1,0 +1,2774 @@
+{
+  "verified": "2026-12-08",
+  "notes": "Catalog status for \"current/none\" comes from the live PS Store concept pages (signed-out) fetched 2026-12-08: a game in the Extra catalog shows an UPSELL_PS_PLUS_GAME_CATALOG button. Premium-only cloud streaming and Classics cannot be confirmed signed-out. The December 2026 Extra/Premium wave is announced 2026-12-09 (after this check). Egypt has no own PS Store region; Egyptian buyers use other regions or shared accounts (see stores.json).",
+  "tiers": {
+    "US": {
+      "currency": "USD",
+      "essential": {
+        "m1": 10.99,
+        "m3": 27.99,
+        "m12": 79.99
+      },
+      "extra": {
+        "m1": 16.99,
+        "m3": 43.99,
+        "m12": 134.99
+      },
+      "premium": {
+        "m1": 19.99,
+        "m3": 54.99,
+        "m12": 159.99
+      },
+      "status": "reported",
+      "notes": "1- and 3-month prices rose on 2026-05-20 (new subscribers). 12-month prices reported unchanged. From press reports, not read from the PS Store itself.",
+      "sources": [
+        "https://psprices.com/news/ps-plus-price-increase-2026/",
+        "https://www.tweaktown.com/news/111740/ps-plus-premium-and-extra-also-got-price-increases-not-just-essential-tier/index.html",
+        "https://tech-insider.org/ie/ps-plus-essential-vs-extra-vs-premium-2026/"
+      ]
+    },
+    "UK": {
+      "currency": "GBP",
+      "essential": {
+        "m1": 7.99,
+        "m3": 21.99,
+        "m12": null
+      },
+      "extra": {
+        "m1": 11.99,
+        "m3": 34.99,
+        "m12": null
+      },
+      "premium": {
+        "m1": 14.99,
+        "m3": null,
+        "m12": null
+      },
+      "status": "reported",
+      "notes": "Post 2026-05-20 prices from press reports; 12-month and Premium 3-month prices unverified.",
+      "sources": [
+        "https://psprices.com/news/ps-plus-price-increase-2026/",
+        "https://www.pushsquare.com/news/2026/05/ps-plus-price-increases-also-hit-extra-premium-tiers-here-are-all-the-new-prices"
+      ]
+    },
+    "SA": {
+      "currency": "SAR",
+      "essential": null,
+      "extra": null,
+      "premium": null,
+      "status": "unverified",
+      "notes": "Prices load client-side on playstation.com; no reliable source found. Note SA store prices games in SAR."
+    },
+    "AE": {
+      "currency": "AED",
+      "essential": null,
+      "extra": null,
+      "premium": null,
+      "status": "unverified",
+      "notes": "Khaleej Times (May 2026) reported the hike but gave no AED figures and Sony did not comment on UAE pricing.",
+      "sources": [
+        "https://www.khaleejtimes.com/entertainment/gaming/playstation-plus-price-hike-from-may-20-what-it-means-for-uae-gamers"
+      ]
+    }
+  },
+  "entries": [
+    {
+      "verified": "2026-12-08",
+      "gameId": "re8",
+      "edition": "Resident Evil Village PS4 & PS5 (standard)",
+      "region": "US",
+      "tier": "Extra",
+      "status": "current",
+      "since": "2026-01-20",
+      "removal": null,
+      "notes": "Store page on 2026-12-08 shows \"Subscribe to PlayStation Plus Extra to access this game\" (Included). No removal announced yet; Capcom catalog deals have historically lasted ~12 months (RE7, RE2, RE3), so a Jan 2027 exit is possible but unconfirmed. Gold Edition DLC (Shadows of Rose) is NOT included.",
+      "source": "https://store.playstation.com/en-us/concept/235235",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/235235",
+        "https://wccftech.com/ps-plus-extra-premium-resident-evil-village-january-2026/"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re7",
+      "edition": "RESIDENT EVIL 7 biohazard",
+      "region": "US",
+      "tier": "Previously available",
+      "status": "previous",
+      "since": "2023-02-21",
+      "removal": "2024-02-20",
+      "notes": "Was in Extra/Premium Feb 2023-Feb 2024. Not in the catalog on 2026-12-08 (no PS Plus CTA on store page).",
+      "source": "https://store.playstation.com/en-us/concept/220037",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/220037",
+        "https://blog.playstation.com/2023/02/15/playstation-plus-game-catalog-lineup-for-february-horizon-forbidden-west-the-quarry-resident-evil-7-biohazard-and-more/",
+        "https://www.pushsquare.com/news/2024/01/ps-plus-extra-loses-another-10-ps4-games-next-month"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re2r",
+      "edition": "RESIDENT EVIL 2 (2019)",
+      "region": "US",
+      "tier": "Previously available",
+      "status": "previous",
+      "since": "2024-01",
+      "removal": "2025-01-14",
+      "notes": "Added in the January 2024 Game Catalog wave (exact day unverified), removed 14 Jan 2025. Not in the catalog on 2026-12-08 (no PS Plus CTA on store page).",
+      "source": "https://store.playstation.com/en-us/concept/229500",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/229500",
+        "https://blog.playstation.com/2024/01/10/playstation-plus-game-catalog-for-january-resident-evil-2-tiny-tinas-wonderlands-hardspace-shipbreaker-and-more/",
+        "https://www.pushsquare.com/news/2025/01/reminder-ps-plus-extra-premium-lose-these-11-great-games-in-a-week"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re2r",
+      "edition": "Resident Evil 2 (1998, PS1 original)",
+      "region": "US",
+      "tier": "Premium Classics",
+      "status": "unverified",
+      "since": "2025-08-19",
+      "removal": null,
+      "notes": "PS1 original added to PS Plus Premium Classics in Aug 2025 (no trophies). Current presence not re-checked on 2026-12-08; no removal report found. ",
+      "source": "https://www.pushsquare.com/news/2025/08/resident-evil-2-3-ps1-ports-disappoint-with-no-trophy-support-on-ps5-ps4"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re3r",
+      "edition": "RESIDENT EVIL 3 (2020)",
+      "region": "US",
+      "tier": "Previously available",
+      "status": "previous",
+      "since": "2024-03-19",
+      "removal": "2025-03-18",
+      "notes": "Extra/Premium Mar 2024-Mar 2025. Not in the catalog on 2026-12-08.",
+      "source": "https://store.playstation.com/en-us/concept/233069",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/233069",
+        "https://blog.playstation.com/2024/03/13/playstation-plus-game-catalog-for-march-nba-2k24-marvels-midnight-suns-resident-evil-3-mystic-pillars-remastered-and-more/",
+        "https://twistedvoxel.com/ps-plus-extra-premium-march-2025-losing-resident-evil-3/"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re3r",
+      "edition": "Resident Evil 3: Nemesis (1999, PS1 original)",
+      "region": "US",
+      "tier": "Premium Classics",
+      "status": "unverified",
+      "since": "2025-08-19",
+      "removal": null,
+      "notes": "PS1 original added to Premium Classics Aug 2025 (no trophies). Current presence not re-checked. ",
+      "source": "https://www.pushsquare.com/news/2025/08/resident-evil-2-3-ps1-ports-disappoint-with-no-trophy-support-on-ps5-ps4"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re1",
+      "edition": "Resident Evil Director's Cut (PS1 original)",
+      "region": "US",
+      "tier": "Premium Classics",
+      "status": "unverified",
+      "since": "2022-06",
+      "removal": null,
+      "notes": "Premium Classics title since the June 2022 PS Plus relaunch (US). Since Nov 2024 also sold separately. Current presence and non-US start dates unverified.",
+      "source": "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa",
+      "sources": [
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa",
+        "https://pushsquare.com/news/2024/11/capcoms-ps-plus-premium-games-available-now-without-subscription"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re1",
+      "edition": "Resident Evil (HD Remaster)",
+      "region": "US",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08 (Extra check only; Premium cloud streaming not checkable without sign-in).",
+      "source": "https://store.playstation.com/en-us/concept/232112"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re0",
+      "edition": "Resident Evil 0 (HD)",
+      "region": "US",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08.",
+      "source": "https://store.playstation.com/en-us/concept/232113",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/232113"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re4r",
+      "edition": "Resident Evil 4 (2023)",
+      "region": "US",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08. No report of RE4 (2023) ever joining the catalog was found.",
+      "source": "https://store.playstation.com/en-us/concept/10004473",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/10004473"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re9",
+      "edition": "Resident Evil Requiem",
+      "region": "US",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08. A free demo is on PS Store for everyone (no PS Plus needed) - this is not a PS Plus Game Trial.",
+      "source": "https://store.playstation.com/en-us/concept/10015533",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/10015533",
+        "https://www.playstationlifestyle.net/2026/05/27/resident-evil-requiem-free-ps5-game-trial/"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re4o",
+      "edition": "resident evil 4 (2005, PS4 HD)",
+      "region": "US",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. ",
+      "source": "https://store.playstation.com/en-us/concept/232114",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/232114",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re5",
+      "edition": "RESIDENT EVIL 5 (PS4)",
+      "region": "US",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. ",
+      "source": "https://store.playstation.com/en-us/concept/232115",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/232115",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re6",
+      "edition": "Resident Evil 6 (PS4)",
+      "region": "US",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. ",
+      "source": "https://store.playstation.com/en-us/concept/232116",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/232116",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "cv",
+      "edition": "Resident Evil Code: Veronica X (PS2 on PS4)",
+      "region": "US",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. ",
+      "source": "https://store.playstation.com/en-us/concept/232117",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/232117",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "rev1",
+      "edition": "RESIDENT EVIL REVELATIONS (PS4)",
+      "region": "US",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. ",
+      "source": "https://store.playstation.com/en-us/concept/232118",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/232118",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "rev2",
+      "edition": "Resident Evil Revelations 2 (PS4)",
+      "region": "US",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. ",
+      "source": "https://store.playstation.com/en-us/concept/232120",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/232120",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re4r-sw",
+      "edition": "Separate Ways (DLC)",
+      "region": "US",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "DLC is never part of the catalog. Buy separately or via the Gold Edition.",
+      "source": "https://store.playstation.com/en-us/concept/10004473"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re8-sor",
+      "edition": "Shadows of Rose (DLC)",
+      "region": "US",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "DLC is never part of the catalog. Buy separately or via the Gold Edition.",
+      "source": "https://store.playstation.com/en-us/concept/235235"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re8",
+      "edition": "Resident Evil Village PS4 & PS5 (standard)",
+      "region": "UK",
+      "tier": "Extra",
+      "status": "current",
+      "since": "2026-01-20",
+      "removal": null,
+      "notes": "Store page on 2026-12-08 shows \"Subscribe to PlayStation Plus Extra to access this game\" (Included). No removal announced yet; Capcom catalog deals have historically lasted ~12 months (RE7, RE2, RE3), so a Jan 2027 exit is possible but unconfirmed. Gold Edition DLC (Shadows of Rose) is NOT included.",
+      "source": "https://store.playstation.com/en-gb/concept/235235",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/235235",
+        "https://wccftech.com/ps-plus-extra-premium-resident-evil-village-january-2026/"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re7",
+      "edition": "RESIDENT EVIL 7 biohazard",
+      "region": "UK",
+      "tier": "Previously available",
+      "status": "previous",
+      "since": "2023-02-21",
+      "removal": "2024-02-20",
+      "notes": "Was in Extra/Premium Feb 2023-Feb 2024. Not in the catalog on 2026-12-08 (no PS Plus CTA on store page).",
+      "source": "https://store.playstation.com/en-gb/concept/220037",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/220037",
+        "https://blog.playstation.com/2023/02/15/playstation-plus-game-catalog-lineup-for-february-horizon-forbidden-west-the-quarry-resident-evil-7-biohazard-and-more/",
+        "https://www.pushsquare.com/news/2024/01/ps-plus-extra-loses-another-10-ps4-games-next-month"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re2r",
+      "edition": "RESIDENT EVIL 2 (2019)",
+      "region": "UK",
+      "tier": "Previously available",
+      "status": "previous",
+      "since": "2024-01",
+      "removal": "2025-01-14",
+      "notes": "Added in the January 2024 Game Catalog wave (exact day unverified), removed 14 Jan 2025. Not in the catalog on 2026-12-08 (no PS Plus CTA on store page).",
+      "source": "https://store.playstation.com/en-gb/concept/229500",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/229500",
+        "https://blog.playstation.com/2024/01/10/playstation-plus-game-catalog-for-january-resident-evil-2-tiny-tinas-wonderlands-hardspace-shipbreaker-and-more/",
+        "https://www.pushsquare.com/news/2025/01/reminder-ps-plus-extra-premium-lose-these-11-great-games-in-a-week"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re2r",
+      "edition": "Resident Evil 2 (1998, PS1 original)",
+      "region": "UK",
+      "tier": "Premium Classics",
+      "status": "unverified",
+      "since": "2025-08-19",
+      "removal": null,
+      "notes": "PS1 original added to PS Plus Premium Classics in Aug 2025 (no trophies). Current presence not re-checked on 2026-12-08; no removal report found. ",
+      "source": "https://www.pushsquare.com/news/2025/08/resident-evil-2-3-ps1-ports-disappoint-with-no-trophy-support-on-ps5-ps4"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re3r",
+      "edition": "RESIDENT EVIL 3 (2020)",
+      "region": "UK",
+      "tier": "Previously available",
+      "status": "previous",
+      "since": "2024-03-19",
+      "removal": "2025-03-18",
+      "notes": "Extra/Premium Mar 2024-Mar 2025. Not in the catalog on 2026-12-08.",
+      "source": "https://store.playstation.com/en-gb/concept/233069",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/233069",
+        "https://blog.playstation.com/2024/03/13/playstation-plus-game-catalog-for-march-nba-2k24-marvels-midnight-suns-resident-evil-3-mystic-pillars-remastered-and-more/",
+        "https://twistedvoxel.com/ps-plus-extra-premium-march-2025-losing-resident-evil-3/"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re3r",
+      "edition": "Resident Evil 3: Nemesis (1999, PS1 original)",
+      "region": "UK",
+      "tier": "Premium Classics",
+      "status": "unverified",
+      "since": "2025-08-19",
+      "removal": null,
+      "notes": "PS1 original added to Premium Classics Aug 2025 (no trophies). Current presence not re-checked. ",
+      "source": "https://www.pushsquare.com/news/2025/08/resident-evil-2-3-ps1-ports-disappoint-with-no-trophy-support-on-ps5-ps4"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re1",
+      "edition": "Resident Evil Director's Cut (PS1 original)",
+      "region": "UK",
+      "tier": "Premium Classics",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Premium Classics title since the June 2022 PS Plus relaunch (US). Since Nov 2024 also sold separately. Current presence and non-US start dates unverified.",
+      "source": "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa",
+      "sources": [
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa",
+        "https://pushsquare.com/news/2024/11/capcoms-ps-plus-premium-games-available-now-without-subscription"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re1",
+      "edition": "Resident Evil (HD Remaster)",
+      "region": "UK",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08 (Extra check only; Premium cloud streaming not checkable without sign-in).",
+      "source": "https://store.playstation.com/en-gb/concept/232112"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re0",
+      "edition": "Resident Evil 0 (HD)",
+      "region": "UK",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08.",
+      "source": "https://store.playstation.com/en-gb/concept/232113",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/232113"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re4r",
+      "edition": "Resident Evil 4 (2023)",
+      "region": "UK",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08. No report of RE4 (2023) ever joining the catalog was found.",
+      "source": "https://store.playstation.com/en-gb/concept/10004473",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/10004473"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re9",
+      "edition": "Resident Evil Requiem",
+      "region": "UK",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08. A free demo is on PS Store for everyone (no PS Plus needed) - this is not a PS Plus Game Trial.",
+      "source": "https://store.playstation.com/en-gb/concept/10015533",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/10015533",
+        "https://www.playstationlifestyle.net/2026/05/27/resident-evil-requiem-free-ps5-game-trial/"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re4o",
+      "edition": "resident evil 4 (2005, PS4 HD)",
+      "region": "UK",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. ",
+      "source": "https://store.playstation.com/en-gb/concept/232114",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/232114",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re5",
+      "edition": "RESIDENT EVIL 5 (PS4)",
+      "region": "UK",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. ",
+      "source": "https://store.playstation.com/en-gb/concept/232115",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/232115",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re6",
+      "edition": "Resident Evil 6 (PS4)",
+      "region": "UK",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. ",
+      "source": "https://store.playstation.com/en-gb/concept/232116",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/232116",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "cv",
+      "edition": "Resident Evil Code: Veronica X (PS2 on PS4)",
+      "region": "UK",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. ",
+      "source": "https://store.playstation.com/en-gb/concept/232117",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/232117",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "rev1",
+      "edition": "RESIDENT EVIL REVELATIONS (PS4)",
+      "region": "UK",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. ",
+      "source": "https://store.playstation.com/en-gb/concept/232118",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/232118",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "rev2",
+      "edition": "Resident Evil Revelations 2 (PS4)",
+      "region": "UK",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. ",
+      "source": "https://store.playstation.com/en-gb/concept/232120",
+      "sources": [
+        "https://store.playstation.com/en-gb/concept/232120",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re4r-sw",
+      "edition": "Separate Ways (DLC)",
+      "region": "UK",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "DLC is never part of the catalog. Buy separately or via the Gold Edition.",
+      "source": "https://store.playstation.com/en-gb/concept/10004473"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re8-sor",
+      "edition": "Shadows of Rose (DLC)",
+      "region": "UK",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "DLC is never part of the catalog. Buy separately or via the Gold Edition.",
+      "source": "https://store.playstation.com/en-gb/concept/235235"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re8",
+      "edition": "Resident Evil Village PS4 & PS5 (standard)",
+      "region": "SA",
+      "tier": "Extra",
+      "status": "current",
+      "since": "2026-01-20",
+      "removal": null,
+      "notes": "Store page on 2026-12-08 shows \"Subscribe to PlayStation Plus Extra to access this game\" (Included). No removal announced yet; Capcom catalog deals have historically lasted ~12 months (RE7, RE2, RE3), so a Jan 2027 exit is possible but unconfirmed. Gold Edition DLC (Shadows of Rose) is NOT included.",
+      "source": "https://store.playstation.com/en-sa/concept/235235",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/235235",
+        "https://wccftech.com/ps-plus-extra-premium-resident-evil-village-january-2026/"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re7",
+      "edition": "RESIDENT EVIL 7 biohazard",
+      "region": "SA",
+      "tier": "Not included",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Whether it was in the 2023-24 ME catalog is unverified. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-sa/concept/220037",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/220037",
+        "https://blog.playstation.com/2023/02/15/playstation-plus-game-catalog-lineup-for-february-horizon-forbidden-west-the-quarry-resident-evil-7-biohazard-and-more/",
+        "https://www.pushsquare.com/news/2024/01/ps-plus-extra-loses-another-10-ps4-games-next-month"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re2r",
+      "edition": "RESIDENT EVIL 2 (2019)",
+      "region": "SA",
+      "tier": "Not included",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "ME history unverified. Not in the catalog on 2026-12-08 (no PS Plus CTA on store page).",
+      "source": "https://store.playstation.com/en-sa/concept/229500",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/229500",
+        "https://blog.playstation.com/2024/01/10/playstation-plus-game-catalog-for-january-resident-evil-2-tiny-tinas-wonderlands-hardspace-shipbreaker-and-more/",
+        "https://www.pushsquare.com/news/2025/01/reminder-ps-plus-extra-premium-lose-these-11-great-games-in-a-week"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re2r",
+      "edition": "Resident Evil 2 (1998, PS1 original)",
+      "region": "SA",
+      "tier": "Premium Classics",
+      "status": "unverified",
+      "since": "2025-08-19",
+      "removal": null,
+      "notes": "PS1 original added to PS Plus Premium Classics in Aug 2025 (no trophies). Current presence not re-checked on 2026-12-08; no removal report found. Premium availability in SA/AE unverified.",
+      "source": "https://www.pushsquare.com/news/2025/08/resident-evil-2-3-ps1-ports-disappoint-with-no-trophy-support-on-ps5-ps4"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re3r",
+      "edition": "RESIDENT EVIL 3 (2020)",
+      "region": "SA",
+      "tier": "Not included",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "ME history unverified. Not in the catalog on 2026-12-08.",
+      "source": "https://store.playstation.com/en-sa/concept/233069",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/233069",
+        "https://blog.playstation.com/2024/03/13/playstation-plus-game-catalog-for-march-nba-2k24-marvels-midnight-suns-resident-evil-3-mystic-pillars-remastered-and-more/",
+        "https://twistedvoxel.com/ps-plus-extra-premium-march-2025-losing-resident-evil-3/"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re3r",
+      "edition": "Resident Evil 3: Nemesis (1999, PS1 original)",
+      "region": "SA",
+      "tier": "Premium Classics",
+      "status": "unverified",
+      "since": "2025-08-19",
+      "removal": null,
+      "notes": "PS1 original added to Premium Classics Aug 2025 (no trophies). Current presence not re-checked. Premium availability in SA/AE unverified.",
+      "source": "https://www.pushsquare.com/news/2025/08/resident-evil-2-3-ps1-ports-disappoint-with-no-trophy-support-on-ps5-ps4"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re1",
+      "edition": "Resident Evil Director's Cut (PS1 original)",
+      "region": "SA",
+      "tier": "Premium Classics",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Premium Classics title since the June 2022 PS Plus relaunch (US). Since Nov 2024 also sold separately. Current presence and non-US start dates unverified.",
+      "source": "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa",
+      "sources": [
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa",
+        "https://pushsquare.com/news/2024/11/capcoms-ps-plus-premium-games-available-now-without-subscription"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re1",
+      "edition": "Resident Evil (HD Remaster)",
+      "region": "SA",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08 (Extra check only; Premium cloud streaming not checkable without sign-in).",
+      "source": "https://store.playstation.com/en-sa/concept/232112"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re0",
+      "edition": "Resident Evil 0 (HD)",
+      "region": "SA",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08.",
+      "source": "https://store.playstation.com/en-sa/concept/232113",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/232113"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re4r",
+      "edition": "Resident Evil 4 (2023)",
+      "region": "SA",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08. No report of RE4 (2023) ever joining the catalog was found.",
+      "source": "https://store.playstation.com/en-sa/concept/10004473",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/10004473"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re9",
+      "edition": "Resident Evil Requiem",
+      "region": "SA",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08. A free demo is on PS Store for everyone (no PS Plus needed) - this is not a PS Plus Game Trial.",
+      "source": "https://store.playstation.com/en-sa/concept/10015533",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/10015533",
+        "https://www.playstationlifestyle.net/2026/05/27/resident-evil-requiem-free-ps5-game-trial/"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re4o",
+      "edition": "resident evil 4 (2005, PS4 HD)",
+      "region": "SA",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-sa/concept/232114",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/232114",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re5",
+      "edition": "RESIDENT EVIL 5 (PS4)",
+      "region": "SA",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-sa/concept/232115",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/232115",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re6",
+      "edition": "Resident Evil 6 (PS4)",
+      "region": "SA",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-sa/concept/232116",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/232116",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "cv",
+      "edition": "Resident Evil Code: Veronica X (PS2 on PS4)",
+      "region": "SA",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-sa/concept/232117",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/232117",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "rev1",
+      "edition": "RESIDENT EVIL REVELATIONS (PS4)",
+      "region": "SA",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-sa/concept/232118",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/232118",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "rev2",
+      "edition": "Resident Evil Revelations 2 (PS4)",
+      "region": "SA",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-sa/concept/232120",
+      "sources": [
+        "https://store.playstation.com/en-sa/concept/232120",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re4r-sw",
+      "edition": "Separate Ways (DLC)",
+      "region": "SA",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "DLC is never part of the catalog. Buy separately or via the Gold Edition.",
+      "source": "https://store.playstation.com/en-sa/concept/10004473"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re8-sor",
+      "edition": "Shadows of Rose (DLC)",
+      "region": "SA",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "DLC is never part of the catalog. Buy separately or via the Gold Edition.",
+      "source": "https://store.playstation.com/en-sa/concept/235235"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re8",
+      "edition": "Resident Evil Village PS4 & PS5 (standard)",
+      "region": "AE",
+      "tier": "Extra",
+      "status": "current",
+      "since": "2026-01-20",
+      "removal": null,
+      "notes": "Store page on 2026-12-08 shows \"Subscribe to PlayStation Plus Extra to access this game\" (Included). No removal announced yet; Capcom catalog deals have historically lasted ~12 months (RE7, RE2, RE3), so a Jan 2027 exit is possible but unconfirmed. Gold Edition DLC (Shadows of Rose) is NOT included.",
+      "source": "https://store.playstation.com/en-ae/concept/235235",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/235235",
+        "https://wccftech.com/ps-plus-extra-premium-resident-evil-village-january-2026/"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re7",
+      "edition": "RESIDENT EVIL 7 biohazard",
+      "region": "AE",
+      "tier": "Not included",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Whether it was in the 2023-24 ME catalog is unverified. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-ae/concept/220037",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/220037",
+        "https://blog.playstation.com/2023/02/15/playstation-plus-game-catalog-lineup-for-february-horizon-forbidden-west-the-quarry-resident-evil-7-biohazard-and-more/",
+        "https://www.pushsquare.com/news/2024/01/ps-plus-extra-loses-another-10-ps4-games-next-month"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re2r",
+      "edition": "RESIDENT EVIL 2 (2019)",
+      "region": "AE",
+      "tier": "Not included",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "ME history unverified. Not in the catalog on 2026-12-08 (no PS Plus CTA on store page).",
+      "source": "https://store.playstation.com/en-ae/concept/229500",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/229500",
+        "https://blog.playstation.com/2024/01/10/playstation-plus-game-catalog-for-january-resident-evil-2-tiny-tinas-wonderlands-hardspace-shipbreaker-and-more/",
+        "https://www.pushsquare.com/news/2025/01/reminder-ps-plus-extra-premium-lose-these-11-great-games-in-a-week"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re2r",
+      "edition": "Resident Evil 2 (1998, PS1 original)",
+      "region": "AE",
+      "tier": "Premium Classics",
+      "status": "unverified",
+      "since": "2025-08-19",
+      "removal": null,
+      "notes": "PS1 original added to PS Plus Premium Classics in Aug 2025 (no trophies). Current presence not re-checked on 2026-12-08; no removal report found. Premium availability in SA/AE unverified.",
+      "source": "https://www.pushsquare.com/news/2025/08/resident-evil-2-3-ps1-ports-disappoint-with-no-trophy-support-on-ps5-ps4"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re3r",
+      "edition": "RESIDENT EVIL 3 (2020)",
+      "region": "AE",
+      "tier": "Not included",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "ME history unverified. Not in the catalog on 2026-12-08.",
+      "source": "https://store.playstation.com/en-ae/concept/233069",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/233069",
+        "https://blog.playstation.com/2024/03/13/playstation-plus-game-catalog-for-march-nba-2k24-marvels-midnight-suns-resident-evil-3-mystic-pillars-remastered-and-more/",
+        "https://twistedvoxel.com/ps-plus-extra-premium-march-2025-losing-resident-evil-3/"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re3r",
+      "edition": "Resident Evil 3: Nemesis (1999, PS1 original)",
+      "region": "AE",
+      "tier": "Premium Classics",
+      "status": "unverified",
+      "since": "2025-08-19",
+      "removal": null,
+      "notes": "PS1 original added to Premium Classics Aug 2025 (no trophies). Current presence not re-checked. Premium availability in SA/AE unverified.",
+      "source": "https://www.pushsquare.com/news/2025/08/resident-evil-2-3-ps1-ports-disappoint-with-no-trophy-support-on-ps5-ps4"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re1",
+      "edition": "Resident Evil Director's Cut (PS1 original)",
+      "region": "AE",
+      "tier": "Premium Classics",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Premium Classics title since the June 2022 PS Plus relaunch (US). Since Nov 2024 also sold separately. Current presence and non-US start dates unverified.",
+      "source": "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa",
+      "sources": [
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa",
+        "https://pushsquare.com/news/2024/11/capcoms-ps-plus-premium-games-available-now-without-subscription"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re1",
+      "edition": "Resident Evil (HD Remaster)",
+      "region": "AE",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08 (Extra check only; Premium cloud streaming not checkable without sign-in).",
+      "source": "https://store.playstation.com/en-ae/concept/232112"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re0",
+      "edition": "Resident Evil 0 (HD)",
+      "region": "AE",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08.",
+      "source": "https://store.playstation.com/en-ae/concept/232113",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/232113"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re4r",
+      "edition": "Resident Evil 4 (2023)",
+      "region": "AE",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08. No report of RE4 (2023) ever joining the catalog was found.",
+      "source": "https://store.playstation.com/en-ae/concept/10004473",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/10004473"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re9",
+      "edition": "Resident Evil Requiem",
+      "region": "AE",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "No PS Plus CTA on the store page on 2026-12-08. A free demo is on PS Store for everyone (no PS Plus needed) - this is not a PS Plus Game Trial.",
+      "source": "https://store.playstation.com/en-ae/concept/10015533",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/10015533",
+        "https://www.playstationlifestyle.net/2026/05/27/resident-evil-requiem-free-ps5-game-trial/"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re4o",
+      "edition": "resident evil 4 (2005, PS4 HD)",
+      "region": "AE",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-ae/concept/232114",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/232114",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re5",
+      "edition": "RESIDENT EVIL 5 (PS4)",
+      "region": "AE",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-ae/concept/232115",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/232115",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re6",
+      "edition": "Resident Evil 6 (PS4)",
+      "region": "AE",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-ae/concept/232116",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/232116",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "cv",
+      "edition": "Resident Evil Code: Veronica X (PS2 on PS4)",
+      "region": "AE",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-ae/concept/232117",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/232117",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "rev1",
+      "edition": "RESIDENT EVIL REVELATIONS (PS4)",
+      "region": "AE",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-ae/concept/232118",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/232118",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "rev2",
+      "edition": "Resident Evil Revelations 2 (PS4)",
+      "region": "AE",
+      "tier": "Unverified",
+      "status": "unverified",
+      "since": null,
+      "removal": null,
+      "notes": "Not in the Extra catalog on 2026-12-08 (no PS Plus CTA on store page). Push Square (June 2022) listed RE4, RE5, RE6, Code: Veronica X and both Revelations in PS Plus Premium (ex-PS Now / cloud). Current Premium status not verifiable without sign-in. Middle East catalogs can differ from US/UK; only the live Extra-catalog check on the regional store page is verified for SA/AE.",
+      "source": "https://store.playstation.com/en-ae/concept/232120",
+      "sources": [
+        "https://store.playstation.com/en-ae/concept/232120",
+        "https://www.pushsquare.com/news/2022/06/ps1-classic-resident-evil-directors-cut-part-of-ps-plus-premium-in-usa"
+      ]
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re4r-sw",
+      "edition": "Separate Ways (DLC)",
+      "region": "AE",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "DLC is never part of the catalog. Buy separately or via the Gold Edition.",
+      "source": "https://store.playstation.com/en-ae/concept/10004473"
+    },
+    {
+      "verified": "2026-12-08",
+      "gameId": "re8-sor",
+      "edition": "Shadows of Rose (DLC)",
+      "region": "AE",
+      "tier": "Not included",
+      "status": "none",
+      "since": null,
+      "removal": null,
+      "notes": "DLC is never part of the catalog. Buy separately or via the Gold Edition.",
+      "source": "https://store.playstation.com/en-ae/concept/235235"
+    }
+  ],
+  "storePrices": [
+    {
+      "gameId": "re0",
+      "edition": "Resident Evil 0",
+      "region": "US",
+      "currency": "USD",
+      "price": 19.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/232113",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re0",
+      "edition": "Resident Evil: Deluxe Origins Bundle",
+      "region": "US",
+      "currency": "USD",
+      "price": 39.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/232113",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re0",
+      "edition": "Resident Evil 0",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 15.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/232113",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re0",
+      "edition": "Resident Evil: Deluxe Origins Bundle",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 29.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/232113",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re0",
+      "edition": "Resident Evil 0",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 89,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/232113",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re0",
+      "edition": "Resident Evil: Deluxe Origins Bundle",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 239,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/232113",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re0",
+      "edition": "Resident Evil 0",
+      "region": "AE",
+      "currency": "AED",
+      "price": 79,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/232113",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re0",
+      "edition": "Resident Evil: Deluxe Origins Bundle",
+      "region": "AE",
+      "currency": "AED",
+      "price": 219,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/232113",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re1",
+      "edition": "Resident Evil",
+      "region": "US",
+      "currency": "USD",
+      "price": 19.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/232112",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re1",
+      "edition": "Resident Evil",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 15.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/232112",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re1",
+      "edition": "Resident Evil",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 89,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/232112",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re1",
+      "edition": "Resident Evil",
+      "region": "AE",
+      "currency": "AED",
+      "price": 79,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/232112",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re2r",
+      "edition": "RESIDENT EVIL 2",
+      "region": "US",
+      "currency": "USD",
+      "price": 39.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/229500",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re2r",
+      "edition": "RESIDENT EVIL 2 Deluxe Edition",
+      "region": "US",
+      "currency": "USD",
+      "price": 49.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/229500",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re2r",
+      "edition": "RESIDENT EVIL 2",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 34.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/229500",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re2r",
+      "edition": "RESIDENT EVIL 2 Deluxe Edition",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 44.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/229500",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re2r",
+      "edition": "RESIDENT EVIL 2",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 179,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/229500",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re2r",
+      "edition": "RESIDENT EVIL 2 Deluxe Edition",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 219,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/229500",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re2r",
+      "edition": "RESIDENT EVIL 2",
+      "region": "AE",
+      "currency": "AED",
+      "price": 159,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/229500",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re2r",
+      "edition": "RESIDENT EVIL 2 Deluxe Edition",
+      "region": "AE",
+      "currency": "AED",
+      "price": 199,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/229500",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re3r",
+      "edition": "RESIDENT EVIL 3",
+      "region": "US",
+      "currency": "USD",
+      "price": 39.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/233069",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re3r",
+      "edition": "RACCOON CITY EDITION",
+      "region": "US",
+      "currency": "USD",
+      "price": 59.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/233069",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re3r",
+      "edition": "RESIDENT EVIL 3",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 34.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/233069",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re3r",
+      "edition": "RACCOON CITY EDITION",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 49.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/233069",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re3r",
+      "edition": "RESIDENT EVIL 3",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 179,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/233069",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re3r",
+      "edition": "RACCOON CITY EDITION",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 245,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/233069",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re3r",
+      "edition": "RESIDENT EVIL 3",
+      "region": "AE",
+      "currency": "AED",
+      "price": 159,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/233069",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re3r",
+      "edition": "RACCOON CITY EDITION",
+      "region": "AE",
+      "currency": "AED",
+      "price": 225,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/233069",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4o",
+      "edition": "resident evil 4 (2005)",
+      "region": "US",
+      "currency": "USD",
+      "price": 19.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/232114",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4o",
+      "edition": "resident evil 4 (2005)",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 15.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/232114",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4o",
+      "edition": "resident evil 4 (2005)",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 89,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/232114",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4o",
+      "edition": "resident evil 4 (2005)",
+      "region": "AE",
+      "currency": "AED",
+      "price": 79,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/232114",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4r",
+      "edition": "Resident Evil 4",
+      "region": "US",
+      "currency": "USD",
+      "price": 39.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/10004473",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4r",
+      "edition": "Resident Evil 4 Gold Edition PS4 & PS5",
+      "region": "US",
+      "currency": "USD",
+      "price": 49.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/10004473",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4r",
+      "edition": "Resident Evil Remake Trilogy",
+      "region": "US",
+      "currency": "USD",
+      "price": 69.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/10004473",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4r",
+      "edition": "Resident Evil 4",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 34.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/10004473",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4r",
+      "edition": "Resident Evil Remake Trilogy",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 59.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/10004473",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4r",
+      "edition": "Resident Evil 4 Gold Edition PS4 & PS5",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 44.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/10004473",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4r",
+      "edition": "Resident Evil 4",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 179,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/10004473",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4r",
+      "edition": "Resident Evil Remake Trilogy",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 259,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/10004473",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4r",
+      "edition": "Resident Evil 4 Gold Edition PS4 & PS5",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 219,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/10004473",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4r",
+      "edition": "Resident Evil 4",
+      "region": "AE",
+      "currency": "AED",
+      "price": 159,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/10004473",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4r",
+      "edition": "Resident Evil 4 Gold Edition PS4 & PS5",
+      "region": "AE",
+      "currency": "AED",
+      "price": 199,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/10004473",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re4r",
+      "edition": "Resident Evil Remake Trilogy",
+      "region": "AE",
+      "currency": "AED",
+      "price": 239,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/10004473",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re5",
+      "edition": "RESIDENT EVIL 5",
+      "region": "US",
+      "currency": "USD",
+      "price": 19.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/232115",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re5",
+      "edition": "RESIDENT EVIL 5",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 15.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/232115",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re5",
+      "edition": null,
+      "region": "SA",
+      "currency": null,
+      "price": null,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/232115",
+      "verified": "2026-12-08",
+      "note": "Unverified: concept page loaded but showed no purchasable SKU for this region (may be delisted in this store or page failed to render)."
+    },
+    {
+      "gameId": "re5",
+      "edition": "RESIDENT EVIL 5",
+      "region": "AE",
+      "currency": "AED",
+      "price": 79,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/232115",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re6",
+      "edition": "Resident Evil 6",
+      "region": "US",
+      "currency": "USD",
+      "price": 19.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/232116",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re6",
+      "edition": "Resident Evil Triple Pack",
+      "region": "US",
+      "currency": "USD",
+      "price": 49.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/232116",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re6",
+      "edition": "Resident Evil 6",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 15.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/232116",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re6",
+      "edition": "Resident Evil Triple Pack",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 39.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/232116",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re6",
+      "edition": null,
+      "region": "SA",
+      "currency": null,
+      "price": null,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/232116",
+      "verified": "2026-12-08",
+      "note": "Unverified: concept page loaded but showed no purchasable SKU for this region (may be delisted in this store or page failed to render)."
+    },
+    {
+      "gameId": "re6",
+      "edition": "Resident Evil 6",
+      "region": "AE",
+      "currency": "AED",
+      "price": 79,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/232116",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re6",
+      "edition": "Resident Evil Triple Pack",
+      "region": "AE",
+      "currency": "AED",
+      "price": 199,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/232116",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re7",
+      "edition": "RESIDENT EVIL 7 biohazard",
+      "region": "US",
+      "currency": "USD",
+      "price": 19.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/220037",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re7",
+      "edition": "RESIDENT EVIL 7 biohazard Gold Edition",
+      "region": "US",
+      "currency": "USD",
+      "price": 39.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/220037",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re7",
+      "edition": "RESIDENT EVIL 7 biohazard",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 15.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/220037",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re7",
+      "edition": "RESIDENT EVIL 7 biohazard Gold Edition",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 34.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/220037",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re7",
+      "edition": "RESIDENT EVIL 7 biohazard",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 89,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/220037",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re7",
+      "edition": "RESIDENT EVIL 7 biohazard Gold Edition",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 179,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/220037",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re7",
+      "edition": "RESIDENT EVIL 7 biohazard",
+      "region": "AE",
+      "currency": "AED",
+      "price": 79,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/220037",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re7",
+      "edition": "RESIDENT EVIL 7 biohazard Gold Edition",
+      "region": "AE",
+      "currency": "AED",
+      "price": 159,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/220037",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re8",
+      "edition": "Resident Evil Village PS4 & PS5",
+      "region": "US",
+      "currency": "USD",
+      "price": 39.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/235235",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re8",
+      "edition": "Resident Evil Village Gold Edition PS4 & PS5",
+      "region": "US",
+      "currency": "USD",
+      "price": 49.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/235235",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re8",
+      "edition": "Resident Evil 7 Gold Edition & Village Gold Edition PS4 & PS5",
+      "region": "US",
+      "currency": "USD",
+      "price": 59.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/235235",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re8",
+      "edition": "Resident Evil Village PS4 & PS5",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 34.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/235235",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re8",
+      "edition": "Resident Evil Village Gold Edition PS4 & PS5",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 44.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/235235",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re8",
+      "edition": "Resident Evil 7 Gold Edition & Village Gold Edition PS4 & PS5",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 49.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/235235",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re8",
+      "edition": "Resident Evil Village PS4 & PS5",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 179,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/235235",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re8",
+      "edition": "Resident Evil 7 Gold Edition & Village Gold Edition PS4 & PS5",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 245,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/235235",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re8",
+      "edition": "Resident Evil Village Gold Edition PS4 & PS5",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 219,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/235235",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re8",
+      "edition": "Resident Evil Village PS4 & PS5",
+      "region": "AE",
+      "currency": "AED",
+      "price": 159,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/235235",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re8",
+      "edition": "Resident Evil Village Gold Edition PS4 & PS5",
+      "region": "AE",
+      "currency": "AED",
+      "price": 199,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/235235",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re8",
+      "edition": "Resident Evil 7 Gold Edition & Village Gold Edition PS4 & PS5",
+      "region": "AE",
+      "currency": "AED",
+      "price": 225,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/235235",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re9",
+      "edition": "Resident Evil Requiem",
+      "region": "US",
+      "currency": "USD",
+      "price": 69.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/10015533",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re9",
+      "edition": "Resident Evil Requiem Deluxe Edition",
+      "region": "US",
+      "currency": "USD",
+      "price": 79.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/10015533",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re9",
+      "edition": "Resident Evil Requiem",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 64.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/10015533",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re9",
+      "edition": "Resident Evil Requiem Deluxe Edition",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 74.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/10015533",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re9",
+      "edition": "Resident Evil Requiem",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 299,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/10015533",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re9",
+      "edition": "Resident Evil Requiem Deluxe Edition",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 339,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/10015533",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re9",
+      "edition": "Resident Evil Requiem",
+      "region": "AE",
+      "currency": "AED",
+      "price": 279,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/10015533",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "re9",
+      "edition": "Resident Evil Requiem Deluxe Edition",
+      "region": "AE",
+      "currency": "AED",
+      "price": 309,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/10015533",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "rev1",
+      "edition": "RESIDENT EVIL REVELATIONS",
+      "region": "US",
+      "currency": "USD",
+      "price": 19.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/232118",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "rev1",
+      "edition": "Resident Evil Revelations 1 & 2 Bundle",
+      "region": "US",
+      "currency": "USD",
+      "price": 29.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/232118",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "rev1",
+      "edition": "RESIDENT EVIL REVELATIONS",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 15.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/232118",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "rev1",
+      "edition": "Resident Evil Revelations 1 & 2 Bundle",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 24.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/232118",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "rev1",
+      "edition": "RESIDENT EVIL REVELATIONS",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 89,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/232118",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "rev1",
+      "edition": "Resident Evil Revelations 1 & 2 Bundle",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 139,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/232118",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "rev1",
+      "edition": "RESIDENT EVIL REVELATIONS",
+      "region": "AE",
+      "currency": "AED",
+      "price": 79,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/232118",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "rev1",
+      "edition": "Resident Evil Revelations 1 & 2 Bundle",
+      "region": "AE",
+      "currency": "AED",
+      "price": 119,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/232118",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "rev2",
+      "edition": "Resident Evil Revelations 2 Deluxe Edition",
+      "region": "US",
+      "currency": "USD",
+      "price": 19.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/232120",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "rev2",
+      "edition": "Resident Evil Revelations 2 Deluxe Edition",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 15.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/232120",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "rev2",
+      "edition": "Resident Evil Revelations 2 Deluxe Edition",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 89,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/232120",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "rev2",
+      "edition": "Resident Evil Revelations 2 Deluxe Edition",
+      "region": "AE",
+      "currency": "AED",
+      "price": 79,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/232120",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "cv",
+      "edition": "Resident Evil™ Code: Veronica X",
+      "region": "US",
+      "currency": "USD",
+      "price": 14.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-us/concept/232117",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "cv",
+      "edition": "Resident Evil Code: Veronica X",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 11.99,
+      "sale": null,
+      "url": "https://store.playstation.com/en-gb/concept/232117",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "cv",
+      "edition": "Resident Evil Code: Veronica X",
+      "region": "SA",
+      "currency": "SAR",
+      "price": 67,
+      "sale": null,
+      "url": "https://store.playstation.com/en-sa/concept/232117",
+      "verified": "2026-12-08"
+    },
+    {
+      "gameId": "cv",
+      "edition": "Resident Evil Code: Veronica X",
+      "region": "AE",
+      "currency": "AED",
+      "price": 59,
+      "sale": null,
+      "url": "https://store.playstation.com/en-ae/concept/232117",
+      "verified": "2026-12-08"
+    }
+  ],
+  "bundles": [
+    {
+      "name": "Resident Evil Remake Trilogy",
+      "contents": [
+        "re2r",
+        "re3r",
+        "re4r",
+        "re4r-sw"
+      ],
+      "description": "RE2 Deluxe Edition + RE3 (+Classic Costume Pack) + Resident Evil Resistance (PS4) + RE4 Gold Edition (incl. Separate Ways) + RE4 The Mercenaries. PS4 & PS5. Source: PS Store product UP0102-PPSA07411_00-BHB0000000000003.",
+      "region": "US",
+      "price": 69.99,
+      "sale": null,
+      "currency": "USD",
+      "url": "https://store.playstation.com/en-us/concept/10004473"
+    },
+    {
+      "name": "Resident Evil Remake Trilogy",
+      "contents": [
+        "re2r",
+        "re3r",
+        "re4r",
+        "re4r-sw"
+      ],
+      "description": "RE2 Deluxe Edition + RE3 (+Classic Costume Pack) + Resident Evil Resistance (PS4) + RE4 Gold Edition (incl. Separate Ways) + RE4 The Mercenaries. PS4 & PS5. Source: PS Store product UP0102-PPSA07411_00-BHB0000000000003.",
+      "region": "UK",
+      "price": 59.99,
+      "sale": null,
+      "currency": "GBP",
+      "url": "https://store.playstation.com/en-gb/concept/10004473"
+    },
+    {
+      "name": "Resident Evil Remake Trilogy",
+      "contents": [
+        "re2r",
+        "re3r",
+        "re4r",
+        "re4r-sw"
+      ],
+      "description": "RE2 Deluxe Edition + RE3 (+Classic Costume Pack) + Resident Evil Resistance (PS4) + RE4 Gold Edition (incl. Separate Ways) + RE4 The Mercenaries. PS4 & PS5. Source: PS Store product UP0102-PPSA07411_00-BHB0000000000003.",
+      "region": "SA",
+      "price": 259,
+      "sale": null,
+      "currency": "SAR",
+      "url": "https://store.playstation.com/en-sa/concept/10004473"
+    },
+    {
+      "name": "Resident Evil Remake Trilogy",
+      "contents": [
+        "re2r",
+        "re3r",
+        "re4r",
+        "re4r-sw"
+      ],
+      "description": "RE2 Deluxe Edition + RE3 (+Classic Costume Pack) + Resident Evil Resistance (PS4) + RE4 Gold Edition (incl. Separate Ways) + RE4 The Mercenaries. PS4 & PS5. Source: PS Store product UP0102-PPSA07411_00-BHB0000000000003.",
+      "region": "AE",
+      "price": 239,
+      "sale": null,
+      "currency": "AED",
+      "url": "https://store.playstation.com/en-ae/concept/10004473"
+    },
+    {
+      "name": "Resident Evil Triple Pack",
+      "contents": [
+        "re4o",
+        "re5",
+        "re6"
+      ],
+      "description": "Resident Evil 4 (2005 HD), Resident Evil 5, Resident Evil 6 with all DLC. PS4 versions (play on PS5 via backward compatibility). Source: PS Store product UP0102-CUSA03856_00-RE456BUND00000US.",
+      "region": "US",
+      "price": 49.99,
+      "sale": null,
+      "currency": "USD",
+      "url": "https://store.playstation.com/en-us/concept/232116"
+    },
+    {
+      "name": "Resident Evil Triple Pack",
+      "contents": [
+        "re4o",
+        "re5",
+        "re6"
+      ],
+      "description": "Resident Evil 4 (2005 HD), Resident Evil 5, Resident Evil 6 with all DLC. PS4 versions (play on PS5 via backward compatibility). Source: PS Store product UP0102-CUSA03856_00-RE456BUND00000US.",
+      "region": "UK",
+      "price": 39.99,
+      "sale": null,
+      "currency": "GBP",
+      "url": "https://store.playstation.com/en-gb/concept/232116"
+    },
+    {
+      "name": "Resident Evil Triple Pack",
+      "contents": [
+        "re4o",
+        "re5",
+        "re6"
+      ],
+      "description": "Resident Evil 4 (2005 HD), Resident Evil 5, Resident Evil 6 with all DLC. PS4 versions (play on PS5 via backward compatibility). Source: PS Store product UP0102-CUSA03856_00-RE456BUND00000US.",
+      "region": "AE",
+      "price": 199,
+      "sale": null,
+      "currency": "AED",
+      "url": "https://store.playstation.com/en-ae/concept/232116"
+    },
+    {
+      "name": "Resident Evil: Deluxe Origins Bundle",
+      "contents": [
+        "re1",
+        "re0"
+      ],
+      "description": "Resident Evil HD Remaster + Resident Evil 0 HD + RE0 costume packs. PS4. Source: PS Store product UP0102-CUSA02337_00-BHDOB00000000001.",
+      "region": "US",
+      "price": 39.99,
+      "sale": null,
+      "currency": "USD",
+      "url": "https://store.playstation.com/en-us/concept/232113"
+    },
+    {
+      "name": "Resident Evil: Deluxe Origins Bundle",
+      "contents": [
+        "re1",
+        "re0"
+      ],
+      "description": "Resident Evil HD Remaster + Resident Evil 0 HD + RE0 costume packs. PS4. Source: PS Store product UP0102-CUSA02337_00-BHDOB00000000001.",
+      "region": "UK",
+      "price": 29.99,
+      "sale": null,
+      "currency": "GBP",
+      "url": "https://store.playstation.com/en-gb/concept/232113"
+    },
+    {
+      "name": "Resident Evil: Deluxe Origins Bundle",
+      "contents": [
+        "re1",
+        "re0"
+      ],
+      "description": "Resident Evil HD Remaster + Resident Evil 0 HD + RE0 costume packs. PS4. Source: PS Store product UP0102-CUSA02337_00-BHDOB00000000001.",
+      "region": "SA",
+      "price": 239,
+      "sale": null,
+      "currency": "SAR",
+      "url": "https://store.playstation.com/en-sa/concept/232113"
+    },
+    {
+      "name": "Resident Evil: Deluxe Origins Bundle",
+      "contents": [
+        "re1",
+        "re0"
+      ],
+      "description": "Resident Evil HD Remaster + Resident Evil 0 HD + RE0 costume packs. PS4. Source: PS Store product UP0102-CUSA02337_00-BHDOB00000000001.",
+      "region": "AE",
+      "price": 219,
+      "sale": null,
+      "currency": "AED",
+      "url": "https://store.playstation.com/en-ae/concept/232113"
+    },
+    {
+      "name": "Resident Evil Revelations 1 & 2 Bundle",
+      "contents": [
+        "rev1",
+        "rev2"
+      ],
+      "description": "Resident Evil Revelations + Revelations 2 Deluxe Edition. PS4. Source: PS Store product UP0102-CUSA06314_00-B000000000007331.",
+      "region": "US",
+      "price": 29.99,
+      "sale": null,
+      "currency": "USD",
+      "url": "https://store.playstation.com/en-us/concept/232118"
+    },
+    {
+      "name": "Resident Evil Revelations 1 & 2 Bundle",
+      "contents": [
+        "rev1",
+        "rev2"
+      ],
+      "description": "Resident Evil Revelations + Revelations 2 Deluxe Edition. PS4. Source: PS Store product UP0102-CUSA06314_00-B000000000007331.",
+      "region": "UK",
+      "price": 24.99,
+      "sale": null,
+      "currency": "GBP",
+      "url": "https://store.playstation.com/en-gb/concept/232118"
+    },
+    {
+      "name": "Resident Evil Revelations 1 & 2 Bundle",
+      "contents": [
+        "rev1",
+        "rev2"
+      ],
+      "description": "Resident Evil Revelations + Revelations 2 Deluxe Edition. PS4. Source: PS Store product UP0102-CUSA06314_00-B000000000007331.",
+      "region": "SA",
+      "price": 139,
+      "sale": null,
+      "currency": "SAR",
+      "url": "https://store.playstation.com/en-sa/concept/232118"
+    },
+    {
+      "name": "Resident Evil Revelations 1 & 2 Bundle",
+      "contents": [
+        "rev1",
+        "rev2"
+      ],
+      "description": "Resident Evil Revelations + Revelations 2 Deluxe Edition. PS4. Source: PS Store product UP0102-CUSA06314_00-B000000000007331.",
+      "region": "AE",
+      "price": 119,
+      "sale": null,
+      "currency": "AED",
+      "url": "https://store.playstation.com/en-ae/concept/232118"
+    },
+    {
+      "name": "Resident Evil 7 Gold Edition & Village Gold Edition PS4 & PS5",
+      "contents": [
+        "re7",
+        "re8",
+        "re8-sor"
+      ],
+      "description": "RE7 Gold Edition (incl. Not A Hero, End of Zoe, Banned Footage) + Village Gold Edition (incl. Winters' Expansion / Shadows of Rose, Trauma Pack, VR Mode). Source: PS Store product UP0102-PPSA01556_00-RE7VILLAGECOMPGE.",
+      "region": "US",
+      "price": 59.99,
+      "sale": null,
+      "currency": "USD",
+      "url": "https://store.playstation.com/en-us/concept/235235"
+    },
+    {
+      "name": "Resident Evil 7 Gold Edition & Village Gold Edition PS4 & PS5",
+      "contents": [
+        "re7",
+        "re8",
+        "re8-sor"
+      ],
+      "description": "RE7 Gold Edition (incl. Not A Hero, End of Zoe, Banned Footage) + Village Gold Edition (incl. Winters' Expansion / Shadows of Rose, Trauma Pack, VR Mode). Source: PS Store product UP0102-PPSA01556_00-RE7VILLAGECOMPGE.",
+      "region": "UK",
+      "price": 49.99,
+      "sale": null,
+      "currency": "GBP",
+      "url": "https://store.playstation.com/en-gb/concept/235235"
+    },
+    {
+      "name": "Resident Evil 7 Gold Edition & Village Gold Edition PS4 & PS5",
+      "contents": [
+        "re7",
+        "re8",
+        "re8-sor"
+      ],
+      "description": "RE7 Gold Edition (incl. Not A Hero, End of Zoe, Banned Footage) + Village Gold Edition (incl. Winters' Expansion / Shadows of Rose, Trauma Pack, VR Mode). Source: PS Store product UP0102-PPSA01556_00-RE7VILLAGECOMPGE.",
+      "region": "SA",
+      "price": 245,
+      "sale": null,
+      "currency": "SAR",
+      "url": "https://store.playstation.com/en-sa/concept/235235"
+    },
+    {
+      "name": "Resident Evil 7 Gold Edition & Village Gold Edition PS4 & PS5",
+      "contents": [
+        "re7",
+        "re8",
+        "re8-sor"
+      ],
+      "description": "RE7 Gold Edition (incl. Not A Hero, End of Zoe, Banned Footage) + Village Gold Edition (incl. Winters' Expansion / Shadows of Rose, Trauma Pack, VR Mode). Source: PS Store product UP0102-PPSA01556_00-RE7VILLAGECOMPGE.",
+      "region": "AE",
+      "price": 225,
+      "sale": null,
+      "currency": "AED",
+      "url": "https://store.playstation.com/en-ae/concept/235235"
+    },
+    {
+      "name": "RACCOON CITY EDITION",
+      "contents": [
+        "re2r",
+        "re3r"
+      ],
+      "description": "RE2 (2019) + RE3 (2020) + Resident Evil Resistance (PS4). Source: PS Store product UP0102-PPSA03952_00-BHB0000000000002.",
+      "region": "US",
+      "price": 59.99,
+      "sale": null,
+      "currency": "USD",
+      "url": "https://store.playstation.com/en-us/concept/233069"
+    },
+    {
+      "name": "RACCOON CITY EDITION",
+      "contents": [
+        "re2r",
+        "re3r"
+      ],
+      "description": "RE2 (2019) + RE3 (2020) + Resident Evil Resistance (PS4). Source: PS Store product UP0102-PPSA03952_00-BHB0000000000002.",
+      "region": "UK",
+      "price": 49.99,
+      "sale": null,
+      "currency": "GBP",
+      "url": "https://store.playstation.com/en-gb/concept/233069"
+    },
+    {
+      "name": "RACCOON CITY EDITION",
+      "contents": [
+        "re2r",
+        "re3r"
+      ],
+      "description": "RE2 (2019) + RE3 (2020) + Resident Evil Resistance (PS4). Source: PS Store product UP0102-PPSA03952_00-BHB0000000000002.",
+      "region": "SA",
+      "price": 245,
+      "sale": null,
+      "currency": "SAR",
+      "url": "https://store.playstation.com/en-sa/concept/233069"
+    },
+    {
+      "name": "RACCOON CITY EDITION",
+      "contents": [
+        "re2r",
+        "re3r"
+      ],
+      "description": "RE2 (2019) + RE3 (2020) + Resident Evil Resistance (PS4). Source: PS Store product UP0102-PPSA03952_00-BHB0000000000002.",
+      "region": "AE",
+      "price": 225,
+      "sale": null,
+      "currency": "AED",
+      "url": "https://store.playstation.com/en-ae/concept/233069"
+    },
+    {
+      "name": "Resident Evil 4 Gold Edition PS4 & PS5",
+      "contents": [
+        "re4r",
+        "re4r-sw"
+      ],
+      "description": "RE4 (2023) + Separate Ways expansion + Extra DLC Pack.",
+      "region": "US",
+      "price": 49.99,
+      "sale": null,
+      "currency": "USD",
+      "url": "https://store.playstation.com/en-us/concept/10004473"
+    },
+    {
+      "name": "Resident Evil 4 Gold Edition PS4 & PS5",
+      "contents": [
+        "re4r",
+        "re4r-sw"
+      ],
+      "description": "RE4 (2023) + Separate Ways expansion + Extra DLC Pack.",
+      "region": "UK",
+      "price": 44.99,
+      "sale": null,
+      "currency": "GBP",
+      "url": "https://store.playstation.com/en-gb/concept/10004473"
+    },
+    {
+      "name": "Resident Evil 4 Gold Edition PS4 & PS5",
+      "contents": [
+        "re4r",
+        "re4r-sw"
+      ],
+      "description": "RE4 (2023) + Separate Ways expansion + Extra DLC Pack.",
+      "region": "SA",
+      "price": 219,
+      "sale": null,
+      "currency": "SAR",
+      "url": "https://store.playstation.com/en-sa/concept/10004473"
+    },
+    {
+      "name": "Resident Evil 4 Gold Edition PS4 & PS5",
+      "contents": [
+        "re4r",
+        "re4r-sw"
+      ],
+      "description": "RE4 (2023) + Separate Ways expansion + Extra DLC Pack.",
+      "region": "AE",
+      "price": 199,
+      "sale": null,
+      "currency": "AED",
+      "url": "https://store.playstation.com/en-ae/concept/10004473"
+    },
+    {
+      "name": "Resident Evil Village Gold Edition PS4 & PS5",
+      "contents": [
+        "re8",
+        "re8-sor"
+      ],
+      "description": "Village + Winters' Expansion (Shadows of Rose, Third-person mode, Mercenaries Additional Orders) + Trauma Pack.",
+      "region": "US",
+      "price": 49.99,
+      "sale": null,
+      "currency": "USD",
+      "url": "https://store.playstation.com/en-us/concept/235235"
+    },
+    {
+      "name": "Resident Evil Village Gold Edition PS4 & PS5",
+      "contents": [
+        "re8",
+        "re8-sor"
+      ],
+      "description": "Village + Winters' Expansion (Shadows of Rose, Third-person mode, Mercenaries Additional Orders) + Trauma Pack.",
+      "region": "UK",
+      "price": 44.99,
+      "sale": null,
+      "currency": "GBP",
+      "url": "https://store.playstation.com/en-gb/concept/235235"
+    },
+    {
+      "name": "Resident Evil Village Gold Edition PS4 & PS5",
+      "contents": [
+        "re8",
+        "re8-sor"
+      ],
+      "description": "Village + Winters' Expansion (Shadows of Rose, Third-person mode, Mercenaries Additional Orders) + Trauma Pack.",
+      "region": "SA",
+      "price": 219,
+      "sale": null,
+      "currency": "SAR",
+      "url": "https://store.playstation.com/en-sa/concept/235235"
+    },
+    {
+      "name": "Resident Evil Village Gold Edition PS4 & PS5",
+      "contents": [
+        "re8",
+        "re8-sor"
+      ],
+      "description": "Village + Winters' Expansion (Shadows of Rose, Third-person mode, Mercenaries Additional Orders) + Trauma Pack.",
+      "region": "AE",
+      "price": 199,
+      "sale": null,
+      "currency": "AED",
+      "url": "https://store.playstation.com/en-ae/concept/235235"
+    },
+    {
+      "name": "RESIDENT EVIL 7 biohazard Gold Edition",
+      "contents": [
+        "re7"
+      ],
+      "description": "RE7 + Banned Footage Vol.1 & 2 + End of Zoe + Not A Hero.",
+      "region": "US",
+      "price": 39.99,
+      "sale": null,
+      "currency": "USD",
+      "url": "https://store.playstation.com/en-us/concept/220037"
+    },
+    {
+      "name": "RESIDENT EVIL 7 biohazard Gold Edition",
+      "contents": [
+        "re7"
+      ],
+      "description": "RE7 + Banned Footage Vol.1 & 2 + End of Zoe + Not A Hero.",
+      "region": "UK",
+      "price": 34.99,
+      "sale": null,
+      "currency": "GBP",
+      "url": "https://store.playstation.com/en-gb/concept/220037"
+    },
+    {
+      "name": "RESIDENT EVIL 7 biohazard Gold Edition",
+      "contents": [
+        "re7"
+      ],
+      "description": "RE7 + Banned Footage Vol.1 & 2 + End of Zoe + Not A Hero.",
+      "region": "SA",
+      "price": 179,
+      "sale": null,
+      "currency": "SAR",
+      "url": "https://store.playstation.com/en-sa/concept/220037"
+    },
+    {
+      "name": "RESIDENT EVIL 7 biohazard Gold Edition",
+      "contents": [
+        "re7"
+      ],
+      "description": "RE7 + Banned Footage Vol.1 & 2 + End of Zoe + Not A Hero.",
+      "region": "AE",
+      "price": 159,
+      "sale": null,
+      "currency": "AED",
+      "url": "https://store.playstation.com/en-ae/concept/220037"
+    },
+    {
+      "name": "Resident Evil Requiem Deluxe Edition",
+      "contents": [
+        "re9"
+      ],
+      "description": "Full game + Deluxe Kit (costumes, filters, weapon skins, charms, audio pack). Source: PS Store product UP0102-PPSA30803_00-REREQUIEMDX00000.",
+      "region": "US",
+      "price": 79.99,
+      "sale": null,
+      "currency": "USD",
+      "url": "https://store.playstation.com/en-us/concept/10015533"
+    },
+    {
+      "name": "Resident Evil Requiem Deluxe Edition",
+      "contents": [
+        "re9"
+      ],
+      "description": "Full game + Deluxe Kit (costumes, filters, weapon skins, charms, audio pack). Source: PS Store product UP0102-PPSA30803_00-REREQUIEMDX00000.",
+      "region": "UK",
+      "price": 74.99,
+      "sale": null,
+      "currency": "GBP",
+      "url": "https://store.playstation.com/en-gb/concept/10015533"
+    },
+    {
+      "name": "Resident Evil Requiem Deluxe Edition",
+      "contents": [
+        "re9"
+      ],
+      "description": "Full game + Deluxe Kit (costumes, filters, weapon skins, charms, audio pack). Source: PS Store product UP0102-PPSA30803_00-REREQUIEMDX00000.",
+      "region": "SA",
+      "price": 339,
+      "sale": null,
+      "currency": "SAR",
+      "url": "https://store.playstation.com/en-sa/concept/10015533"
+    },
+    {
+      "name": "Resident Evil Requiem Deluxe Edition",
+      "contents": [
+        "re9"
+      ],
+      "description": "Full game + Deluxe Kit (costumes, filters, weapon skins, charms, audio pack). Source: PS Store product UP0102-PPSA30803_00-REREQUIEMDX00000.",
+      "region": "AE",
+      "price": 309,
+      "sale": null,
+      "currency": "AED",
+      "url": "https://store.playstation.com/en-ae/concept/10015533"
+    },
+    {
+      "name": "RESIDENT EVIL 2 Deluxe Edition",
+      "contents": [
+        "re2r"
+      ],
+      "description": "RE2 + Extra DLC Pack (costumes, Samurai Edge Albert model, original soundtrack swap).",
+      "region": "US",
+      "price": 49.99,
+      "sale": null,
+      "currency": "USD",
+      "url": "https://store.playstation.com/en-us/concept/229500"
+    },
+    {
+      "name": "RESIDENT EVIL 2 Deluxe Edition",
+      "contents": [
+        "re2r"
+      ],
+      "description": "RE2 + Extra DLC Pack (costumes, Samurai Edge Albert model, original soundtrack swap).",
+      "region": "UK",
+      "price": 44.99,
+      "sale": null,
+      "currency": "GBP",
+      "url": "https://store.playstation.com/en-gb/concept/229500"
+    },
+    {
+      "name": "RESIDENT EVIL 2 Deluxe Edition",
+      "contents": [
+        "re2r"
+      ],
+      "description": "RE2 + Extra DLC Pack (costumes, Samurai Edge Albert model, original soundtrack swap).",
+      "region": "SA",
+      "price": 219,
+      "sale": null,
+      "currency": "SAR",
+      "url": "https://store.playstation.com/en-sa/concept/229500"
+    },
+    {
+      "name": "RESIDENT EVIL 2 Deluxe Edition",
+      "contents": [
+        "re2r"
+      ],
+      "description": "RE2 + Extra DLC Pack (costumes, Samurai Edge Albert model, original soundtrack swap).",
+      "region": "AE",
+      "price": 199,
+      "sale": null,
+      "currency": "AED",
+      "url": "https://store.playstation.com/en-ae/concept/229500"
+    }
+  ]
+}

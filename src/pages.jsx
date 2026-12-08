@@ -2,7 +2,7 @@ import { useMemo, useState, useRef } from 'react'
 import { Gamepad2, Eye, Clock, Check, ChevronRight, Trophy, Wallet, Film, Crown, Download, Upload, RotateCcw, AlertTriangle, Lock, Info } from 'lucide-react'
 import { games, gameById, psplus, stores, videos, characters, orgs, upcoming, RESEARCH_DATE } from './data/index.js'
 import { MODES } from './data/journeys.js'
-import { steps, isDone, psCovers, psEntries, recapsFor, candidates, plan, STRATEGIES, fmtEgp, fmtMin, vidMin, year } from './lib.js'
+import { steps, isDone, psCovers, psEntries, recapsFor, candidates, plan, STRATEGIES, tierPrice, fmtEgp, fmtMin, vidMin, year } from './lib.js'
 import { useApp, Img, Act, Tag, Meter, Progress, VideoCard, ChapterList, StatusPicker, Offer, Fact, Src, DIFF_KEYS } from './ui.jsx'
 import { t } from './i18n.js'
 
@@ -308,7 +308,8 @@ export function PSPlus() {
         <select value={s.region} onChange={(e) => setting('region', e.target.value)} aria-label="Region">{REGIONS.map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select>
         <select value={s.tier} onChange={(e) => setting('tier', e.target.value)} aria-label="My tier">{TIERS.map((k) => <option key={k} value={k}>{k === 'none' ? 'No subscription' : k}</option>)}</select>
       </div>
-      {psplus.tiers?.[s.region] && <div className="chips">{Object.entries(psplus.tiers[s.region]).map(([k, v]) => <span key={k} className="chip">{k}: {typeof v === 'object' ? JSON.stringify(v) : v}</span>)}</div>}
+      <div className="chips">{['Essential', 'Extra', 'Premium'].map((k) => <span key={k} className={`chip ${s.tier === k ? 'on' : ''}`}>{k}: {tierPrice(s.region, k) ?? 'price unverified'}</span>)}</div>
+      {psplus.tiers?.[s.region]?.notes && <p className="small muted">{psplus.tiers[s.region].notes}</p>}
       <div className="ps-grid">
         {ids.map((id) => {
           const g = gameById[id]
@@ -355,10 +356,10 @@ export function Deals() {
             <div className="deal-body">
               <b>{o.product}</b>
               <span className="small muted">{stores.stores.find((x) => x.id === o.storeId)?.name} · {o.platform} · {o.kind}</span>
-              <div className="row"><span className="price">{fmtEgp(o.priceEGP)}</span>{o.originalEGP && <s className="muted small">{fmtEgp(o.originalEGP)}</s>}{o.discountPct && <Tag tone="red">-{o.discountPct}%</Tag>}</div>
+              <div className="row"><span className="price">{o.priceMaxEGP && o.priceMaxEGP !== o.priceEGP ? `${fmtEgp(o.priceEGP)} – ${o.priceMaxEGP.toLocaleString('en-US')}` : fmtEgp(o.priceEGP)}</span>{o.originalEGP && <s className="muted small">{fmtEgp(o.originalEGP)}</s>}{o.discountPct && <Tag tone="red">-{o.discountPct}%</Tag>}</div>
               <span className="small">{o.availability} · verified {o.verified}</span>
               {o.dlc && <span className="small">DLC: {o.dlc}</span>}
-              {o.restrictions && <span className="small muted">{o.restrictions}</span>}
+              {o.restrictions && <span className="small muted clamp" title={o.restrictions}>{o.restrictions}</span>}
             </div>
           </a>
         ))}
@@ -413,7 +414,7 @@ export function Planner() {
               <Fact k="vs buying individually" v={`${fmtEgp(r.individual)} → save ${fmtEgp(r.savings)}`} />
               <Fact k="Gameplay hours" v={`${Math.round(r.hours)}h`} />
               <Fact k="Cost per hour" v={fmtEgp(r.perHour)} />
-              <Fact k="Subscription" v={s.tier === 'none' ? 'None' : r.tierCost ? `${s.tier}: ${typeof r.tierCost === 'object' ? JSON.stringify(r.tierCost) : r.tierCost}` : `${s.tier}: price unverified`} />
+              <Fact k="Subscription (extra)" v={s.tier === 'none' ? 'None' : `${s.tier}: ${r.tierCost ?? 'price unverified'}`} />
             </div>
             {r.applied.map((b, i) => <p key={i} className="small ok-text">Bundle: {b.name} ({b.games.join(', ')}) saves {fmtEgp(b.save)}</p>)}
             <h4>Buy in this order</h4>

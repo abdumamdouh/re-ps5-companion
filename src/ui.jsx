@@ -239,7 +239,7 @@ export function Offer({ c }) {
   return (
     <a className={`offer ${/^shared/.test(c.kind ?? '') ? 'offer-shared' : ''}`} href={c.url} target="_blank" rel="noreferrer">
       <div><b>{c.label}</b><p className="small muted">{c.src} · {c.kind}{c.orig ? ` · ${c.orig}` : ''}{c.verified ? ` · verified ${c.verified}` : ''}</p></div>
-      <span className="price"><ShoppingCart size={14} />{fmtEgp(c.egp)}</span>
+      <span className="price"><ShoppingCart size={14} />{c.max && c.max !== c.egp ? `from ${fmtEgp(c.egp)}` : fmtEgp(c.egp)}</span>
     </a>
   )
 }
