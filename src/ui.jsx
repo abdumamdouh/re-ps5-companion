@@ -73,7 +73,7 @@ export function VideoModal({ v, onClose }) {
   return (
     <div className="modal" onClick={onClose} role="dialog" aria-modal="true">
       <div className="modal-box" onClick={(e) => e.stopPropagation()}>
-        <div className="row between"><h3 dir="auto">{v.title}</h3><button className="icon-btn" onClick={onClose} aria-label="Close"><X /></button></div>
+        <div className="row between"><h3 dir="auto">{v.title}</h3><button className="icon-btn" onClick={onClose} aria-label="Close" autoFocus><X /></button></div>
         <div className="embed"><iframe src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}?autoplay=1`} title={v.title} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen /></div>
         <div className="row between"><span className="muted">{v.channel} · {v.duration}</span><a className="btn btn-sm" href={`https://www.youtube.com/watch?v=${v.youtubeId}`} target="_blank" rel="noreferrer"><ExternalLink size={14} />Open on YouTube</a></div>
       </div>
@@ -111,7 +111,7 @@ export function ChapterList({ g }) {
           const st = state.chapters[k] ?? 'not'
           return (
             <li key={k} className={`chapter st-${st}`}>
-              <label className="chk"><input type="checkbox" checked={st === 'done'} onChange={(e) => set('chapters', k, e.target.checked ? 'done' : 'not')} /><span>{c.n}</span></label>
+              <label className="chk"><input type="checkbox" aria-label={`Completed: ${c.name}`} checked={st === 'done'} onChange={(e) => set('chapters', k, e.target.checked ? 'done' : 'not')} /><span>{c.n}</span></label>
               <div className="chapter-body">
                 <div className="row between"><b>{c.name}</b>{c.minutes && <span className="muted small"><Clock size={12} /> ~{fmtMin(c.minutes)}</span>}</div>
                 {c.desc && <p className="small">{c.desc}</p>}
@@ -142,10 +142,10 @@ export function GameDrawer({ id, onClose }) {
   const tabs = [['overview', 'Overview'], ['versions', 'Versions'], ['ps5', 'PS5'], ['difficulty', 'Difficulty'], ['missions', 'Missions'], ['media', 'Videos'], ['buy', 'Buy']]
   return (
     <div className="drawer-wrap" onClick={onClose}>
-      <aside className="drawer" onClick={(e) => e.stopPropagation()} role="dialog" aria-label={g.title}>
+      <aside className="drawer" onClick={(e) => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={g.title}>
         <div className="drawer-hero">
           <Img src={g.hero ?? g.screenshots?.[0] ?? g.cover} alt="" className="drawer-hero-img" />
-          <button className="icon-btn drawer-close" onClick={onClose} aria-label="Close"><X /></button>
+          <button className="icon-btn drawer-close" onClick={onClose} aria-label="Close" autoFocus><X /></button>
           <div className="drawer-hero-info">
             <Img src={g.cover} alt={g.title} className="drawer-cover" ratio="2/3" />
             <div>

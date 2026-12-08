@@ -274,3 +274,8 @@ table.cmp { width: 100%; border-collapse: collapse; font-size: .88rem; }
   .stat { padding: 12px; }
   .stat b { font-size: 1.2rem; }
 }
+
+/* a11y pass (WCAG 2.1 AA) */
+select, .input, .chip, .seg, .btn-ghost { border-color: #5c5c68; } /* 1.4.11 non-text contrast >= 3:1 */
+.top .btn-sm { min-width: 36px; justify-content: center; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
