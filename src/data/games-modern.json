@@ -1,0 +1,2411 @@
+[
+  {
+    "id": "re2r",
+    "title": "Resident Evil 2 (2019 Remake)",
+    "short": "RE2 Remake",
+    "kind": "remake",
+    "parent": null,
+    "releaseDate": "2019-01-25",
+    "storyYear": "1998 (Sep)",
+    "storySort": 1998.75,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/883710/library_600x900_2x.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/883710/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_1392581cd29817e44099cf05416b70ffb159c58b.1920x1080.jpg?t=1779433152",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_153bd5afa0b45e74b0242a3805dc29aab9f1685e.1920x1080.jpg?t=1779433152",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cb998634747b70bbcf2dba34a2aef34808d039bf.1920x1080.jpg?t=1779433152"
+    ],
+    "trailerId": "jdlvKQjTuLo",
+    "gameplayId": "NE7JRamZRIc",
+    "overview": "Rookie cop Leon Kennedy and college student Claire Redfield arrive in Raccoon City on the night a viral outbreak turns its citizens into zombies. A ground-up remake of the 1998 classic with an over-the-shoulder camera, it is a tight survival-horror game built around the Raccoon City Police Department and a relentless stalker.",
+    "protagonists": [
+      "leon",
+      "claire"
+    ],
+    "supporting": [
+      "Ada Wong",
+      "Sherry Birkin",
+      "William Birkin",
+      "Annette Birkin",
+      "Marvin Branagh",
+      "Chief Brian Irons",
+      "Mr. X (Tyrant)"
+    ],
+    "related": [
+      "re3r",
+      "re4r"
+    ],
+    "versions": [
+      {
+        "name": "Resident Evil 2 (original)",
+        "year": 1998,
+        "kind": "original",
+        "ps": "PS1",
+        "sameStory": "mostly",
+        "notes": "Fixed camera, tank controls. Not sold on PS5 (PS1 classic not on PS Store as of research; unverified)."
+      },
+      {
+        "name": "Resident Evil 2 (remake) PS4",
+        "year": 2019,
+        "kind": "remake",
+        "ps": "PS4",
+        "sameStory": "mostly",
+        "notes": "Plays on PS5 via backward compatibility; owners get the PS5 version free."
+      },
+      {
+        "name": "Resident Evil 2 (remake) PS5",
+        "year": 2022,
+        "kind": "remake",
+        "ps": "PS5",
+        "sameStory": "mostly",
+        "notes": "Native PS5 version released June 13, 2022 as a free upgrade for PS4 digital owners; PS5 retail disc released 2024."
+      }
+    ],
+    "recommendedVersion": "PS5 native version (free upgrade from PS4 digital).",
+    "needPrevious": "No. Works as a starting point for the series.",
+    "newPlayer": "Best entry point of the modern games: compact map, clear goals, generous Assisted mode.",
+    "comparison": [
+      {
+        "aspect": "Camera / controls",
+        "original": "Fixed camera angles, tank controls",
+        "remake": "Over-the-shoulder 3rd-person, free aim"
+      },
+      {
+        "aspect": "Scenarios",
+        "original": "'Zapping' system: A/B scenarios where choices in A affect B",
+        "remake": "Leon and Claire campaigns plus '2nd Run' variants; zapping changes are minimal"
+      },
+      {
+        "aspect": "Mr. X",
+        "original": "Appears in scripted encounters in Scenario B",
+        "remake": "Stalks the player through the police station in real time"
+      },
+      {
+        "aspect": "Saving",
+        "original": "Ink ribbons always required",
+        "remake": "Autosave on Assisted/Standard; ink ribbons only on Hardcore"
+      },
+      {
+        "aspect": "Story / characters",
+        "original": "Original script and voice cast",
+        "remake": "Rewritten script, expanded Ada/Sherry sections, some rooms and bosses reworked"
+      }
+    ],
+    "ratings": {
+      "metacritic": 91,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-2/",
+      "opencritic": 92,
+      "opencriticUrl": "https://opencritic.com/game/6848/resident-evil-2",
+      "user": 8.9,
+      "userSource": "Metacritic user (PS4 page, 9,892 ratings)",
+      "userUrl": "https://www.metacritic.com/game/resident-evil-2/",
+      "notes": "Metacritic default/PS4 page (85 critic reviews). No separate PS5 Metascore found."
+    },
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "Free PS4 -> PS5 upgrade (June 2022 next-gen update).",
+      "resolution": "4K (native 4K in ray-tracing mode per Push Square review summary; exact figures unverified)",
+      "fps": "Ray tracing mode targets 60 fps with dips; high-frame-rate mode available",
+      "fps120": true,
+      "rayTracing": true,
+      "hdr": true,
+      "haptics": true,
+      "triggers": true,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": true,
+      "arabicDub": false,
+      "camera": "Third-person over-shoulder",
+      "aimAssist": "Aim assist active on Assisted difficulty (unverified for other modes).",
+      "accessibility": "Subtitles, difficulty options incl. Assisted (health regen, aim assist); full accessibility list unverified.",
+      "notes": "120Hz toggle on base PS5 per MP1st (mentions '120Hz toggles in the RE2/RE3 remakes and RE7'). Arabic interface/subtitles listed, no Arabic audio (Steam language list; PS Store language list not directly verified). Install size on PS5 unverified (Xbox listing ~23 GB).",
+      "sources": [
+        "https://www.nme.com/news/resident-evil-2-3-and-7-are-now-available-on-ps5-and-xbox-series-xs-3247313",
+        "https://www.gamesmarket.global/resident-evil-2-resident-evil-3-and-resident-evil-7-biohazard-ps5-retail-3186f7395a3400e16c68ccc625db362b/",
+        "https://mp1st.com/title-updates-and-patches/resident-evil-village-update-1-210-rolled-out-for-ps5-pro-support",
+        "https://store.steampowered.com/api/appdetails?appids=883710"
+      ]
+    },
+    "difficulty": {
+      "overall": 5,
+      "combat": 5,
+      "controller": 5,
+      "aiming": 6,
+      "puzzle": 5,
+      "boss": 5,
+      "horror": 8,
+      "jumpscares": 7,
+      "action": 5,
+      "exploration": 7,
+      "resources": 6,
+      "beginner": 8,
+      "estimate": true
+    },
+    "beginner": {
+      "ammo": "Tight on Standard, comfortable on Assisted.",
+      "aimAssist": "On Assisted.",
+      "puzzles": "Light key/lock puzzles; the police station is the main 'puzzle'.",
+      "getLost": "Low: map marks explored rooms and items.",
+      "maps": "Yes, excellent auto-map.",
+      "checkpoints": "Autosave plus typewriters.",
+      "deathPenalty": "Reload last autosave/manual save.",
+      "inventory": "Grid with hip pouch upgrades; item box shared.",
+      "linearity": "Semi-open hub (police station) then more linear.",
+      "focus": "horror"
+    },
+    "difficultyModes": [
+      "Assisted",
+      "Standard",
+      "Hardcore"
+    ],
+    "recommendedDifficulty": "Assisted for a player new to controller aiming (aim assist, slow health regen); switch to Standard after a few hours if comfortable.",
+    "beforeYouStart": [
+      "Shoot zombie legs to slow them; you do not need to kill every zombie.",
+      "Mr. X cannot be killed: walk away, don't fight.",
+      "Play Leon or Claire first, then the other character's '2nd Run' for the true ending."
+    ],
+    "hltb": {
+      "main": 8.9,
+      "extras": 15.6,
+      "completionist": 36.6,
+      "url": "https://howlongtobeat.com/game/57479",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Campaigns",
+      "items": [
+        {
+          "n": 1,
+          "name": "Leon (1st run) or Claire (1st run)",
+          "minutes": null,
+          "desc": "Your first campaign. Pick either character; the story starts at a gas station and moves to the police station.",
+          "tip": "Leon is slightly more common as a first pick; it does not matter much."
+        },
+        {
+          "n": 2,
+          "name": "Other character (2nd Run)",
+          "minutes": null,
+          "desc": "Unlocked after the first clear. Starts differently and leads to the true ending.",
+          "tip": "Play this to see the full story and final boss."
+        },
+        {
+          "n": 3,
+          "name": "Remaining 1st/2nd Run combos (optional)",
+          "minutes": null,
+          "desc": "Leon 1st + Claire 2nd and Claire 1st + Leon 2nd are both valid orders.",
+          "tip": "Optional replay."
+        }
+      ]
+    },
+    "campaignsNote": "Two playable characters, Leon and Claire, each with a '1st run' (A) and a '2nd Run' (B). Do one character's 1st run, then the other character's 2nd Run to get the true ending. About 70-80% of locations and puzzles overlap between the runs; the 2nd Run changes the start, some item placements, a few bosses, and the finale. Either order works. Expect roughly 5-8 extra hours for the 2nd Run (HLTB main story 8.9 h; main+extras 15.6 h).",
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/57479"
+      },
+      {
+        "label": "Metacritic",
+        "url": "https://www.metacritic.com/game/resident-evil-2/"
+      },
+      {
+        "label": "OpenCritic",
+        "url": "https://opencritic.com/game/6848/resident-evil-2"
+      },
+      {
+        "label": "Steam store API (images, release date, languages)",
+        "url": "https://store.steampowered.com/api/appdetails?appids=883710"
+      },
+      {
+        "label": "NME: RE2/3/7 now on PS5 (June 2022 free upgrade)",
+        "url": "https://www.nme.com/news/resident-evil-2-3-and-7-are-now-available-on-ps5-and-xbox-series-xs-3247313"
+      },
+      {
+        "label": "Push Square: RE2/3/7 PS5 versions available",
+        "url": "https://www.pushsquare.com/news/2022/06/resident-evil-2-3-and-7-ps5-versions-available-to-download-now"
+      },
+      {
+        "label": "GamesMarket: RE2/3/7 PS5 retail (4K, RT, HFR, 3D audio, haptics, triggers)",
+        "url": "https://www.gamesmarket.global/resident-evil-2-resident-evil-3-and-resident-evil-7-biohazard-ps5-retail-3186f7395a3400e16c68ccc625db362b/"
+      },
+      {
+        "label": "MP1st: Village 1.210 PS5 Pro (notes 120Hz toggles in RE2/RE3/RE7)",
+        "url": "https://mp1st.com/title-updates-and-patches/resident-evil-village-update-1-210-rolled-out-for-ps5-pro-support"
+      },
+      {
+        "label": "YouTube oEmbed checked",
+        "url": "https://www.youtube.com/watch?v=jdlvKQjTuLo"
+      }
+    ]
+  },
+  {
+    "id": "re3r",
+    "title": "Resident Evil 3 (2020 Remake)",
+    "short": "RE3 Remake",
+    "kind": "remake",
+    "parent": null,
+    "releaseDate": "2020-04-03",
+    "storyYear": "1998 (Sep-Oct)",
+    "storySort": 1998.76,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/952060/library_600x900_2x.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/952060/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952060/ss_77eda710487b89293f109cf7dcf96b4ffab0d1a1.1920x1080.jpg?t=1790215956",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952060/ss_ef618256720e6e665f4b8b5dd11726a561e0b16e.1920x1080.jpg?t=1790215956",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952060/ss_34f01910d65fb171a27e058cb74623c0eb53ba69.1920x1080.jpg?t=1790215956"
+    ],
+    "trailerId": "HJWWu8h7xZU",
+    "gameplayId": "BBky2uCGqtM",
+    "overview": "Former S.T.A.R.S. officer Jill Valentine tries to escape Raccoon City as the outbreak peaks, hunted by the bio-weapon Nemesis. A short, action-heavy remake of the 1999 game that overlaps in time with RE2.",
+    "protagonists": [
+      "jill",
+      "carlos"
+    ],
+    "supporting": [
+      "Carlos Oliveira",
+      "Mikhail Victor",
+      "Nikolai Zinoviev",
+      "Brad Vickers",
+      "Nemesis"
+    ],
+    "related": [
+      "re2r"
+    ],
+    "versions": [
+      {
+        "name": "Resident Evil 3: Nemesis (original)",
+        "year": 1999,
+        "kind": "original",
+        "ps": "PS1",
+        "sameStory": "mostly",
+        "notes": "Fixed camera; live-selection choices; more locations."
+      },
+      {
+        "name": "Resident Evil 3 (remake) PS4",
+        "year": 2020,
+        "kind": "remake",
+        "ps": "PS4",
+        "sameStory": "mostly",
+        "notes": "Bundled with the multiplayer game Resident Evil Resistance at launch."
+      },
+      {
+        "name": "Resident Evil 3 (remake) PS5",
+        "year": 2022,
+        "kind": "remake",
+        "ps": "PS5",
+        "sameStory": "mostly",
+        "notes": "Free next-gen upgrade June 2022."
+      }
+    ],
+    "recommendedVersion": "PS5 native version.",
+    "needPrevious": "Recommended to play RE2 Remake first; the stories run in parallel.",
+    "newPlayer": "Easy to start but short; more action than RE2.",
+    "comparison": [
+      {
+        "aspect": "Camera / controls",
+        "original": "Fixed camera, tank controls, quick turn",
+        "remake": "Over-the-shoulder 3rd-person, dodge mechanic"
+      },
+      {
+        "aspect": "Nemesis",
+        "original": "Appears often with live-selection choices",
+        "remake": "Mostly scripted chases and boss forms"
+      },
+      {
+        "aspect": "Content",
+        "original": "Clock Tower, Raccoon Park, Graveyard, Dead Factory areas",
+        "remake": "Several areas cut or reduced (e.g. Clock Tower interior, Park, Graveyard); RPD and hospital sections reworked"
+      },
+      {
+        "aspect": "Branching",
+        "original": "Live selection choices and multiple endings",
+        "remake": "Single linear path, one ending"
+      },
+      {
+        "aspect": "Extra modes",
+        "original": "The Mercenaries minigame",
+        "remake": "No Mercenaries; Resident Evil Resistance (online) bundled at launch"
+      }
+    ],
+    "ratings": {
+      "metacritic": 79,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-3/",
+      "opencritic": 79,
+      "opencriticUrl": "https://opencritic.com/game/8746/resident-evil-3",
+      "user": 6.8,
+      "userSource": "Metacritic user (PS4 page, 5,885 ratings)",
+      "userUrl": "https://www.metacritic.com/game/resident-evil-3/",
+      "notes": "Metacritic default/PS4 page (83 critic reviews)."
+    },
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "Free PS4 -> PS5 upgrade (June 2022).",
+      "resolution": "4K (exact figures unverified)",
+      "fps": "Ray tracing mode and high-frame-rate mode",
+      "fps120": true,
+      "rayTracing": true,
+      "hdr": true,
+      "haptics": true,
+      "triggers": true,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": true,
+      "arabicDub": false,
+      "camera": "Third-person over-shoulder",
+      "aimAssist": "Aim assist on Assisted difficulty (unverified details).",
+      "accessibility": "Assisted mode; full list unverified.",
+      "notes": "120Hz toggle on base PS5 per MP1st. Arabic interface/subtitles listed, no Arabic audio (Steam language list; PS Store language list not directly verified).",
+      "sources": [
+        "https://www.nme.com/news/resident-evil-2-3-and-7-are-now-available-on-ps5-and-xbox-series-xs-3247313",
+        "https://www.gamesmarket.global/resident-evil-2-resident-evil-3-and-resident-evil-7-biohazard-ps5-retail-3186f7395a3400e16c68ccc625db362b/",
+        "https://mp1st.com/title-updates-and-patches/resident-evil-village-update-1-210-rolled-out-for-ps5-pro-support",
+        "https://store.steampowered.com/api/appdetails?appids=952060"
+      ]
+    },
+    "difficulty": {
+      "overall": 5,
+      "combat": 6,
+      "controller": 5,
+      "aiming": 6,
+      "puzzle": 2,
+      "boss": 6,
+      "horror": 6,
+      "jumpscares": 6,
+      "action": 8,
+      "exploration": 4,
+      "resources": 5,
+      "beginner": 7,
+      "estimate": true
+    },
+    "beginner": {
+      "ammo": "Generous; more ammo than RE2.",
+      "aimAssist": "On Assisted.",
+      "puzzles": "Very few.",
+      "getLost": "Low; linear.",
+      "maps": "Yes.",
+      "checkpoints": "Frequent autosaves.",
+      "deathPenalty": "Reload checkpoint.",
+      "inventory": "Grid with pouch upgrades.",
+      "linearity": "Mostly linear.",
+      "focus": "action"
+    },
+    "difficultyModes": [
+      "Assisted",
+      "Standard",
+      "Hardcore",
+      "Nightmare",
+      "Inferno"
+    ],
+    "recommendedDifficulty": "Assisted for controller-aiming beginners; Nightmare/Inferno unlock after clears.",
+    "beforeYouStart": [
+      "Learn the dodge (R1) early: a perfect dodge slows time for a free shot.",
+      "The game is short (about 6 hours); explore side rooms for upgrades.",
+      "Play RE2 Remake first for story context."
+    ],
+    "hltb": {
+      "main": 6,
+      "extras": 7.6,
+      "completionist": 20.3,
+      "url": "https://howlongtobeat.com/game/72822",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": [
+        {
+          "n": 1,
+          "name": "Jill's Apartment / Downtown Raccoon City",
+          "minutes": null,
+          "desc": "Escape the apartment and explore the city streets.",
+          "tip": "Look for safes and lockpick spots."
+        },
+        {
+          "n": 2,
+          "name": "Power Substation and Sewers",
+          "minutes": null,
+          "desc": "Restore power to the subway.",
+          "tip": ""
+        },
+        {
+          "n": 3,
+          "name": "Raccoon City Police Department",
+          "minutes": null,
+          "desc": "A section playing as Carlos.",
+          "tip": "Familiar if you played RE2."
+        },
+        {
+          "n": 4,
+          "name": "Spencer Memorial Hospital",
+          "minutes": null,
+          "desc": "Hospital section.",
+          "tip": ""
+        },
+        {
+          "n": 5,
+          "name": "Underground / NEST 2",
+          "minutes": null,
+          "desc": "Final areas.",
+          "tip": "Stock up before the end; no return."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/72822"
+      },
+      {
+        "label": "Metacritic",
+        "url": "https://www.metacritic.com/game/resident-evil-3/"
+      },
+      {
+        "label": "OpenCritic",
+        "url": "https://opencritic.com/game/8746/resident-evil-3"
+      },
+      {
+        "label": "Steam store API (images, release date, languages)",
+        "url": "https://store.steampowered.com/api/appdetails?appids=952060"
+      },
+      {
+        "label": "NME: RE2/3/7 now on PS5 (June 2022 free upgrade)",
+        "url": "https://www.nme.com/news/resident-evil-2-3-and-7-are-now-available-on-ps5-and-xbox-series-xs-3247313"
+      },
+      {
+        "label": "Push Square: RE2/3/7 PS5 versions available",
+        "url": "https://www.pushsquare.com/news/2022/06/resident-evil-2-3-and-7-ps5-versions-available-to-download-now"
+      },
+      {
+        "label": "GamesMarket: RE2/3/7 PS5 retail (4K, RT, HFR, 3D audio, haptics, triggers)",
+        "url": "https://www.gamesmarket.global/resident-evil-2-resident-evil-3-and-resident-evil-7-biohazard-ps5-retail-3186f7395a3400e16c68ccc625db362b/"
+      },
+      {
+        "label": "MP1st: Village 1.210 PS5 Pro (notes 120Hz toggles in RE2/RE3/RE7)",
+        "url": "https://mp1st.com/title-updates-and-patches/resident-evil-village-update-1-210-rolled-out-for-ps5-pro-support"
+      }
+    ]
+  },
+  {
+    "id": "re4r",
+    "title": "Resident Evil 4 (2023 Remake)",
+    "short": "RE4 Remake",
+    "kind": "remake",
+    "parent": null,
+    "releaseDate": "2023-03-24",
+    "storyYear": "2004",
+    "storySort": 2004,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2050650/library_600x900_2x.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/2050650/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_59d1b19964cc532213df92c8287b75a0bffeb33c.1920x1080.jpg?t=1772502922",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_ab807f8ad9e968a620777caf483cb6020367b9ee.1920x1080.jpg?t=1772502922",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_0442f7fb4327d79802c2db8ea8d23d228a28d896.1920x1080.jpg?t=1772502922"
+    ],
+    "trailerId": "Id2EaldBaWw",
+    "gameplayId": "E69tKrfEQag",
+    "overview": "Six years after Raccoon City, agent Leon Kennedy goes to rural Europe to rescue the U.S. President's daughter, Ashley, from a sinister cult. A full remake of the 2005 classic with modern controls, knife parries, and a more serious tone.",
+    "protagonists": [
+      "leon"
+    ],
+    "supporting": [
+      "Ashley Graham",
+      "Ada Wong",
+      "Luis Sera",
+      "Jack Krauser",
+      "Osmund Saddler",
+      "Ramon Salazar",
+      "The Merchant"
+    ],
+    "related": [
+      "re2r",
+      "re4r-sw"
+    ],
+    "versions": [
+      {
+        "name": "Resident Evil 4 (original)",
+        "year": 2005,
+        "kind": "original",
+        "ps": "PS2",
+        "sameStory": "mostly",
+        "notes": "Also on PS3/PS4 as HD ports."
+      },
+      {
+        "name": "Resident Evil 4 (2005) PS4 port",
+        "year": 2016,
+        "kind": "hd",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "Original game; playable on PS5 via backward compatibility."
+      },
+      {
+        "name": "Resident Evil 4 (remake)",
+        "year": 2023,
+        "kind": "remake",
+        "ps": "PS5",
+        "sameStory": "mostly",
+        "notes": "Native PS5 (also PS4 version). Gold Edition adds Separate Ways + extras."
+      }
+    ],
+    "recommendedVersion": "PS5 remake (Gold Edition if you want Separate Ways).",
+    "needPrevious": "Helpful but not required; RE2 Remake introduces Leon and Ada.",
+    "newPlayer": "Very good entry point; more action than horror.",
+    "comparison": [
+      {
+        "aspect": "Controls",
+        "original": "Can't move while aiming; laser sight",
+        "remake": "Move and aim; knife parry; crouch/stealth"
+      },
+      {
+        "aspect": "QTEs",
+        "original": "Many quick-time events",
+        "remake": "Most QTEs removed"
+      },
+      {
+        "aspect": "Ashley",
+        "original": "Has health bar; can hide in dumpsters",
+        "remake": "No health bar (downed state); follows with tight/loose commands"
+      },
+      {
+        "aspect": "Tone",
+        "original": "Campy one-liners",
+        "remake": "Darker, more horror-focused, some humor kept"
+      },
+      {
+        "aspect": "Content",
+        "original": "Separate Ways + Assignment Ada included in later ports",
+        "remake": "Some sections cut/reworked; side requests added; Separate Ways sold as DLC"
+      }
+    ],
+    "ratings": {
+      "metacritic": 93,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-4/",
+      "opencritic": 92,
+      "opencriticUrl": "https://opencritic.com/game/14200/resident-evil-4-2023-",
+      "user": 9,
+      "userSource": "Metacritic user (PS5 page, 11,229 ratings)",
+      "userUrl": "https://www.metacritic.com/game/resident-evil-4/",
+      "notes": "Metacritic PS5 page (126 critic reviews)."
+    },
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "PS4 version also exists; PS5 is native.",
+      "resolution": "Resolution mode (4K target) and Performance mode (dynamic 4K, ~60 fps); DF measured ~1944p in frame-rate mode at launch",
+      "fps": "Performance mode targets 60 fps; ray tracing toggle in both modes",
+      "fps120": false,
+      "rayTracing": true,
+      "hdr": true,
+      "haptics": true,
+      "triggers": true,
+      "sizeGB": 58,
+      "psvr2": "Yes - free VR Mode DLC (Dec 8, 2023) for PS VR2, main story",
+      "arabicSubs": true,
+      "arabicDub": false,
+      "camera": "Third-person over-shoulder",
+      "aimAssist": "Aim assist option on console (strength unverified); stronger help on Assisted.",
+      "accessibility": "Assisted difficulty, subtitle options, colorblind/HUD options (full list unverified).",
+      "notes": "Adaptive trigger resistance changes with weapon weight; DualSense speaker plays radio audio; 3D audio (PlayStation Blog). 120Hz on base PS5 unverified. Size ~58 GB at launch, ~70 GB with Separate Ways (reports). Arabic interface/subtitles listed, no Arabic audio (Steam language list; PS Store language list not directly verified).",
+      "sources": [
+        "https://blog.playstation.com/?p=377367",
+        "https://blog.playstation.com/2023/11/30/resident-evil-4-vr-mode-out-dec-8-standalone-ps-vr2-gameplay-demo-available-same-day/",
+        "https://videogames.si.com/guides/resident-evil-4-remake-resolution-framerate-modes",
+        "https://dotesports.com/resident-evil/news/what-is-the-resident-evil-4-remake-download-size-total-file-size-for-all-platforms",
+        "https://store.steampowered.com/api/appdetails?appids=2050650"
+      ]
+    },
+    "difficulty": {
+      "overall": 6,
+      "combat": 7,
+      "controller": 6,
+      "aiming": 7,
+      "puzzle": 3,
+      "boss": 6,
+      "horror": 5,
+      "jumpscares": 4,
+      "action": 8,
+      "exploration": 6,
+      "resources": 5,
+      "beginner": 7,
+      "estimate": true
+    },
+    "beginner": {
+      "ammo": "Adaptive; drops lean toward what you need.",
+      "aimAssist": "Option on console; Assisted helps more.",
+      "puzzles": "Simple to medium.",
+      "getLost": "Low.",
+      "maps": "Yes, with treasure markers.",
+      "checkpoints": "Frequent autosaves + typewriters.",
+      "deathPenalty": "Reload checkpoint.",
+      "inventory": "Attaché case grid; upgrade weapons at the Merchant.",
+      "linearity": "Linear chapters with optional side areas.",
+      "focus": "action"
+    },
+    "difficultyModes": [
+      "Assisted",
+      "Standard",
+      "Hardcore",
+      "Professional"
+    ],
+    "recommendedDifficulty": "Assisted if new to controller aiming; Standard otherwise. Professional unlocks after a clear.",
+    "beforeYouStart": [
+      "Parry with the knife (L1) when the prompt shows.",
+      "Sell treasures and do Merchant requests for spinels.",
+      "Upgrade one handgun and one shotgun rather than everything."
+    ],
+    "hltb": {
+      "main": 16.2,
+      "extras": 21.9,
+      "completionist": 65,
+      "url": "https://howlongtobeat.com/game/108881",
+      "dlc": [
+        {
+          "name": "Separate Ways",
+          "hours": 4.9
+        }
+      ]
+    },
+    "chapters": {
+      "official": true,
+      "label": "Chapters",
+      "items": [
+        {
+          "n": 1,
+          "name": "Chapter 1",
+          "minutes": null,
+          "desc": "Village region (Chapters 1-6)",
+          "tip": ""
+        },
+        {
+          "n": 2,
+          "name": "Chapter 2",
+          "minutes": null,
+          "desc": "Village region (Chapters 1-6)",
+          "tip": ""
+        },
+        {
+          "n": 3,
+          "name": "Chapter 3",
+          "minutes": null,
+          "desc": "Village region (Chapters 1-6)",
+          "tip": ""
+        },
+        {
+          "n": 4,
+          "name": "Chapter 4",
+          "minutes": null,
+          "desc": "Village region (Chapters 1-6)",
+          "tip": ""
+        },
+        {
+          "n": 5,
+          "name": "Chapter 5",
+          "minutes": null,
+          "desc": "Village region (Chapters 1-6)",
+          "tip": ""
+        },
+        {
+          "n": 6,
+          "name": "Chapter 6",
+          "minutes": null,
+          "desc": "Village region (Chapters 1-6)",
+          "tip": ""
+        },
+        {
+          "n": 7,
+          "name": "Chapter 7",
+          "minutes": null,
+          "desc": "Castle region (Chapters 7-12)",
+          "tip": ""
+        },
+        {
+          "n": 8,
+          "name": "Chapter 8",
+          "minutes": null,
+          "desc": "Castle region (Chapters 7-12)",
+          "tip": ""
+        },
+        {
+          "n": 9,
+          "name": "Chapter 9",
+          "minutes": null,
+          "desc": "Castle region (Chapters 7-12)",
+          "tip": ""
+        },
+        {
+          "n": 10,
+          "name": "Chapter 10",
+          "minutes": null,
+          "desc": "Castle region (Chapters 7-12)",
+          "tip": ""
+        },
+        {
+          "n": 11,
+          "name": "Chapter 11",
+          "minutes": null,
+          "desc": "Castle region (Chapters 7-12)",
+          "tip": ""
+        },
+        {
+          "n": 12,
+          "name": "Chapter 12",
+          "minutes": null,
+          "desc": "Castle region (Chapters 7-12)",
+          "tip": "Chapter 12 is reported as a key point of no return - finish requests first."
+        },
+        {
+          "n": 13,
+          "name": "Chapter 13",
+          "minutes": null,
+          "desc": "Island region (Chapters 13-16)",
+          "tip": ""
+        },
+        {
+          "n": 14,
+          "name": "Chapter 14",
+          "minutes": null,
+          "desc": "Island region (Chapters 13-16)",
+          "tip": ""
+        },
+        {
+          "n": 15,
+          "name": "Chapter 15",
+          "minutes": null,
+          "desc": "Island region (Chapters 13-16)",
+          "tip": ""
+        },
+        {
+          "n": 16,
+          "name": "Chapter 16",
+          "minutes": null,
+          "desc": "Island region (Chapters 13-16)",
+          "tip": ""
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/108881"
+      },
+      {
+        "label": "Metacritic",
+        "url": "https://www.metacritic.com/game/resident-evil-4/"
+      },
+      {
+        "label": "OpenCritic",
+        "url": "https://opencritic.com/game/14200/resident-evil-4-2023-"
+      },
+      {
+        "label": "Push Square: how many chapters",
+        "url": "https://www.pushsquare.com/guides/resident-evil-4-remake-how-many-chapters-are-there"
+      },
+      {
+        "label": "PS Blog: RE4 on PS5",
+        "url": "https://blog.playstation.com/?p=377367"
+      },
+      {
+        "label": "PS Blog: RE4 VR Mode",
+        "url": "https://blog.playstation.com/2023/11/30/resident-evil-4-vr-mode-out-dec-8-standalone-ps-vr2-gameplay-demo-available-same-day/"
+      },
+      {
+        "label": "Steam store API (images, release date, languages)",
+        "url": "https://store.steampowered.com/api/appdetails?appids=2050650"
+      }
+    ]
+  },
+  {
+    "id": "re4r-sw",
+    "title": "Resident Evil 4 - Separate Ways",
+    "short": "Separate Ways",
+    "kind": "dlc",
+    "parent": "re4r",
+    "releaseDate": "2023-09-21",
+    "storyYear": "2004",
+    "storySort": 2004.01,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2050650/library_600x900_2x.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2109300/header.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2109300/ss_4f89b6690361d2f1895addd84f089f379cb19ab7.1920x1080.jpg?t=1772502990",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2109300/ss_c8126ea6ecb4a32f3960d0bc5bb10c4e5e9d3f31.1920x1080.jpg?t=1772502990",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2109300/ss_3a041d6df70f9b0ac413ad0d7145f0fd9224be4a.1920x1080.jpg?t=1772502990"
+    ],
+    "trailerId": "nHCK6Cbn3UM",
+    "gameplayId": "hlKxIfqtBrc",
+    "overview": "Ada Wong's side of the RE4 story, running parallel to Leon's mission. Adds a grappling hook and new sections.",
+    "protagonists": [
+      "ada"
+    ],
+    "supporting": [
+      "Leon S. Kennedy",
+      "Albert Wesker",
+      "Luis Sera"
+    ],
+    "related": [
+      "re4r"
+    ],
+    "versions": [
+      {
+        "name": "Separate Ways (2005 original)",
+        "year": 2005,
+        "kind": "original",
+        "ps": "PS2",
+        "sameStory": "mostly",
+        "notes": "Bonus mode in PS2/later versions of RE4."
+      },
+      {
+        "name": "Separate Ways (remake DLC)",
+        "year": 2023,
+        "kind": "remake",
+        "ps": "PS5",
+        "sameStory": "mostly",
+        "notes": "Paid DLC; included in RE4 Gold Edition."
+      }
+    ],
+    "recommendedVersion": "PS5 DLC (or Gold Edition).",
+    "needPrevious": "Finish RE4 Remake first (spoilers).",
+    "newPlayer": "Play after the main game.",
+    "ratings": {
+      "metacritic": 88,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-4-separate-ways/",
+      "opencritic": 86,
+      "opencriticUrl": "https://opencritic.com/game/15544/resident-evil-4-separate-ways",
+      "user": 8.9,
+      "userSource": "Metacritic user (PS5 page)",
+      "userUrl": "https://www.metacritic.com/game/resident-evil-4-separate-ways/"
+    },
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "DLC for RE4 (2023).",
+      "resolution": "Same as RE4 Remake",
+      "fps": "Same as RE4 Remake",
+      "fps120": false,
+      "rayTracing": true,
+      "hdr": true,
+      "haptics": true,
+      "triggers": true,
+      "sizeGB": null,
+      "psvr2": "No (VR Mode covers the main story only)",
+      "arabicSubs": true,
+      "arabicDub": false,
+      "camera": "Third-person over-shoulder",
+      "aimAssist": "Same as RE4 Remake",
+      "accessibility": "Same as RE4 Remake",
+      "notes": "Arabic interface/subtitles listed, no Arabic audio (Steam language list; PS Store language list not directly verified). Reports say RE4 total ~70 GB with Separate Ways.",
+      "sources": [
+        "https://store.steampowered.com/api/appdetails?appids=2109300"
+      ]
+    },
+    "difficulty": {
+      "overall": 6,
+      "combat": 7,
+      "controller": 6,
+      "aiming": 7,
+      "puzzle": 3,
+      "boss": 7,
+      "horror": 4,
+      "jumpscares": 3,
+      "action": 8,
+      "exploration": 4,
+      "resources": 5,
+      "beginner": 6,
+      "estimate": true
+    },
+    "beginner": {
+      "ammo": "Similar to main game.",
+      "aimAssist": "Same options as RE4.",
+      "puzzles": "Few.",
+      "getLost": "Low.",
+      "maps": "Yes.",
+      "checkpoints": "Autosaves.",
+      "deathPenalty": "Reload checkpoint.",
+      "inventory": "Attaché case.",
+      "linearity": "Linear.",
+      "focus": "action"
+    },
+    "difficultyModes": [
+      "Assisted",
+      "Standard",
+      "Hardcore",
+      "Professional"
+    ],
+    "recommendedDifficulty": "Same choice you used for RE4 Remake.",
+    "beforeYouStart": [
+      "Play after finishing RE4 Remake.",
+      "Use the grapple to reach high points and to close distance."
+    ],
+    "hltb": {
+      "main": 4.9,
+      "extras": 6.1,
+      "completionist": 9.8,
+      "url": "https://howlongtobeat.com/game/137868",
+      "dlc": []
+    },
+    "chapters": {
+      "official": true,
+      "label": "Chapters",
+      "items": [
+        {
+          "n": 1,
+          "name": "Chapter 1",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 2,
+          "name": "Chapter 2",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 3,
+          "name": "Chapter 3",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 4,
+          "name": "Chapter 4",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 5,
+          "name": "Chapter 5",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 6,
+          "name": "Chapter 6",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 7,
+          "name": "Chapter 7",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/137868"
+      },
+      {
+        "label": "Metacritic",
+        "url": "https://www.metacritic.com/game/resident-evil-4-separate-ways/"
+      },
+      {
+        "label": "OpenCritic",
+        "url": "https://opencritic.com/game/15544/resident-evil-4-separate-ways"
+      },
+      {
+        "label": "Steam store API (images, release date, languages)",
+        "url": "https://store.steampowered.com/api/appdetails?appids=2109300"
+      }
+    ]
+  },
+  {
+    "id": "re7",
+    "title": "Resident Evil 7: Biohazard",
+    "short": "RE7",
+    "kind": "original",
+    "parent": null,
+    "releaseDate": "2017-01-24",
+    "storyYear": "2017 (Jul)",
+    "storySort": 2017.5,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/418370/library_600x900_2x.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/418370/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_d07fd9fca3644350782356667ce78d436c574680.1920x1080.jpg?t=1778464947",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_93663d90ead22ac9481b7c75eaea57509cdf41cb.1920x1080.jpg?t=1778464947",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_4ba2efde83e86ad41dd962b6802c45029efbe75d.1920x1080.jpg?t=1778464947"
+    ],
+    "trailerId": "ZBh1_u7BgiU",
+    "gameplayId": "rxjOFd0YNo0",
+    "overview": "Ethan Winters searches for his missing wife at a decaying plantation in Louisiana owned by the Baker family. A first-person reboot of the series' tone, focused on close-quarters horror and exploration.",
+    "protagonists": [
+      "ethan"
+    ],
+    "supporting": [
+      "Mia Winters",
+      "Zoe Baker",
+      "Jack Baker",
+      "Marguerite Baker",
+      "Lucas Baker",
+      "Eveline"
+    ],
+    "related": [
+      "re8"
+    ],
+    "versions": [
+      {
+        "name": "Resident Evil 7 PS4",
+        "year": 2017,
+        "kind": "original",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "Full game playable in PS VR (PSVR1)."
+      },
+      {
+        "name": "Gold Edition",
+        "year": 2017,
+        "kind": "gold",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "Adds Banned Footage Vol.1/2, Not a Hero, End of Zoe."
+      },
+      {
+        "name": "Resident Evil 7 PS5",
+        "year": 2022,
+        "kind": "original",
+        "ps": "PS5",
+        "sameStory": "yes",
+        "notes": "Free next-gen upgrade June 2022; VR requires the PS4 version."
+      }
+    ],
+    "recommendedVersion": "PS5 native for flat play; PS4 version on PS5 + PSVR1 (camera adaptor) for VR.",
+    "needPrevious": "No. Fresh start with a new protagonist.",
+    "newPlayer": "Good start if you can handle first-person horror; very scary early.",
+    "ratings": {
+      "metacritic": 86,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-7-biohazard/",
+      "opencritic": 86,
+      "opencriticUrl": "https://opencritic.com/game/2886/resident-evil-7-biohazard",
+      "user": 8.2,
+      "userSource": "Metacritic user (PS4 page, 6,809 ratings)",
+      "userUrl": "https://www.metacritic.com/game/resident-evil-7-biohazard/",
+      "notes": "Metacritic default/PS4 page (100 critic reviews)."
+    },
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "Free PS4 -> PS5 upgrade (June 2022).",
+      "resolution": "4K; DF-based reports say 4K/60 with ray tracing holds well on PS5",
+      "fps": "60 fps with RT; 120Hz mode",
+      "fps120": true,
+      "rayTracing": true,
+      "hdr": true,
+      "haptics": true,
+      "triggers": true,
+      "sizeGB": null,
+      "psvr2": "No PS VR2 support. PSVR1 only on the PS4 version (PS Store: VR features require playing on PS4 version; PS Camera adaptor needed on PS5).",
+      "arabicSubs": true,
+      "arabicDub": false,
+      "camera": "First-person",
+      "aimAssist": "Aim assist option on console (unverified).",
+      "accessibility": "Casual mode; full list unverified.",
+      "notes": "Arabic interface/subtitles listed, no Arabic audio (Steam language list; PS Store language list not directly verified). PS5 install size unverified (Xbox listing ~23.6 GB).",
+      "sources": [
+        "https://www.nme.com/news/resident-evil-2-3-and-7-are-now-available-on-ps5-and-xbox-series-xs-3247313",
+        "https://www.gamesmarket.global/resident-evil-2-resident-evil-3-and-resident-evil-7-biohazard-ps5-retail-3186f7395a3400e16c68ccc625db362b/",
+        "https://mp1st.com/title-updates-and-patches/resident-evil-village-update-1-210-rolled-out-for-ps5-pro-support",
+        "https://www.geeky-gadgets.com/ps5-vs-xbox-ray-tracing-and-120hz-modes-tested-in-resident-evil-7/",
+        "https://store.playstation.com/en-pl/concept/220037",
+        "https://store.steampowered.com/api/appdetails?appids=418370"
+      ]
+    },
+    "difficulty": {
+      "overall": 5,
+      "combat": 4,
+      "controller": 4,
+      "aiming": 5,
+      "puzzle": 5,
+      "boss": 5,
+      "horror": 10,
+      "jumpscares": 9,
+      "action": 3,
+      "exploration": 7,
+      "resources": 6,
+      "beginner": 6,
+      "estimate": true
+    },
+    "beginner": {
+      "ammo": "Limited; avoid fights you don't need.",
+      "aimAssist": "Option available (unverified details).",
+      "puzzles": "Medium; shadow puzzles and keys.",
+      "getLost": "Medium in the main house.",
+      "maps": "Yes.",
+      "checkpoints": "Autosaves + tape recorders.",
+      "deathPenalty": "Reload checkpoint.",
+      "inventory": "Slot inventory with item box.",
+      "linearity": "Semi-open house, then linear.",
+      "focus": "horror"
+    },
+    "difficultyModes": [
+      "Casual",
+      "Normal",
+      "Madhouse"
+    ],
+    "recommendedDifficulty": "Casual for players new to controller aiming; Normal is fine if you are patient. Madhouse unlocks after a clear.",
+    "beforeYouStart": [
+      "Block (L1) reduces damage a lot.",
+      "Craft with chem fluid; do not hoard.",
+      "Play in short sessions if the horror is too much."
+    ],
+    "hltb": {
+      "main": 9.2,
+      "extras": 12.1,
+      "completionist": 28.3,
+      "url": "https://howlongtobeat.com/game/38051",
+      "dlc": [
+        {
+          "name": "Banned Footage Vol. 1",
+          "hours": 1.5
+        },
+        {
+          "name": "Banned Footage Vol. 2",
+          "hours": 1.6
+        },
+        {
+          "name": "Not a Hero",
+          "hours": 1.4
+        },
+        {
+          "name": "End of Zoe",
+          "hours": 1.5
+        }
+      ]
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": [
+        {
+          "n": 1,
+          "name": "Guest House (prologue)",
+          "minutes": null,
+          "desc": "Opening section.",
+          "tip": ""
+        },
+        {
+          "n": 2,
+          "name": "Main House",
+          "minutes": null,
+          "desc": "Large first hub.",
+          "tip": "Save often."
+        },
+        {
+          "n": 3,
+          "name": "Old House",
+          "minutes": null,
+          "desc": "Second hub.",
+          "tip": ""
+        },
+        {
+          "n": 4,
+          "name": "Testing Area",
+          "minutes": null,
+          "desc": "Puzzle-trap section.",
+          "tip": ""
+        },
+        {
+          "n": 5,
+          "name": "Wrecked Ship",
+          "minutes": null,
+          "desc": "Late-game section.",
+          "tip": ""
+        },
+        {
+          "n": 6,
+          "name": "Salt Mines",
+          "minutes": null,
+          "desc": "Final area.",
+          "tip": "Stock up before entering."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/38051"
+      },
+      {
+        "label": "Metacritic",
+        "url": "https://www.metacritic.com/game/resident-evil-7-biohazard/"
+      },
+      {
+        "label": "OpenCritic",
+        "url": "https://opencritic.com/game/2886/resident-evil-7-biohazard"
+      },
+      {
+        "label": "Steam store API (images, release date, languages)",
+        "url": "https://store.steampowered.com/api/appdetails?appids=418370"
+      },
+      {
+        "label": "NME: RE2/3/7 now on PS5 (June 2022 free upgrade)",
+        "url": "https://www.nme.com/news/resident-evil-2-3-and-7-are-now-available-on-ps5-and-xbox-series-xs-3247313"
+      },
+      {
+        "label": "Push Square: RE2/3/7 PS5 versions available",
+        "url": "https://www.pushsquare.com/news/2022/06/resident-evil-2-3-and-7-ps5-versions-available-to-download-now"
+      },
+      {
+        "label": "GamesMarket: RE2/3/7 PS5 retail (4K, RT, HFR, 3D audio, haptics, triggers)",
+        "url": "https://www.gamesmarket.global/resident-evil-2-resident-evil-3-and-resident-evil-7-biohazard-ps5-retail-3186f7395a3400e16c68ccc625db362b/"
+      },
+      {
+        "label": "MP1st: Village 1.210 PS5 Pro (notes 120Hz toggles in RE2/RE3/RE7)",
+        "url": "https://mp1st.com/title-updates-and-patches/resident-evil-village-update-1-210-rolled-out-for-ps5-pro-support"
+      }
+    ]
+  },
+  {
+    "id": "re7-notahero",
+    "title": "Resident Evil 7 - Not a Hero",
+    "short": "Not a Hero",
+    "kind": "dlc",
+    "parent": "re7",
+    "releaseDate": "2017-12-12",
+    "storyYear": "2017",
+    "storySort": 2017.6,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/418370/library_600x900_2x.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/564190/header.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/564190/ss_9b983368ce0d8a505a379742cef4b2fa57df571e.1920x1080.jpg?t=1683527756",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/564190/ss_a9110efd9c8d849c22aa53955b7ae9953115f4d0.1920x1080.jpg?t=1683527756",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/564190/ss_1d493a0c4e55ef7e62a32d24699802a3483d1f21.1920x1080.jpg?t=1683527756"
+    ],
+    "trailerId": "cnlYQYaUG0Y",
+    "gameplayId": null,
+    "overview": "Free epilogue episode where Chris Redfield chases a key target after the events of RE7. More combat than the main game.",
+    "protagonists": [
+      "chris"
+    ],
+    "supporting": [
+      "Lucas Baker"
+    ],
+    "related": [
+      "re7",
+      "re7-eoz"
+    ],
+    "versions": [
+      {
+        "name": "Not a Hero",
+        "year": 2017,
+        "kind": "original",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "Free DLC; included in Gold Edition."
+      }
+    ],
+    "recommendedVersion": "Free download / Gold Edition.",
+    "needPrevious": "Finish RE7 first.",
+    "newPlayer": "Play after RE7.",
+    "ratings": {
+      "metacritic": 71,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-7-biohazard-not-a-hero/",
+      "opencritic": 71,
+      "opencriticUrl": "https://opencritic.com/game/5284/resident-evil-7-biohazard-not-a-hero",
+      "user": 7,
+      "userSource": "Metacritic user (PS4 page)",
+      "userUrl": "https://www.metacritic.com/game/resident-evil-7-biohazard-not-a-hero/"
+    },
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "Part of RE7 PS5 version.",
+      "resolution": "Same as RE7",
+      "fps": "Same as RE7",
+      "fps120": true,
+      "rayTracing": true,
+      "hdr": true,
+      "haptics": true,
+      "triggers": true,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": true,
+      "arabicDub": false,
+      "camera": "First-person",
+      "aimAssist": "Same as RE7",
+      "accessibility": "Same as RE7",
+      "notes": "Arabic interface/subtitles listed, no Arabic audio (Steam language list; PS Store language list not directly verified).",
+      "sources": [
+        "https://store.steampowered.com/api/appdetails?appids=564190"
+      ]
+    },
+    "difficulty": {
+      "overall": 5,
+      "combat": 6,
+      "controller": 5,
+      "aiming": 6,
+      "puzzle": 2,
+      "boss": 5,
+      "horror": 6,
+      "jumpscares": 5,
+      "action": 7,
+      "exploration": 3,
+      "resources": 5,
+      "beginner": 5,
+      "estimate": true
+    },
+    "beginner": {
+      "ammo": "Moderate.",
+      "aimAssist": "Same as RE7.",
+      "puzzles": "Few.",
+      "getLost": "Low.",
+      "maps": "Yes.",
+      "checkpoints": "Yes.",
+      "deathPenalty": "Reload.",
+      "inventory": "Same as RE7.",
+      "linearity": "Linear.",
+      "focus": "action"
+    },
+    "difficultyModes": [
+      "Easy",
+      "Normal",
+      "Professional"
+    ],
+    "recommendedDifficulty": "Easy or Normal. Professional unlocks after a clear (per RE Wiki / Shacknews).",
+    "beforeYouStart": [
+      "Play after the RE7 ending."
+    ],
+    "hltb": {
+      "main": 1.4,
+      "extras": 1.7,
+      "completionist": 2.6,
+      "url": "https://howlongtobeat.com/game/49133",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": [
+        {
+          "n": 1,
+          "name": "Single episode",
+          "minutes": null,
+          "desc": "One continuous episode.",
+          "tip": ""
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/49133"
+      },
+      {
+        "label": "Metacritic",
+        "url": "https://www.metacritic.com/game/resident-evil-7-biohazard-not-a-hero/"
+      },
+      {
+        "label": "OpenCritic",
+        "url": "https://opencritic.com/game/5284/resident-evil-7-biohazard-not-a-hero"
+      },
+      {
+        "label": "Resident Evil Wiki: Not a Hero",
+        "url": "https://residentevil.fandom.com/wiki/Not_A_Hero"
+      },
+      {
+        "label": "Steam store API (images, release date, languages)",
+        "url": "https://store.steampowered.com/api/appdetails?appids=564190"
+      }
+    ]
+  },
+  {
+    "id": "re7-eoz",
+    "title": "Resident Evil 7 - End of Zoe",
+    "short": "End of Zoe",
+    "kind": "dlc",
+    "parent": "re7",
+    "releaseDate": "2017-12-12",
+    "storyYear": "2017",
+    "storySort": 2017.61,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/418370/library_600x900_2x.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/530611/header.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/530611/ss_5e68a9d4900146ae220f4a92bec2ad1cd12a10a8.1920x1080.jpg?t=1683527618",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/530611/ss_60bc208efdae0acc3785dfbb9d6e409ef5d58857.1920x1080.jpg?t=1683527618",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/530611/ss_fc98eaaf9d142d5c74b2603bffa8bcb8127d029b.1920x1080.jpg?t=1683527618"
+    ],
+    "trailerId": "rnTL2-k9T44",
+    "gameplayId": null,
+    "overview": "Paid epilogue starring Joe Baker, who fights through the swamps near the Baker estate with his fists. Concludes Zoe's story.",
+    "protagonists": [
+      "joe"
+    ],
+    "supporting": [
+      "Zoe Baker"
+    ],
+    "related": [
+      "re7",
+      "re7-notahero"
+    ],
+    "versions": [
+      {
+        "name": "End of Zoe",
+        "year": 2017,
+        "kind": "original",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "Paid DLC; included in Gold Edition."
+      }
+    ],
+    "recommendedVersion": "Gold Edition.",
+    "needPrevious": "Finish RE7 first.",
+    "newPlayer": "Play after RE7.",
+    "ratings": {
+      "metacritic": 75,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-7-biohazard-end-of-zoe/",
+      "opencritic": 75,
+      "opencriticUrl": "https://opencritic.com/game/5303/resident-evil-7-biohazard-end-of-zoe",
+      "user": 7.2,
+      "userSource": "Metacritic user (PS4 page)",
+      "userUrl": "https://www.metacritic.com/game/resident-evil-7-biohazard-end-of-zoe/"
+    },
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "Part of RE7 PS5 version (if owned).",
+      "resolution": "Same as RE7",
+      "fps": "Same as RE7",
+      "fps120": true,
+      "rayTracing": true,
+      "hdr": true,
+      "haptics": true,
+      "triggers": true,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": true,
+      "arabicDub": false,
+      "camera": "First-person",
+      "aimAssist": "Same as RE7",
+      "accessibility": "Same as RE7",
+      "notes": "Arabic interface/subtitles listed, no Arabic audio (Steam language list; PS Store language list not directly verified).",
+      "sources": [
+        "https://store.steampowered.com/api/appdetails?appids=530611"
+      ]
+    },
+    "difficulty": {
+      "overall": 5,
+      "combat": 6,
+      "controller": 5,
+      "aiming": 4,
+      "puzzle": 2,
+      "boss": 5,
+      "horror": 5,
+      "jumpscares": 4,
+      "action": 7,
+      "exploration": 4,
+      "resources": 5,
+      "beginner": 5,
+      "estimate": true
+    },
+    "beginner": {
+      "ammo": "Mostly melee.",
+      "aimAssist": "Same as RE7.",
+      "puzzles": "Few.",
+      "getLost": "Low-medium (swamp).",
+      "maps": "Yes.",
+      "checkpoints": "Yes.",
+      "deathPenalty": "Reload.",
+      "inventory": "Same as RE7.",
+      "linearity": "Linear.",
+      "focus": "action"
+    },
+    "difficultyModes": [],
+    "recommendedDifficulty": "Unverified: difficulty names for End of Zoe not confirmed.",
+    "beforeYouStart": [
+      "Play after Not a Hero for story order."
+    ],
+    "hltb": {
+      "main": 1.5,
+      "extras": 1.9,
+      "completionist": 4.7,
+      "url": "https://howlongtobeat.com/game/49134",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": [
+        {
+          "n": 1,
+          "name": "Single episode (swamps)",
+          "minutes": null,
+          "desc": "One episode in the swamps.",
+          "tip": ""
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/49134"
+      },
+      {
+        "label": "Metacritic",
+        "url": "https://www.metacritic.com/game/resident-evil-7-biohazard-end-of-zoe/"
+      },
+      {
+        "label": "OpenCritic",
+        "url": "https://opencritic.com/game/5303/resident-evil-7-biohazard-end-of-zoe"
+      },
+      {
+        "label": "Steam store API (images, release date, languages)",
+        "url": "https://store.steampowered.com/api/appdetails?appids=530611"
+      }
+    ]
+  },
+  {
+    "id": "re7-banned",
+    "title": "Resident Evil 7 - Banned Footage Vol. 1 & Vol. 2",
+    "short": "Banned Footage",
+    "kind": "dlc",
+    "parent": "re7",
+    "releaseDate": "2017-01-31",
+    "storyYear": "2017",
+    "storySort": 2017.49,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/418370/library_600x900_2x.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529930/header.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529930/ss_876cfaa38fefcf9db9b2ade8302a4b357b4e7611.1920x1080.jpg?t=1683527202",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529930/ss_437433b3530f9fef55a84831fb9cbd5eb4c90d02.1920x1080.jpg?t=1683527202",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/530610/ss_1df2697d407799afbc0cbbb6680e0c29fbcabdf7.1920x1080.jpg?t=1683527559"
+    ],
+    "trailerId": "SphqDRPAVFY",
+    "gameplayId": null,
+    "overview": "Two packs of short 'found footage' tapes and extra modes. Vol. 1: Nightmare, Bedroom, and the hard mode Ethan Must Die. Vol. 2: 21, Daughters, and Jack's 55th Birthday.",
+    "protagonists": [
+      "clancy"
+    ],
+    "supporting": [
+      "Baker family"
+    ],
+    "related": [
+      "re7"
+    ],
+    "versions": [
+      {
+        "name": "Vol. 1 (PS4)",
+        "year": 2017,
+        "kind": "original",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "PS4 released Jan 31, 2017."
+      },
+      {
+        "name": "Vol. 2 (PS4)",
+        "year": 2017,
+        "kind": "original",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "PS4 released Feb 14, 2017. Both in Gold Edition."
+      }
+    ],
+    "recommendedVersion": "Gold Edition.",
+    "needPrevious": "Best after RE7.",
+    "newPlayer": "Optional side content.",
+    "ratings": {
+      "metacritic": 75,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-7-biohazard-banned-footage-vol-1/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": 6.1,
+      "userSource": "Metacritic user (Vol. 1 PS4 page); Vol. 2: Metascore 67, user 6.7",
+      "userUrl": "https://www.metacritic.com/game/resident-evil-7-biohazard-banned-footage-vol-2/",
+      "notes": "Score shown is Vol. 1. OpenCritic pages not verified."
+    },
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "Part of RE7 PS5 version (if owned).",
+      "resolution": "Same as RE7",
+      "fps": "Same as RE7",
+      "fps120": true,
+      "rayTracing": true,
+      "hdr": true,
+      "haptics": true,
+      "triggers": true,
+      "sizeGB": null,
+      "psvr2": "No (PSVR1 on PS4 version; Jack's 55th Birthday never supported VR)",
+      "arabicSubs": true,
+      "arabicDub": false,
+      "camera": "First-person",
+      "aimAssist": "Same as RE7",
+      "accessibility": "Same as RE7",
+      "notes": "Arabic interface/subtitles listed, no Arabic audio (Steam language list; PS Store language list not directly verified).",
+      "sources": [
+        "https://store.steampowered.com/api/appdetails?appids=529930",
+        "https://store.steampowered.com/api/appdetails?appids=530610"
+      ]
+    },
+    "difficulty": {
+      "overall": 6,
+      "combat": 5,
+      "controller": 4,
+      "aiming": 5,
+      "puzzle": 5,
+      "boss": 4,
+      "horror": 8,
+      "jumpscares": 7,
+      "action": 4,
+      "exploration": 4,
+      "resources": 6,
+      "beginner": 4,
+      "estimate": true
+    },
+    "beginner": {
+      "ammo": "Varies by tape.",
+      "aimAssist": "Same as RE7.",
+      "puzzles": "Bedroom is a puzzle escape; 21 is a card game.",
+      "getLost": "Low.",
+      "maps": "Varies.",
+      "checkpoints": "Varies.",
+      "deathPenalty": "Restart tape/mode.",
+      "inventory": "Varies.",
+      "linearity": "Short, self-contained.",
+      "focus": "mixed"
+    },
+    "difficultyModes": [],
+    "recommendedDifficulty": "N/A (each tape has its own rules; Ethan Must Die is very hard).",
+    "beforeYouStart": [
+      "Skip Ethan Must Die unless you like extreme challenge."
+    ],
+    "hltb": {
+      "main": 3.1,
+      "extras": 5.6,
+      "completionist": 13,
+      "url": "https://howlongtobeat.com/game/49131",
+      "dlc": [
+        {
+          "name": "Banned Footage Vol. 1",
+          "hours": 1.5
+        },
+        {
+          "name": "Banned Footage Vol. 2",
+          "hours": 1.6
+        }
+      ]
+    },
+    "chapters": {
+      "official": true,
+      "label": "Chapters",
+      "items": [
+        {
+          "n": 1,
+          "name": "Nightmare (Vol. 1)",
+          "minutes": null,
+          "desc": "Survive waves in a basement.",
+          "tip": ""
+        },
+        {
+          "n": 2,
+          "name": "Bedroom (Vol. 1)",
+          "minutes": null,
+          "desc": "Escape-room style puzzle.",
+          "tip": ""
+        },
+        {
+          "n": 3,
+          "name": "Ethan Must Die (Vol. 1)",
+          "minutes": null,
+          "desc": "Very hard bonus mode.",
+          "tip": ""
+        },
+        {
+          "n": 4,
+          "name": "21 (Vol. 2)",
+          "minutes": null,
+          "desc": "Deadly card game.",
+          "tip": ""
+        },
+        {
+          "n": 5,
+          "name": "Daughters (Vol. 2)",
+          "minutes": null,
+          "desc": "Story tape.",
+          "tip": ""
+        },
+        {
+          "n": 6,
+          "name": "Jack's 55th Birthday (Vol. 2)",
+          "minutes": null,
+          "desc": "Comedic bonus mode.",
+          "tip": ""
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "HowLongToBeat Vol.1",
+        "url": "https://howlongtobeat.com/game/49131"
+      },
+      {
+        "label": "HowLongToBeat Vol.2",
+        "url": "https://howlongtobeat.com/game/49132"
+      },
+      {
+        "label": "Metacritic Vol.1",
+        "url": "https://www.metacritic.com/game/resident-evil-7-biohazard-banned-footage-vol-1/"
+      },
+      {
+        "label": "Metacritic Vol.2",
+        "url": "https://www.metacritic.com/game/resident-evil-7-biohazard-banned-footage-vol-2/"
+      },
+      {
+        "label": "Steam store API (images, release date, languages)",
+        "url": "https://store.steampowered.com/api/appdetails?appids=529930"
+      },
+      {
+        "label": "Steam store API (images, release date, languages)",
+        "url": "https://store.steampowered.com/api/appdetails?appids=530610"
+      }
+    ]
+  },
+  {
+    "id": "re8",
+    "title": "Resident Evil Village",
+    "short": "RE Village",
+    "kind": "original",
+    "parent": null,
+    "releaseDate": "2021-05-07",
+    "storyYear": "2021 (Feb)",
+    "storySort": 2021.1,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/library_600x900_2x.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_d25704b01be292d1337df4fea0fba2aab322b58a.1920x1080.jpg?t=1776927117",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_8113ec993ec474055c4cdce5ee86f91f7cf6663f.1920x1080.jpg?t=1776927117",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_50283e6df9d2f3f24ff4a1a36a94ae307e21cee8.1920x1080.jpg?t=1776927117"
+    ],
+    "trailerId": "KkWsga0ja-8",
+    "gameplayId": "dRpXEc-EJow",
+    "overview": "Ethan Winters' life is shattered again, and he follows a trail into a snowbound European village ruled by four strange lords. A mix of RE7-style horror and RE4-style action, played in first person (third-person option via Winters' Expansion).",
+    "protagonists": [
+      "ethan"
+    ],
+    "supporting": [
+      "Mother Miranda",
+      "Lady Dimitrescu",
+      "Donna Beneviento",
+      "Salvatore Moreau",
+      "Karl Heisenberg",
+      "The Duke",
+      "Chris Redfield"
+    ],
+    "related": [
+      "re7",
+      "re8-sor"
+    ],
+    "versions": [
+      {
+        "name": "Village PS4",
+        "year": 2021,
+        "kind": "original",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "PS4 & PS5 bundle on store."
+      },
+      {
+        "name": "Village PS5",
+        "year": 2021,
+        "kind": "original",
+        "ps": "PS5",
+        "sameStory": "yes",
+        "notes": "Native."
+      },
+      {
+        "name": "Gold Edition",
+        "year": 2022,
+        "kind": "gold",
+        "ps": "PS5",
+        "sameStory": "yes",
+        "notes": "Adds Winters' Expansion (Shadows of Rose, third-person mode, Mercenaries Additional Orders)."
+      }
+    ],
+    "recommendedVersion": "PS5 Gold Edition.",
+    "needPrevious": "Play RE7 first (direct sequel).",
+    "newPlayer": "OK start, but RE7 first gives more story context.",
+    "ratings": {
+      "metacritic": 84,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-village/",
+      "opencritic": 84,
+      "opencriticUrl": "https://opencritic.com/game/10995/resident-evil-village",
+      "user": 8.4,
+      "userSource": "Metacritic user (PS5 page, 5,809 ratings)",
+      "userUrl": "https://www.metacritic.com/game/resident-evil-village/",
+      "notes": "Metacritic PS5 page (108 critic reviews)."
+    },
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "PS4 owners can upgrade (PS4 & PS5 store bundle).",
+      "resolution": "4K checkerboard (Capcom target 4K/60; 4K/45 with RT, measured near 60)",
+      "fps": "60 fps target; ray tracing toggle; 120Hz toggle only on PS5 Pro (update 1.210)",
+      "fps120": false,
+      "rayTracing": true,
+      "hdr": true,
+      "haptics": true,
+      "triggers": true,
+      "sizeGB": 27.4,
+      "psvr2": "Yes - free VR Mode for PS VR2 (Feb 2023, launched with PS VR2)",
+      "arabicSubs": true,
+      "arabicDub": false,
+      "camera": "First-person (third-person mode via Winters' Expansion)",
+      "aimAssist": "Aim assist option on console (unverified details).",
+      "accessibility": "Casual mode; full list unverified.",
+      "notes": "Launch install ~27.4 GB (PlayStation Game Size); later reports cite ~32.6 GB with updates. Arabic interface/subtitles listed, no Arabic audio (Steam language list; PS Store language list not directly verified).",
+      "sources": [
+        "https://www.thesixthaxis.com/2021/04/16/resident-evil-village-45fps-ray-tracing-ps5-xbox-series-x-graphics-modes-resolutions/",
+        "https://www.gamesradar.com/resident-evil-8-supports-4k-ray-tracing-with-adaptive-triggers-on-ps5",
+        "https://mp1st.com/title-updates-and-patches/resident-evil-village-update-1-210-rolled-out-for-ps5-pro-support",
+        "https://www.gamesradar.com/resident-evil-village-install-size",
+        "https://uploadvr.com/resident-evil-4-remake-vr-mode-release-date/",
+        "https://store.steampowered.com/api/appdetails?appids=1196590"
+      ]
+    },
+    "difficulty": {
+      "overall": 5,
+      "combat": 6,
+      "controller": 5,
+      "aiming": 5,
+      "puzzle": 4,
+      "boss": 6,
+      "horror": 7,
+      "jumpscares": 6,
+      "action": 7,
+      "exploration": 7,
+      "resources": 4,
+      "beginner": 7,
+      "estimate": true
+    },
+    "beginner": {
+      "ammo": "Fairly generous; buy from the Duke.",
+      "aimAssist": "Option on console.",
+      "puzzles": "Light to medium.",
+      "getLost": "Low-medium; village hub.",
+      "maps": "Yes.",
+      "checkpoints": "Autosaves + save points.",
+      "deathPenalty": "Reload checkpoint.",
+      "inventory": "Attaché case like RE4.",
+      "linearity": "Hub village with linear lord areas.",
+      "focus": "mixed"
+    },
+    "difficultyModes": [
+      "Casual",
+      "Standard",
+      "Hardcore",
+      "Village of Shadows"
+    ],
+    "recommendedDifficulty": "Casual for players new to controller aiming; Standard otherwise. Village of Shadows unlocks after a clear.",
+    "beforeYouStart": [
+      "Block (L1) to cut damage.",
+      "Sell treasures to the Duke and upgrade one main gun.",
+      "House Beneviento is the scariest part; it has no combat."
+    ],
+    "hltb": {
+      "main": 9.9,
+      "extras": 13,
+      "completionist": 38.4,
+      "url": "https://howlongtobeat.com/game/80038",
+      "dlc": [
+        {
+          "name": "Shadows of Rose",
+          "hours": 3
+        }
+      ]
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": [
+        {
+          "n": 1,
+          "name": "Village",
+          "minutes": null,
+          "desc": "Hub area; you return here between lord areas.",
+          "tip": "Explore for treasures."
+        },
+        {
+          "n": 2,
+          "name": "Castle Dimitrescu",
+          "minutes": null,
+          "desc": "First lord's area.",
+          "tip": ""
+        },
+        {
+          "n": 3,
+          "name": "House Beneviento",
+          "minutes": null,
+          "desc": "Puzzle-horror section with no weapons.",
+          "tip": ""
+        },
+        {
+          "n": 4,
+          "name": "Moreau's Reservoir",
+          "minutes": null,
+          "desc": "Third lord's area.",
+          "tip": ""
+        },
+        {
+          "n": 5,
+          "name": "Heisenberg's Factory",
+          "minutes": null,
+          "desc": "Combat-heavy late game.",
+          "tip": "Stock up on ammo."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/80038"
+      },
+      {
+        "label": "Metacritic",
+        "url": "https://www.metacritic.com/game/resident-evil-village/"
+      },
+      {
+        "label": "OpenCritic",
+        "url": "https://opencritic.com/game/10995/resident-evil-village"
+      },
+      {
+        "label": "Steam store API (images, release date, languages)",
+        "url": "https://store.steampowered.com/api/appdetails?appids=1196590"
+      },
+      {
+        "label": "MP1st: Village PS5 Pro update",
+        "url": "https://mp1st.com/title-updates-and-patches/resident-evil-village-update-1-210-rolled-out-for-ps5-pro-support"
+      }
+    ]
+  },
+  {
+    "id": "re8-sor",
+    "title": "Resident Evil Village - Shadows of Rose (Winters' Expansion)",
+    "short": "Shadows of Rose",
+    "kind": "dlc",
+    "parent": "re8",
+    "releaseDate": "2022-10-28",
+    "storyYear": "~16 years after Village (approx. 2037; unverified)",
+    "storySort": 2037,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/library_600x900_2x.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731080/header.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731080/ss_e0fc138ed38ddee0441732c91897f97e3c1ff48d.1920x1080.jpg?t=1776927212",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731080/ss_3e061c1c4ea02edba8cb849c31bfb74376365ec4.1920x1080.jpg?t=1776927212",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731080/ss_388f0aae03c543018fd7cdca5a8facd61c2e07fc.1920x1080.jpg?t=1776927212"
+    ],
+    "trailerId": "t9ZwlJvuIow",
+    "gameplayId": "0L9K4HXdML4",
+    "overview": "A grown-up Rose, Ethan's daughter, enters a strange world built from memories to free herself from her powers. Third-person story DLC sold in Winters' Expansion, which also adds third-person mode to Village.",
+    "protagonists": [
+      "rose"
+    ],
+    "supporting": [
+      "Michael (mysterious ally)"
+    ],
+    "related": [
+      "re8"
+    ],
+    "versions": [
+      {
+        "name": "Winters' Expansion",
+        "year": 2022,
+        "kind": "original",
+        "ps": "PS5",
+        "sameStory": "yes",
+        "notes": "Paid DLC; part of Village Gold Edition."
+      }
+    ],
+    "recommendedVersion": "Village Gold Edition.",
+    "needPrevious": "Finish Village first.",
+    "newPlayer": "Play after Village.",
+    "ratings": {
+      "metacritic": 73,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-village-winters-expansion/",
+      "opencritic": 74,
+      "opencriticUrl": "https://opencritic.com/game/13876/resident-evil-village-shadows-of-rose-winters-expansion",
+      "user": 6.6,
+      "userSource": "Metacritic user (Winters' Expansion PS5 page)",
+      "userUrl": "https://www.metacritic.com/game/resident-evil-village-winters-expansion/"
+    },
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "DLC for Village.",
+      "resolution": "Same as Village",
+      "fps": "Same as Village",
+      "fps120": false,
+      "rayTracing": true,
+      "hdr": true,
+      "haptics": true,
+      "triggers": true,
+      "sizeGB": null,
+      "psvr2": "No (VR Mode covers the main game only; unverified)",
+      "arabicSubs": true,
+      "arabicDub": false,
+      "camera": "Third-person over-shoulder",
+      "aimAssist": "Same as Village",
+      "accessibility": "Same as Village",
+      "notes": "Arabic interface/subtitles listed, no Arabic audio (Steam language list; PS Store language list not directly verified).",
+      "sources": [
+        "https://store.steampowered.com/api/appdetails?appids=1731080"
+      ]
+    },
+    "difficulty": {
+      "overall": 5,
+      "combat": 5,
+      "controller": 5,
+      "aiming": 5,
+      "puzzle": 5,
+      "boss": 5,
+      "horror": 7,
+      "jumpscares": 6,
+      "action": 5,
+      "exploration": 5,
+      "resources": 5,
+      "beginner": 6,
+      "estimate": true
+    },
+    "beginner": {
+      "ammo": "Moderate.",
+      "aimAssist": "Same as Village.",
+      "puzzles": "Several in the house section.",
+      "getLost": "Low.",
+      "maps": "Yes.",
+      "checkpoints": "Yes.",
+      "deathPenalty": "Reload.",
+      "inventory": "Attaché case.",
+      "linearity": "Linear.",
+      "focus": "horror"
+    },
+    "difficultyModes": [],
+    "recommendedDifficulty": "Unverified: difficulty names not confirmed; pick the easiest if new to aiming.",
+    "beforeYouStart": [
+      "Finish Village first - full spoilers."
+    ],
+    "hltb": {
+      "main": 3,
+      "extras": 3.3,
+      "completionist": 3.4,
+      "url": "https://howlongtobeat.com/game/114920",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": [
+        {
+          "n": 1,
+          "name": "Castle Dimitrescu",
+          "minutes": null,
+          "desc": "A reimagined castle.",
+          "tip": ""
+        },
+        {
+          "n": 2,
+          "name": "House Beneviento",
+          "minutes": null,
+          "desc": "Puzzle-horror section.",
+          "tip": ""
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/114920"
+      },
+      {
+        "label": "Metacritic",
+        "url": "https://www.metacritic.com/game/resident-evil-village-winters-expansion/"
+      },
+      {
+        "label": "OpenCritic",
+        "url": "https://opencritic.com/game/13876/resident-evil-village-shadows-of-rose-winters-expansion"
+      },
+      {
+        "label": "Steam store API (images, release date, languages)",
+        "url": "https://store.steampowered.com/api/appdetails?appids=1731080"
+      },
+      {
+        "label": "TheGamer SoR House walkthrough",
+        "url": "https://www.thegamer.com/resident-evil-village-shadows-of-rose-house-walkthrough-puzzles-guide/"
+      }
+    ]
+  },
+  {
+    "id": "re9",
+    "title": "Resident Evil Requiem",
+    "short": "RE Requiem",
+    "kind": "original",
+    "parent": null,
+    "releaseDate": "2026-02-27",
+    "storyYear": "~30 years after Raccoon City (approx.)",
+    "storySort": 2028,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ed3b2cae7d15f598f41006f5f1e605ec5517b5e4/library_capsule_2x.jpg",
+    "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/90d7401b621e98bd61b2f66616ffafcb58d75fd7/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.1920x1080.jpg?t=1779840172",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.1920x1080.jpg?t=1779840172",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/e7b791b703759aebe774b813eb29a364008552b8/ss_e7b791b703759aebe774b813eb29a364008552b8.1920x1080.jpg?t=1779840172"
+    ],
+    "trailerId": "POz1-EmLsTY",
+    "gameplayId": "i9HIc7GZLa0",
+    "overview": "FBI analyst Grace Ashcroft investigates mysterious deaths linked to her past, while Leon S. Kennedy returns to the ruins of Raccoon City. Grace's sections are slow-burn survival horror; Leon's are action-focused. Each character can be played in first or third person.",
+    "protagonists": [
+      "grace",
+      "leon"
+    ],
+    "supporting": [
+      "Victor Gideon",
+      "Emily",
+      "Alyssa Ashcroft"
+    ],
+    "related": [
+      "re2r",
+      "re3r",
+      "re4r"
+    ],
+    "versions": [
+      {
+        "name": "Resident Evil Requiem",
+        "year": 2026,
+        "kind": "original",
+        "ps": "PS5",
+        "sameStory": "yes",
+        "notes": "PS5 only on PlayStation (no PS4). Also Xbox Series, PC, Switch 2."
+      }
+    ],
+    "recommendedVersion": "PS5 (PS5 Pro gets RT and 120 fps modes).",
+    "needPrevious": "Recommended: RE2 Remake (Leon, Raccoon City) and RE4 Remake. Not strictly required.",
+    "newPlayer": "Playable as a first game, but series callbacks land better after RE2/RE3/RE4.",
+    "ratings": {
+      "metacritic": 89,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-requiem/",
+      "opencritic": 89,
+      "opencriticUrl": "https://opencritic.com/game/18716/resident-evil-requiem",
+      "user": 9.3,
+      "userSource": "Metacritic user (19,363 ratings; default page, reviews shown are PS5)",
+      "userUrl": "https://www.metacritic.com/game/resident-evil-requiem/",
+      "notes": "Metacritic 89 from 136 critic reviews on default page; PS5-specific breakdown not confirmed."
+    },
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "PS5 native; free PS5 Pro enhancements.",
+      "resolution": "Base PS5: 4K/60 reported (not confirmed by Capcom). PS5 Pro: 4K with RT at 60 fps, or no RT up to 120 fps (avg ~90).",
+      "fps": "60 fps base PS5; PS5 Pro up to 120 fps without RT",
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": true,
+      "haptics": true,
+      "triggers": true,
+      "sizeGB": 72.88,
+      "psvr2": "No",
+      "arabicSubs": true,
+      "arabicDub": false,
+      "camera": "First-person or third-person, switchable per character at any time (default: Grace 1st, Leon 3rd)",
+      "aimAssist": "Casual mode has strong auto-aim; separate aim-assist toggle unverified.",
+      "accessibility": "Casual mode with assist options; per-character camera choice; full list unverified.",
+      "notes": "Ray tracing on consoles reported as PS5 Pro only (fps120 and RT true on Pro only). Install 72.88 GB per PlayStation Game Size leak (pre-launch). Arabic interface/subtitles listed, no Arabic audio (Steam language list; PS Store language list not directly verified). Steam lists full audio only for EN/FR/IT/DE/ES/LatAm/PT-BR/RU/ZH-S/JA.",
+      "sources": [
+        "https://www.vice.com/en/article/resident-evil-requiem-ps5-performance-confirmed-resolution-fps-ps5-pro-details/",
+        "https://www.tweaktown.com/news/109913/resident-evil-requiem-has-ps5-pro-modes-for-rt-at-up-to-60fps-or-without-rt-up-to-120fps/index.html",
+        "https://news.instant-gaming.com/en/articles/18206-ray-tracing-on-resident-evil-requiem-is-exclusive-to-the-ps5-pro-on-consoles",
+        "https://www.pushsquare.com/news/2026/02/resident-evil-requiem-is-the-biggest-download-in-series-history-on-ps5",
+        "https://www.gamesradar.com/games/resident-evil/resident-evil-requiem-is-playable-in-first-and-third-person-letting-you-toggle-between-perspectives-whenever-you-want-in-the-options-menu",
+        "https://store.steampowered.com/api/appdetails?appids=3764200"
+      ]
+    },
+    "difficulty": {
+      "overall": 6,
+      "combat": 6,
+      "controller": 5,
+      "aiming": 6,
+      "puzzle": 5,
+      "boss": 6,
+      "horror": 8,
+      "jumpscares": 7,
+      "action": 7,
+      "exploration": 6,
+      "resources": 6,
+      "beginner": 7,
+      "estimate": true
+    },
+    "beginner": {
+      "ammo": "Scarce for Grace, plentiful for Leon.",
+      "aimAssist": "Strong auto-aim on Casual.",
+      "puzzles": "Medium.",
+      "getLost": "Low-medium; 4 linear main areas.",
+      "maps": "Yes.",
+      "checkpoints": "Autosaves (ink ribbons needed only in Standard Classic).",
+      "deathPenalty": "Reload checkpoint.",
+      "inventory": "Limited for Grace.",
+      "linearity": "Linear main areas with sub-areas; no chapter select after the story.",
+      "focus": "mixed"
+    },
+    "difficultyModes": [
+      "Casual",
+      "Standard (Modern)",
+      "Standard (Classic)",
+      "Insanity"
+    ],
+    "recommendedDifficulty": "Casual if new to controller aiming (strong auto-aim, frequent autosaves); Standard (Modern) otherwise. Insanity unlocks after a clear.",
+    "beforeYouStart": [
+      "Try third person for Grace if first person is too scary - you can switch any time.",
+      "Grace should avoid fights; Leon can fight and parry.",
+      "There is no chapter select; collect items as you go."
+    ],
+    "hltb": {
+      "main": 11.1,
+      "extras": 14,
+      "completionist": 31.9,
+      "url": "https://howlongtobeat.com/game/169267",
+      "dlc": [
+        {
+          "name": "Leon Must Die Forever (free bonus mode)",
+          "hours": 1
+        }
+      ]
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": [
+        {
+          "n": 1,
+          "name": "Wrenwood",
+          "minutes": null,
+          "desc": "Opening area.",
+          "tip": ""
+        },
+        {
+          "n": 2,
+          "name": "Rhodes Hill - Care Center",
+          "minutes": null,
+          "desc": "A long section in a care facility.",
+          "tip": "One of the longest stretches."
+        },
+        {
+          "n": 3,
+          "name": "Rhodes Hill - Care Center Basement",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 4,
+          "name": "Rhodes Hill - Care Center Courtyard",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 5,
+          "name": "Rhodes Hill - Water Treatment Plant",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 6,
+          "name": "Raccoon City - East Raccoon City",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 7,
+          "name": "Raccoon City - Raccoon City Center",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 8,
+          "name": "Orphanage",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 9,
+          "name": "Raccoon City - Side Street",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 10,
+          "name": "ARK",
+          "minutes": null,
+          "desc": "Final area.",
+          "tip": "No chapter select afterwards."
+        }
+      ]
+    },
+    "campaignsNote": "One campaign that switches between Grace (horror, stealth) and Leon (action). Capcom said the split is close to even; some reviewers say the second half leans toward Leon. DLC status (as of 2026-12-08): free 'Leon Must Die Forever' bonus mode (May 8, 2026) and Photo Mode (March 2026) are out; a story expansion is confirmed in development with no official release date (late-2027 timing is only a rumor).",
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/169267"
+      },
+      {
+        "label": "HowLongToBeat Leon Must Die Forever",
+        "url": "https://howlongtobeat.com/game/185700"
+      },
+      {
+        "label": "Metacritic",
+        "url": "https://www.metacritic.com/game/resident-evil-requiem/"
+      },
+      {
+        "label": "OpenCritic",
+        "url": "https://opencritic.com/game/18716/resident-evil-requiem"
+      },
+      {
+        "label": "Steam store API (images, release date, languages)",
+        "url": "https://store.steampowered.com/api/appdetails?appids=3764200"
+      },
+      {
+        "label": "PowerPyx walkthrough (area list)",
+        "url": "https://www.powerpyx.com/resident-evil-requiem-100-walkthrough/"
+      },
+      {
+        "label": "VGC difficulty modes",
+        "url": "https://www.videogameschronicle.com/guide/resident-evil-9-requiem-difficulty-modes-modern-classic/"
+      },
+      {
+        "label": "Gematsu: Leon Must Die Forever",
+        "url": "https://www.gematsu.com/2026/05/resident-evil-requiem-leon-must-die-forever-update-now-available"
+      },
+      {
+        "label": "Push Square: story DLC confirmed",
+        "url": "https://www.pushsquare.com/news/2026/03/resident-evil-requiem-story-dlc-confirmed-bonus-mode-in-may"
+      },
+      {
+        "label": "Wccftech: story DLC late-2027 rumor",
+        "url": "https://wccftech.com/resident-evil-requiem-story-dlc-late-2027-release/"
+      },
+      {
+        "label": "PC Gamer: Requiem length",
+        "url": "https://www.pcgamer.com/games/resident-evil/in-a-sea-of-needlessly-long-videogames-resident-evil-requiem-proves-that-10-hours-is-all-you-need-if-youre-able-to-make-every-second-count"
+      }
+    ]
+  }
+]
