@@ -1,0 +1,42 @@
+# RE PS5 Companion — announcement promo (~65s), for YouTube (16:9) and LinkedIn (1:1 via publish).
+beats:
+- say: Thirty years of Resident Evil. Where does a new player even start?
+  actions:
+  - {type: wait, ms: 1200}
+- say: I built a free companion that plans the whole journey on PS5.
+  zoom: true
+  actions:
+  - {type: hover, selector: '.hero .btn-primary'}
+  - {type: wait, ms: 1200}
+- say: Play the modern remakes. Watch verified recaps for the rest — in Arabic or English.
+  actions:
+  - {type: click, selector: '.side nav a[href="#/journey"]'}
+  - {type: wait, ms: 1200}
+  - {type: scrollby, dy: 700}
+  - {type: wait, ms: 1200}
+- say: Every game gets a beginner difficulty profile and its PS5 details.
+  zoom: true
+  actions:
+  - {type: click, selector: '.side nav a[href="#/games"]'}
+  - {type: wait, ms: 900}
+  - {type: click, selector: '.gcard >> nth=12'}
+  - {type: wait, ms: 1200}
+  - {type: click, selector: '.tabs button:nth-child(4)'}
+  - {type: wait, ms: 1800}
+  - {type: click, selector: '.drawer-close'}
+- say: It checks PS Plus by region, compares Egyptian store prices, and builds the cheapest buying plan.
+  actions:
+  - {type: click, selector: '.side nav a[href="#/planner"]'}
+  - {type: wait, ms: 900}
+  - {type: scrollby, dy: 520}
+  - {type: wait, ms: 1800}
+- say: A spoiler-safe character map. A chapter tracker. All of it saved in your browser.
+  actions:
+  - {type: click, selector: '.side nav a[href="#/characters"]'}
+  - {type: wait, ms: 1600}
+  - {type: click, selector: '.side nav a[href="#/missions"]'}
+  - {type: wait, ms: 1400}
+- say: Open source and free. Link below. Start with Resident Evil 2.
+  actions:
+  - {type: click, selector: '.side nav a[href="#/dashboard"]'}
+  - {type: wait, ms: 2000}
