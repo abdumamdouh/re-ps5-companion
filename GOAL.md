@@ -8,7 +8,7 @@ commits, pushes, redeploys to Vercel.
 
 | # | Item | Status | Notes |
 | - | ---- | ------ | ----- |
-| 1 | Research: games DB (versions, dates, story year, HLTB, ratings, PS5 tech, difficulty modes, chapters) | not started | |
+| 1 | Research: games DB (versions, dates, story year, HLTB, ratings, PS5 tech, difficulty modes, chapters) | in progress | modern done (11 entries); classic pending |
 | 2 | Research: PS Plus availability (US/UK/SA/AE) + official PS Store prices | not started | |
 | 3 | Research: Egyptian stores (playpack.store first) prices + shared-account rules | not started | |
 | 4 | Research: YouTube recaps (Arabic + English), real IDs, durations, channels | done | 50 oEmbed-verified videos + 25 characters |
@@ -28,3 +28,4 @@ commits, pushes, redeploys to Vercel.
 
 ## Loop log
 - 2026-12-08 tick 1: scaffolded repo, schema, 4 research agents, all 12 pages coded (awaiting games/prices data); repo pushed public.
+- 2026-12-08 tick 2: modern games DB merged, drawer verified, first Vercel prod deploy live at https://re-ps5-companion.vercel.app
