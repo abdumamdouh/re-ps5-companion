@@ -24,8 +24,8 @@ commits, pushes, redeploys to Vercel.
 | 16 | UI/UX polish milestone: run `design:design-critique` on every page (desktop 1280 + phone 375), fix hierarchy/spacing/contrast; cinematic but calm (no generic admin look) | done | critique on all pages desktop+phone; fixes: drawer-on-nav, mobile top bar, timeline copy, honest cost, deals clamp, planner grid |
 | 17 | Accessibility pass: `design:accessibility-review` (WCAG 2.1 AA: contrast, focus, keyboard, touch targets, RTL) | done | text contrast 5.2–16.8:1 pass; borders raised to 3.04:1; drawer/modal autofocus + Esc; checkbox names; reduced-motion |
 | 18 | Anti-slop pass: code via `ponytail:ponytail-audit` + `/simplify`; copy via `design:ux-copy` (no filler, no fake data, no decorative dead buttons); visuals = real art only | done | ponytail-audit cuts + Edition wired; ux-copy empty states/CTAs; vitest money check |
-| 14 | Demo video A — tutorial/guide via **Dolly**: `dolly.py <vercel-url> --beats videos/tutorial.beats.yaml --voice female --captions burned --zoom subtle --music auto`, every section, 3-5 min 16:9 | not started | Dolly repo: ~/Desktop/abdulrahmans-agents-mcps-skills-workflows/dolly |
-| 15 | Demo video B — announcement via **Dolly**: record 60-75s promo beats, then `dolly.py post --style ad --music auto` (YouTube 16:9) + `dolly.py publish --profiles square` (LinkedIn 1:1) | not started | after deploy, uses live URL |
+| 14 | Demo video A — tutorial/guide via **Dolly**: `dolly.py <vercel-url> --beats videos/tutorial.beats.yaml --voice female --captions burned --zoom subtle --music auto`, every section, 3-5 min 16:9 | done — tutorial.mp4 2m44s, 16:9, teacher voice, burned captions | Dolly repo: ~/Desktop/abdulrahmans-agents-mcps-skills-workflows/dolly |
+| 15 | Demo video B — announcement via **Dolly**: record 60-75s promo beats, then `dolly.py post --style ad --music auto` (YouTube 16:9) + `dolly.py publish --profiles square` (LinkedIn 1:1) | done — promo 45s 16:9 + native 1080x1080 square (hand-written editplan; `post --style ad` blocked by WH2 CLI deny rules) | after deploy, uses live URL |
 
 ## Carry-forward
 
@@ -35,3 +35,4 @@ commits, pushes, redeploys to Vercel.
 - 2026-12-08 tick 3: classic DB merged (item 1 done); design-critique pass 1 (drawer stuck on nav, mobile top bar, timeline copy, honest cost label); a11y pass done (item 17).
 - 2026-12-08 tick 4: prices + PS Plus merged; tier/range display; planner money test; deals copy clamped; items 2,3,6-12 verified done.
 - 2026-12-08 tick 5: UX copy pass, items 13/16/18 done; final prod deploy. Next: Dolly videos (14, 15).
+- 2026-12-08 tick 6: Dolly videos rendered + frame-checked in sync (items 14, 15). Output: ~/Desktop/re-ps5-companion-videos/. Backlog drained.

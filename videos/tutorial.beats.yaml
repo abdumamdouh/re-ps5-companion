@@ -1,105 +1,115 @@
 # RE PS5 Companion — user guide (~3.5 min). Only `beats:` is read; flags come from the CLI.
 beats:
-- say: This is the Resident Evil PS5 Companion — a free guide for new players. It tells you what to play, what to watch, and what to buy, in the right order.
-  actions:
-  - {type: wait, ms: 1500}
-- say: The dashboard answers the big question first. Your next game is Resident Evil 2 Remake. You see its length, its difficulty, whether PS Plus covers it, and the best verified price.
+- say: This is the Resident Evil PS5 Companion — a free guide for new players. It tells you what to play, what to
+    watch, and what to buy, in the right order.
+  actions: []
+- say: The dashboard answers the big question first. Your next game is Resident Evil 2 Remake. You see its length,
+    its difficulty, whether PS Plus covers it, and the best verified price.
   zoom: true
   actions:
-  - {type: hover, selector: '.hero .row.wrap'}
-  - {type: wait, ms: 2500}
-  - {type: scrollby, dy: 420}
-  - {type: wait, ms: 2500}
-- say: Below that, four numbers track the whole franchise — your progress, the hours left to play, the recap minutes left to watch, and the money left to spend.
+  - type: scrollby
+    dy: 420
+- say: Below that, four numbers track the whole franchise — your progress, the hours left to play, the recap minutes
+    left to watch, and the money left to spend.
   actions:
-  - {type: hover, selector: '.stats .stat:nth-child(2)'}
-  - {type: wait, ms: 2000}
-  - {type: scrollby, dy: 500}
-  - {type: wait, ms: 2000}
-- say: Open My Journey. The default mode is Modern Games Only. You play the remakes, and you watch short story recaps for the older games. Red cards mean play. Blue cards mean watch.
+  - type: scrollby
+    dy: 500
+- say: Open My Journey. The default mode is Modern Games Only. You play the remakes, and you watch short story recaps
+    for the older games. Red cards mean play. Blue cards mean watch.
   actions:
-  - {type: click, selector: '.side nav a[href="#/journey"]'}
-  - {type: wait, ms: 1800}
-  - {type: scrollby, dy: 600}
-  - {type: wait, ms: 2200}
-- say: Three more modes are one click away — the best overall experience, the full chronological story, and the original release order.
+  - type: click
+    selector: .side nav a[href="#/journey"]
+  - type: scrollby
+    dy: 600
+- say: Three more modes are one click away — the best overall experience, the full chronological story, and the
+    original release order.
   actions:
-  - {type: click, selector: '.seg-wide button:nth-child(3)'}
-  - {type: wait, ms: 2200}
-  - {type: click, selector: '.seg-wide button:nth-child(1)'}
-  - {type: wait, ms: 1200}
-- say: Click any game to open its full profile. Here are the versions, the PS5 details, and a difficulty profile made for a first-time player with a DualSense.
+  - type: click
+    selector: .seg-wide button:nth-child(3)
+  - type: click
+    selector: .seg-wide button:nth-child(1)
+- say: Click any game to open its full profile. Here are the versions, the PS5 details, and a difficulty profile
+    made for a first-time player with a DualSense.
   zoom: true
   actions:
-  - {type: click, selector: '.side nav a[href="#/games"]'}
-  - {type: wait, ms: 1500}
-  - {type: click, selector: '.gcard >> nth=12'}
-  - {type: wait, ms: 2000}
-  - {type: click, selector: '.tabs button:nth-child(4)'}
-  - {type: wait, ms: 2500}
-  - {type: click, selector: '.tabs button:nth-child(3)'}
-  - {type: wait, ms: 2000}
-  - {type: click, selector: '.drawer-close'}
-- say: The Watchlist holds every recap you need, in order. Arabic videos come first, with English alternatives. Each one plays right here, and you can mark it as watched.
+  - type: click
+    selector: .side nav a[href="#/games"]
+  - type: click
+    selector: .gcard:has-text("RE4 Remake") >> nth=0
+  - type: click
+    selector: .tabs button:nth-child(4)
+  - type: click
+    selector: .tabs button:nth-child(3)
+  - type: click
+    selector: .drawer-close
+- say: The Watchlist holds every recap you need, in order. Arabic videos come first, with English alternatives.
+    Each one plays right here, and you can mark it as watched.
   actions:
-  - {type: click, selector: '.side nav a[href="#/watchlist"]'}
-  - {type: wait, ms: 2000}
-  - {type: scrollby, dy: 380}
-  - {type: wait, ms: 1500}
-  - {type: click, selector: '.video-thumb >> nth=0'}
-  - {type: wait, ms: 5000}
-  - {type: click, selector: '.modal .icon-btn'}
-- say: While you play, the Mission Tracker follows each chapter. Tick a chapter and the campaign percentage updates automatically.
+  - type: click
+    selector: .side nav a[href="#/watchlist"]
+  - type: scrollby
+    dy: 380
+  - type: click
+    selector: .video-thumb >> nth=0
+  - type: click
+    selector: .modal .icon-btn
+- say: While you play, the Mission Tracker follows each chapter. Tick a chapter and the campaign percentage updates
+    automatically.
   zoom: true
   actions:
-  - {type: click, selector: '.side nav a[href="#/missions"]'}
-  - {type: wait, ms: 1500}
-  - {type: click, selector: '.chapter input[type=checkbox] >> nth=0'}
-  - {type: wait, ms: 900}
-  - {type: click, selector: '.chapter input[type=checkbox] >> nth=1'}
-  - {type: wait, ms: 1800}
-- say: The PlayStation Plus page shows which games are in each tier for your region — and which ones already left the catalog.
+  - type: click
+    selector: .side nav a[href="#/missions"]
+  - type: click
+    selector: .chapter input[type=checkbox] >> nth=0
+  - type: click
+    selector: .chapter input[type=checkbox] >> nth=1
+- say: The PlayStation Plus page shows which games are in each tier for your region — and which ones already left
+    the catalog.
   actions:
-  - {type: click, selector: '.side nav a[href="#/psplus"]'}
-  - {type: wait, ms: 2500}
-  - {type: scrollby, dy: 400}
-  - {type: wait, ms: 2000}
-- say: Prices and Deals compares Egyptian stores and the official PlayStation Store. Every price has a verification date. Shared accounts get a dashed border, because they are not real ownership.
+  - type: click
+    selector: .side nav a[href="#/psplus"]
+  - type: scrollby
+    dy: 400
+- say: Prices and Deals compares Egyptian stores and the official PlayStation Store. Every price has a verification
+    date. Shared accounts get a dashed border, because they are not real ownership.
   actions:
-  - {type: click, selector: '.side nav a[href="#/deals"]'}
-  - {type: wait, ms: 2500}
-  - {type: scrollby, dy: 500}
-  - {type: wait, ms: 2200}
-- say: The Buying Planner does the math. Set your budget and your PS Plus tier, and it builds three plans — cheapest, best ownership, and most complete — with bundle savings and cost per hour.
+  - type: click
+    selector: .side nav a[href="#/deals"]
+  - type: scrollby
+    dy: 500
+- say: The Buying Planner does the math. Set your budget and your PS Plus tier, and it builds three plans — cheapest,
+    best ownership, and most complete — with bundle savings and cost per hour.
   zoom: true
   actions:
-  - {type: click, selector: '.side nav a[href="#/planner"]'}
-  - {type: wait, ms: 1500}
-  - {type: click, selector: '.form .chk-inline input >> nth=0'}
-  - {type: wait, ms: 1500}
-  - {type: scrollby, dy: 520}
-  - {type: wait, ms: 2500}
-- say: The character map links everyone in the series. Story details stay locked until you finish the game, so nothing gets spoiled.
+  - type: click
+    selector: .side nav a[href="#/planner"]
+  - type: click
+    selector: .form .chk-inline input >> nth=0
+  - type: scrollby
+    dy: 520
+- say: The character map links everyone in the series. Story details stay locked until you finish the game, so nothing
+    gets spoiled.
   actions:
-  - {type: click, selector: '.side nav a[href="#/characters"]'}
-  - {type: wait, ms: 1500}
-  - {type: click, selector: '.graph .node >> nth=4'}
-  - {type: wait, ms: 2500}
+  - type: click
+    selector: .side nav a[href="#/characters"]
+  - type: click
+    selector: .graph .node >> nth=4
 - say: Compare puts games side by side — PS5 optimisation, difficulty, horror level, length, and value for money.
   actions:
-  - {type: click, selector: '.side nav a[href="#/compare"]'}
-  - {type: wait, ms: 1500}
-  - {type: scrollby, dy: 560}
-  - {type: wait, ms: 2500}
-- say: Finally, Settings. Switch to Arabic, set your region, and export your progress as a backup file. Everything saves in your browser automatically.
+  - type: click
+    selector: .side nav a[href="#/compare"]
+  - type: scrollby
+    dy: 560
+- say: Finally, Settings. Switch to Arabic, set your region, and export your progress as a backup file. Everything
+    saves in your browser automatically.
   actions:
-  - {type: click, selector: '.side nav a[href="#/settings"]'}
-  - {type: wait, ms: 1500}
-  - {type: click, selector: 'button[aria-label="Toggle language"]'}
-  - {type: wait, ms: 2200}
-  - {type: click, selector: 'button[aria-label="Toggle language"]'}
-  - {type: wait, ms: 1000}
+  - type: click
+    selector: .side nav a[href="#/settings"]
+  - type: click
+    selector: button[aria-label="Toggle language"]
+  - type: click
+    selector: button[aria-label="Toggle language"]
 - say: That is the whole tool. Open it, press Continue journey, and start with Resident Evil 2.
   actions:
-  - {type: click, selector: '.side nav a[href="#/dashboard"]'}
-  - {type: wait, ms: 2500}
+  - type: click
+    selector: .side nav a[href="#/dashboard"]
