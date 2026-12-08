@@ -1,49 +1,50 @@
 version: 1
 source: promo.beats.yaml
 style: ad
+# v2: true UI colours (no grade), RE-red brand titles, hard cuts on the beats, one fade out.
 scenes:
   - beat: 0
     action: keep
-    transition_out: {type: fadeblack, dur: 0.3}
-    color_grade: punchy
-    zoom: {from: 1.0, to: 1.08, at: {t: 0.0, dur: 3.0}}
+    transition_out: {type: cut, dur: 0.0}
+    color_grade: none
+    zoom: {from: 1.0, to: 1.06, at: {t: 0.0, dur: 3.5}}
     overlays:
-      - {type: title, text: "Where do you start?", style: hero, at: {t: 0.2, dur: 2.4}}
+      - {type: title, text: "Where do you start?", style: hero, at: {t: 0.2, dur: 2.6}}
   - beat: 1
     action: keep
     transition_out: {type: cut, dur: 0.0}
-    color_grade: punchy
+    color_grade: none
     overlays:
-      - {type: lower_third, text: "RE PS5 Companion", sub: "Free · open source", at: {t: 0.3, dur: 3.0}}
+      - {type: lower_third, text: "RE PS5 Companion", sub: "Free and open source", at: {t: 0.3, dur: 3.0}}
   - beat: 2
     action: keep
-    transition_out: {type: slide, dur: 0.3}
-    color_grade: punchy
+    transition_out: {type: cut, dur: 0.0}
+    color_grade: none
     overlays:
-      - {type: lower_third, text: "My Journey", sub: "Play remakes · watch recaps", at: {t: 0.4, dur: 3.0}}
+      - {type: lower_third, text: "My Journey", sub: "Play remakes. Watch recaps.", at: {t: 0.4, dur: 3.0}}
   - beat: 3
     action: keep
     transition_out: {type: cut, dur: 0.0}
-    color_grade: punchy
+    color_grade: none
     overlays:
-      - {type: lower_third, text: "Beginner difficulty profile", sub: "Every game, every PS5 detail", at: {t: 0.4, dur: 3.0}}
+      - {type: lower_third, text: "Difficulty profile", sub: "Every game, every PS5 detail", at: {t: 0.4, dur: 3.0}}
   - beat: 4
     action: keep
-    transition_out: {type: slide, dur: 0.3}
-    color_grade: punchy
+    transition_out: {type: cut, dur: 0.0}
+    color_grade: none
     overlays:
-      - {type: lower_third, text: "Buying Planner", sub: "PS Plus · Egypt prices · bundles", at: {t: 0.4, dur: 3.2}}
+      - {type: lower_third, text: "Buying Planner", sub: "PS Plus. Egypt prices. Bundles.", at: {t: 0.4, dur: 3.2}}
   - beat: 5
     action: keep
-    transition_out: {type: crossfade, dur: 0.4}
-    color_grade: punchy
+    transition_out: {type: cut, dur: 0.0}
+    color_grade: none
     overlays:
-      - {type: lower_third, text: "Spoiler-safe", sub: "Characters · chapter tracker", at: {t: 0.3, dur: 3.0}}
+      - {type: lower_third, text: "Spoiler-safe", sub: "Characters and chapter tracker", at: {t: 0.3, dur: 3.0}}
   - beat: 6
     action: keep
-    transition_out: {type: fadeblack, dur: 0.5}
-    color_grade: punchy
+    transition_out: {type: fadeblack, dur: 0.6}
+    color_grade: none
     overlays:
-      - {type: title, text: "re-ps5-companion.vercel.app", style: hero, at: {t: 0.3, dur: 3.2}}
-music_cues: [{at: {beat: 0, t: 0.0}, gain: -6}, {at: {beat: 6, t: 0.0}, gain: -3}]
+      - {type: title, text: "re-ps5-companion.vercel.app", style: hero, at: {t: 0.3, dur: 3.4}}
+music_cues: [{at: {beat: 0, t: 0.0}, gain: -8}, {at: {beat: 3, t: 0.0}, gain: -5}, {at: {beat: 6, t: 0.0}, gain: -2}]
 logo_sting: {at: end, dur: 1.0}

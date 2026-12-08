@@ -1,0 +1,7 @@
+product_name: RE PS5 Companion
+primary: "#c8102e"
+secondary: "#e8a33a"
+accent: "#ff3b4f"
+font_family: DIN Condensed
+tone_words: [dark, tense, cinematic]
+cta: re-ps5-companion.vercel.app
