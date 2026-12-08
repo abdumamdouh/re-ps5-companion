@@ -21,8 +21,8 @@ commits, pushes, redeploys to Vercel.
 | 11 | Buying Planner (3 strategies, settings, calculations, no double counting) | not started | |
 | 12 | Characters map (spoiler gating) + Game Comparison (charts) | not started | |
 | 13 | Verify in browser (desktop + mobile, console clean), GitHub push, Vercel deploy | not started | |
-| 14 | Demo video A — tutorial/guide: scripted walkthrough of every section, captions + voiceover, 3-5 min, 1080p | not started | Playwright recordVideo + ffmpeg + macOS `say` |
-| 15 | Demo video B — announcement promo for YouTube (16:9) + LinkedIn (1:1 / 4:5 cut): 45-75s, fast cuts, title cards, music-free or royalty-free | not started | after deploy, uses live URL |
+| 14 | Demo video A — tutorial/guide via **Dolly**: `dolly.py <vercel-url> --beats videos/tutorial.beats.yaml --voice female --captions burned --zoom subtle --music auto`, every section, 3-5 min 16:9 | not started | Dolly repo: ~/Desktop/abdulrahmans-agents-mcps-skills-workflows/dolly |
+| 15 | Demo video B — announcement via **Dolly**: record 60-75s promo beats, then `dolly.py post --style ad --music auto` (YouTube 16:9) + `dolly.py publish --profiles square` (LinkedIn 1:1) | not started | after deploy, uses live URL |
 
 ## Carry-forward
 
