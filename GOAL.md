@@ -1,0 +1,27 @@
+# GOAL — Resident Evil PS5 Companion
+
+Loop contract (from agents repo `implement-feature-loop` blueprint): this file is the state.
+Each loop tick picks the next `not started` row, builds + verifies it, updates Status, appends to Loop log,
+commits, pushes, redeploys to Vercel.
+
+## Backlog
+
+| # | Item | Status | Notes |
+| - | ---- | ------ | ----- |
+| 1 | Research: games DB (versions, dates, story year, HLTB, ratings, PS5 tech, difficulty modes, chapters) | not started | |
+| 2 | Research: PS Plus availability (US/UK/SA/AE) + official PS Store prices | not started | |
+| 3 | Research: Egyptian stores (playpack.store first) prices + shared-account rules | not started | |
+| 4 | Research: YouTube recaps (Arabic + English), real IDs, durations, channels | not started | |
+| 5 | App shell: dark RE theme, nav (12 sections), state + localStorage, export/import/reset, EN/AR RTL | not started | |
+| 6 | Dashboard + My Journey (4 modes, mark complete, continue) | not started | |
+| 7 | All Games + game detail drawer (versions, PS5 tech, difficulty, before-you-start) | not started | |
+| 8 | Story Timeline + Watchlist (total watch time, mark watched, embed) | not started | |
+| 9 | Mission Tracker (statuses, % complete, unofficial divisions labelled) | not started | |
+| 10 | PS Plus page (region selector) + Prices & Deals | not started | |
+| 11 | Buying Planner (3 strategies, settings, calculations, no double counting) | not started | |
+| 12 | Characters map (spoiler gating) + Game Comparison (charts) | not started | |
+| 13 | Verify in browser (desktop + mobile, console clean), GitHub push, Vercel deploy | not started | |
+
+## Carry-forward
+
+## Loop log

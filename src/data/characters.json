@@ -1,0 +1,945 @@
+{
+  "characters": [
+    {
+      "id": "leon",
+      "name": "Leon S. Kennedy",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/7/7d/RE9_-_Leon_Render.png/revision/latest?cb=20251212111407",
+      "bio": "A rookie Raccoon City police officer whose first day on the job goes very wrong. Later a US government agent known for calm humor and close-quarters fighting.",
+      "games": [
+        "re2r",
+        "re4r",
+        "re6",
+        "re9"
+      ],
+      "arc": [
+        {
+          "gameId": "re2r",
+          "text": "Survives the Raccoon City outbreak on his first day and meets Claire, Ada and Sherry.",
+          "spoilerGate": "re2r"
+        },
+        {
+          "gameId": "re4r",
+          "text": "Six years later, as a government agent, he goes to rural Spain to rescue the President's daughter, Ashley, and fights Los Illuminados.",
+          "spoilerGate": "re4r"
+        },
+        {
+          "gameId": "re6",
+          "text": "Teams with Helena Harper after a bioterror attack on the US President; crosses paths with Ada again.",
+          "spoilerGate": "re6"
+        },
+        {
+          "gameId": "re9",
+          "text": "Returns as a playable character in Requiem alongside Grace Ashcroft.",
+          "spoilerGate": "re9"
+        }
+      ],
+      "related": [
+        "ada",
+        "claire",
+        "sherry",
+        "helena",
+        "grace"
+      ],
+      "recommended": [
+        "re2r",
+        "re4r",
+        "re9"
+      ]
+    },
+    {
+      "id": "chris",
+      "name": "Chris Redfield",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/d/d8/ChrisBFull.png/revision/latest?cb=20231222181841",
+      "bio": "A former Air Force pilot and S.T.A.R.S. Alpha Team member. He becomes a career anti-bioterror soldier and one of the series' central heroes.",
+      "games": [
+        "re1",
+        "cv",
+        "rev1",
+        "re5",
+        "re6",
+        "re7",
+        "re8"
+      ],
+      "arc": [
+        {
+          "gameId": "re1",
+          "text": "Investigates the Spencer Mansion with Jill, Barry and Wesker and learns the truth about Umbrella.",
+          "spoilerGate": "re1"
+        },
+        {
+          "gameId": "cv",
+          "text": "Searches for his sister Claire and faces Wesker again in Antarctica.",
+          "spoilerGate": "cv"
+        },
+        {
+          "gameId": "rev1",
+          "text": "As a BSAA agent, searches for Jill during the Veltro crisis.",
+          "spoilerGate": "rev1"
+        },
+        {
+          "gameId": "re5",
+          "text": "Goes to Africa with Sheva Alomar for the BSAA and settles his long fight with Wesker.",
+          "spoilerGate": "re5"
+        },
+        {
+          "gameId": "re6",
+          "text": "Leads a BSAA team with Piers Nivans while carrying deep trauma from a lost mission.",
+          "spoilerGate": "re6"
+        },
+        {
+          "gameId": "re7",
+          "text": "Appears late in the story and leads the Not a Hero DLC.",
+          "spoilerGate": "re7"
+        },
+        {
+          "gameId": "re8",
+          "text": "His actions at the start of Village drive Ethan's story; his true purpose becomes clear later.",
+          "spoilerGate": "re8"
+        }
+      ],
+      "related": [
+        "claire",
+        "jill",
+        "wesker",
+        "sheva",
+        "piers",
+        "barry"
+      ],
+      "recommended": [
+        "re7",
+        "re8"
+      ]
+    },
+    {
+      "id": "jill",
+      "name": "Jill Valentine",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/0/0e/Jill_-_Death_Island_Render.png/revision/latest?cb=20230706214935",
+      "bio": "S.T.A.R.S. Alpha Team member with lock-picking and bomb-disposal skills. Calm, sharp and very tough.",
+      "games": [
+        "re1",
+        "re3r",
+        "rev1",
+        "re5"
+      ],
+      "arc": [
+        {
+          "gameId": "re1",
+          "text": "Explores the Spencer Mansion and survives the incident with Chris.",
+          "spoilerGate": "re1"
+        },
+        {
+          "gameId": "re3r",
+          "text": "Tries to escape Raccoon City while the Nemesis hunts her; works with Carlos Oliveira.",
+          "spoilerGate": "re3r"
+        },
+        {
+          "gameId": "rev1",
+          "text": "As a BSAA agent, investigates the ghost ship Queen Zenobia with Parker Luciani.",
+          "spoilerGate": "rev1"
+        },
+        {
+          "gameId": "re5",
+          "text": "Missing and presumed dead at the start; her fate is a key twist of RE5.",
+          "spoilerGate": "re5"
+        }
+      ],
+      "related": [
+        "chris",
+        "carlos",
+        "barry",
+        "nemesis",
+        "wesker"
+      ],
+      "recommended": [
+        "re3r"
+      ]
+    },
+    {
+      "id": "claire",
+      "name": "Claire Redfield",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/9/9e/Claire_-_Death_Island_Render.png/revision/latest?cb=20230703033607",
+      "bio": "Chris's younger sister, a college student who rides into Raccoon City looking for him. Later works for the anti-bioterror NGO TerraSave.",
+      "games": [
+        "re2r",
+        "cv",
+        "rev2"
+      ],
+      "arc": [
+        {
+          "gameId": "re2r",
+          "text": "Arrives in Raccoon City looking for Chris, meets Leon and protects Sherry Birkin.",
+          "spoilerGate": "re2r"
+        },
+        {
+          "gameId": "cv",
+          "text": "Captured by Umbrella in Paris and sent to Rockfort Island; meets Steve Burnside.",
+          "spoilerGate": "cv"
+        },
+        {
+          "gameId": "rev2",
+          "text": "Kidnapped with Moira Burton and taken to a prison island run by a mysterious Overseer.",
+          "spoilerGate": "rev2"
+        }
+      ],
+      "related": [
+        "chris",
+        "leon",
+        "sherry",
+        "moira"
+      ],
+      "recommended": [
+        "re2r"
+      ]
+    },
+    {
+      "id": "ada",
+      "name": "Ada Wong",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/a/a7/Ada_Wong_RE6_render.png/revision/latest?cb=20260116014956",
+      "bio": "A mysterious spy who works for unknown employers. Her loyalties are never clear.",
+      "games": [
+        "re2r",
+        "re4r",
+        "re6"
+      ],
+      "arc": [
+        {
+          "gameId": "re2r",
+          "text": "Appears in Raccoon City claiming to look for her boyfriend; her true mission involves the G-virus.",
+          "spoilerGate": "re2r"
+        },
+        {
+          "gameId": "re4r",
+          "text": "Works in Spain on her own mission, helping Leon at key moments. Separate Ways DLC shows her side.",
+          "spoilerGate": "re4r"
+        },
+        {
+          "gameId": "re6",
+          "text": "Is framed for the bioterror attacks; her campaign explains the link to Simmons and Carla.",
+          "spoilerGate": "re6"
+        }
+      ],
+      "related": [
+        "leon",
+        "wesker"
+      ],
+      "recommended": [
+        "re2r",
+        "re4r"
+      ]
+    },
+    {
+      "id": "wesker",
+      "name": "Albert Wesker",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/e/e4/Wesker_Revelations_2_Render.png/revision/latest?cb=20150302074104",
+      "bio": "Captain of S.T.A.R.S., cold and calculating, always in sunglasses. He becomes the series' signature villain.",
+      "games": [
+        "re0",
+        "re1",
+        "cv",
+        "re5"
+      ],
+      "arc": [
+        {
+          "gameId": "re0",
+          "text": "Briefly seen with William Birkin watching the train incident.",
+          "spoilerGate": "re0"
+        },
+        {
+          "gameId": "re1",
+          "text": "Revealed as an Umbrella agent who betrayed S.T.A.R.S.",
+          "spoilerGate": "re1"
+        },
+        {
+          "gameId": "cv",
+          "text": "Returns with superhuman powers, working against Umbrella and hunting Alexia Ashford.",
+          "spoilerGate": "cv"
+        },
+        {
+          "gameId": "re5",
+          "text": "Plans to infect the world with Uroboros; final showdown with Chris and Sheva.",
+          "spoilerGate": "re5"
+        }
+      ],
+      "related": [
+        "chris",
+        "jill",
+        "birkin",
+        "spencer",
+        "ada"
+      ],
+      "recommended": [
+        "re1",
+        "re5"
+      ]
+    },
+    {
+      "id": "ethan",
+      "name": "Ethan Winters",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/4/4f/Ethan_Village_Render.png/revision/latest?cb=20210203080824",
+      "bio": "An ordinary systems engineer with no combat training. He is the first-person hero of RE7 and Village.",
+      "games": [
+        "re7",
+        "re8"
+      ],
+      "arc": [
+        {
+          "gameId": "re7",
+          "text": "Goes to a Louisiana plantation to find his missing wife Mia and meets the Baker family.",
+          "spoilerGate": "re7"
+        },
+        {
+          "gameId": "re8",
+          "text": "His daughter Rose is taken and he follows the trail to a remote European village. The game reveals the truth about his body.",
+          "spoilerGate": "re8"
+        }
+      ],
+      "related": [
+        "mia",
+        "rose",
+        "chris",
+        "miranda"
+      ],
+      "recommended": [
+        "re7",
+        "re8"
+      ]
+    },
+    {
+      "id": "rebecca",
+      "name": "Rebecca Chambers",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/5/51/Rebecca_render_-_Death_Island.png/revision/latest?cb=20230703034451",
+      "bio": "The youngest S.T.A.R.S. member, a Bravo Team medic and chemistry prodigy.",
+      "games": [
+        "re0",
+        "re1"
+      ],
+      "arc": [
+        {
+          "gameId": "re0",
+          "text": "Survives the train and Training Facility night with escaped convict Billy Coen.",
+          "spoilerGate": "re0"
+        },
+        {
+          "gameId": "re1",
+          "text": "Found by Chris in the mansion as a survivor of Bravo Team.",
+          "spoilerGate": "re1"
+        }
+      ],
+      "related": [
+        "billy",
+        "chris",
+        "wesker"
+      ],
+      "recommended": [
+        "re0"
+      ]
+    },
+    {
+      "id": "grace",
+      "name": "Grace Ashcroft",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/0/0a/Graceashcroftrender.png/revision/latest?cb=20260621130356",
+      "bio": "An FBI analyst who is new to survival horror. She is the main new protagonist of Resident Evil Requiem.",
+      "games": [
+        "re9"
+      ],
+      "arc": [
+        {
+          "gameId": "re9",
+          "text": "Investigates mysterious deaths connected to her past; her story runs alongside Leon's.",
+          "spoilerGate": "re9"
+        }
+      ],
+      "related": [
+        "leon",
+        "sherry"
+      ],
+      "recommended": [
+        "re9"
+      ]
+    },
+    {
+      "id": "sherry",
+      "name": "Sherry Birkin",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/b/b5/Sherry_Birkin_Requiem_Render.png/revision/latest?cb=20260228144957",
+      "bio": "The young daughter of Umbrella scientists William and Annette Birkin. Later a US government agent.",
+      "games": [
+        "re2r",
+        "re6",
+        "re9"
+      ],
+      "arc": [
+        {
+          "gameId": "re2r",
+          "text": "A child alone in Raccoon City, protected by Claire.",
+          "spoilerGate": "re2r"
+        },
+        {
+          "gameId": "re6",
+          "text": "Now an agent with special healing powers; escorts Jake Muller.",
+          "spoilerGate": "re6"
+        },
+        {
+          "gameId": "re9",
+          "text": "Appears in Requiem.",
+          "spoilerGate": "re9"
+        }
+      ],
+      "related": [
+        "claire",
+        "leon",
+        "birkin",
+        "jake"
+      ],
+      "recommended": [
+        "re2r"
+      ]
+    },
+    {
+      "id": "barry",
+      "name": "Barry Burton",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/8/87/Barry_Burton_render_REV2.png/revision/latest?cb=20261123144725",
+      "bio": "S.T.A.R.S. Alpha Team weapons expert and family man with a big revolver.",
+      "games": [
+        "re1",
+        "rev2"
+      ],
+      "arc": [
+        {
+          "gameId": "re1",
+          "text": "Acts strangely in the mansion; his family is the reason.",
+          "spoilerGate": "re1"
+        },
+        {
+          "gameId": "rev2",
+          "text": "Goes to the island to rescue his daughter Moira and meets a girl named Natalia.",
+          "spoilerGate": "rev2"
+        }
+      ],
+      "related": [
+        "moira",
+        "jill",
+        "chris",
+        "wesker"
+      ],
+      "recommended": []
+    },
+    {
+      "id": "billy",
+      "name": "Billy Coen",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/0/0c/Billy_Coen_03.jpg/revision/latest?cb=20141203110729",
+      "bio": "A former Marine sentenced to death, who escapes during transport. He claims he is innocent.",
+      "games": [
+        "re0"
+      ],
+      "arc": [
+        {
+          "gameId": "re0",
+          "text": "Teams up with Rebecca; she learns the truth about his past.",
+          "spoilerGate": "re0"
+        }
+      ],
+      "related": [
+        "rebecca"
+      ],
+      "recommended": []
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos Oliveira",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/c/c9/Carlos_Oliveira_umbrella_chronicles_render.png/revision/latest?cb=20200531180143",
+      "bio": "A young Umbrella mercenary (U.B.C.S.) sent into Raccoon City to rescue civilians.",
+      "games": [
+        "re3r"
+      ],
+      "arc": [
+        {
+          "gameId": "re3r",
+          "text": "Helps Jill survive and slowly learns what Umbrella really wants.",
+          "spoilerGate": "re3r"
+        }
+      ],
+      "related": [
+        "jill",
+        "nemesis"
+      ],
+      "recommended": [
+        "re3r"
+      ]
+    },
+    {
+      "id": "jake",
+      "name": "Jake Muller",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/8/81/Jakemuller.png/revision/latest?cb=20201201134922",
+      "bio": "A mercenary fighting for money, with a mysterious bloodline.",
+      "games": [
+        "re6"
+      ],
+      "arc": [
+        {
+          "gameId": "re6",
+          "text": "His blood may hold a cure for the C-virus; Sherry protects him. He is Wesker's son.",
+          "spoilerGate": "re6"
+        }
+      ],
+      "related": [
+        "sherry",
+        "wesker"
+      ],
+      "recommended": []
+    },
+    {
+      "id": "sheva",
+      "name": "Sheva Alomar",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/c/c5/929198_20080820_screen010.png/revision/latest?cb=20190523185229",
+      "bio": "A BSAA West African branch agent and Chris's partner in RE5.",
+      "games": [
+        "re5"
+      ],
+      "arc": [
+        {
+          "gameId": "re5",
+          "text": "Partners with Chris in Kijuju; her personal past ties to the outbreak.",
+          "spoilerGate": "re5"
+        }
+      ],
+      "related": [
+        "chris"
+      ],
+      "recommended": []
+    },
+    {
+      "id": "piers",
+      "name": "Piers Nivans",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/5/54/Piers_Nivans_-_RE6.png/revision/latest?cb=20261125100522",
+      "bio": "A young BSAA sniper and Chris's loyal second-in-command.",
+      "games": [
+        "re6"
+      ],
+      "arc": [
+        {
+          "gameId": "re6",
+          "text": "Pushes Chris to recover and makes a final sacrifice in China.",
+          "spoilerGate": "re6"
+        }
+      ],
+      "related": [
+        "chris"
+      ],
+      "recommended": []
+    },
+    {
+      "id": "mia",
+      "name": "Mia Winters",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/6/66/Mia_Winters_%28Village_-_Full%29.png/revision/latest?cb=20210523133746",
+      "bio": "Ethan's wife, who goes missing three years before RE7.",
+      "games": [
+        "re7",
+        "re8"
+      ],
+      "arc": [
+        {
+          "gameId": "re7",
+          "text": "Her secret job connects her to the Baker family's fate and to Eveline.",
+          "spoilerGate": "re7"
+        },
+        {
+          "gameId": "re8",
+          "text": "Lives with Ethan and Rose in Europe at the start of Village.",
+          "spoilerGate": "re8"
+        }
+      ],
+      "related": [
+        "ethan",
+        "rose"
+      ],
+      "recommended": [
+        "re7"
+      ]
+    },
+    {
+      "id": "rose",
+      "name": "Rose Winters",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/8/89/RosemaryFull.png/revision/latest?cb=20210523144237",
+      "bio": "Ethan and Mia's daughter, a baby in Village.",
+      "games": [
+        "re8",
+        "re8-sor"
+      ],
+      "arc": [
+        {
+          "gameId": "re8",
+          "text": "Her abduction drives Village's plot; she is special because of her parents.",
+          "spoilerGate": "re8"
+        },
+        {
+          "gameId": "re8-sor",
+          "text": "As a teenager, enters the Megamycete's consciousness to remove her powers.",
+          "spoilerGate": "re8-sor"
+        }
+      ],
+      "related": [
+        "ethan",
+        "mia",
+        "miranda"
+      ],
+      "recommended": [
+        "re8"
+      ]
+    },
+    {
+      "id": "helena",
+      "name": "Helena Harper",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/b/bf/Helena_Harper_render.png/revision/latest?cb=20260109030543",
+      "bio": "A US Secret Service agent who partners with Leon in RE6.",
+      "games": [
+        "re6"
+      ],
+      "arc": [
+        {
+          "gameId": "re6",
+          "text": "Carries a guilty secret about the President's death and her sister Deborah.",
+          "spoilerGate": "re6"
+        }
+      ],
+      "related": [
+        "leon"
+      ],
+      "recommended": []
+    },
+    {
+      "id": "moira",
+      "name": "Moira Burton",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/3/3f/Moira_Burton_Render_2_Profile.png/revision/latest?cb=20140911142028",
+      "bio": "Barry's daughter, a TerraSave newcomer who refuses to use guns.",
+      "games": [
+        "rev2"
+      ],
+      "arc": [
+        {
+          "gameId": "rev2",
+          "text": "Kidnapped with Claire; her bond with Barry is tested.",
+          "spoilerGate": "rev2"
+        }
+      ],
+      "related": [
+        "barry",
+        "claire"
+      ],
+      "recommended": []
+    },
+    {
+      "id": "hunk",
+      "name": "HUNK",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/d/d9/HUNK_Revelations_2_Render.png/revision/latest?cb=20150302074753",
+      "bio": "An elite Umbrella special-forces soldier nicknamed 'Mr. Death' because he always survives.",
+      "games": [
+        "re2r"
+      ],
+      "arc": [
+        {
+          "gameId": "re2r",
+          "text": "Playable in the bonus mode The 4th Survivor.",
+          "spoilerGate": "re2r"
+        }
+      ],
+      "related": [
+        "birkin"
+      ],
+      "recommended": []
+    },
+    {
+      "id": "birkin",
+      "name": "William Birkin",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/d/de/William_Birkin_DC_render.png/revision/latest?cb=20260612061424",
+      "bio": "A brilliant Umbrella scientist and the father of Sherry.",
+      "games": [
+        "re0",
+        "re2r"
+      ],
+      "arc": [
+        {
+          "gameId": "re0",
+          "text": "Seen with Wesker monitoring the outbreak.",
+          "spoilerGate": "re0"
+        },
+        {
+          "gameId": "re2r",
+          "text": "Injects himself with the G-virus and becomes the main monster of RE2.",
+          "spoilerGate": "re2r"
+        }
+      ],
+      "related": [
+        "sherry",
+        "wesker",
+        "spencer"
+      ],
+      "recommended": []
+    },
+    {
+      "id": "spencer",
+      "name": "Oswell E. Spencer",
+      "portrait": null,
+      "bio": "Co-founder of Umbrella and owner of the Spencer Mansion.",
+      "games": [
+        "re1",
+        "re5"
+      ],
+      "arc": [
+        {
+          "gameId": "re5",
+          "text": "Shown in a flashback; his eugenics plan explains Wesker's origin.",
+          "spoilerGate": "re5"
+        }
+      ],
+      "related": [
+        "wesker"
+      ],
+      "recommended": []
+    },
+    {
+      "id": "miranda",
+      "name": "Mother Miranda",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/b/b5/Mother_Miranda_RE8.png/revision/latest?cb=20241202192531",
+      "bio": "The mysterious, worshipped leader of the village in RE Village.",
+      "games": [
+        "re8"
+      ],
+      "arc": [
+        {
+          "gameId": "re8",
+          "text": "The source of the village's horrors; her plan involves Rose and the Megamycete.",
+          "spoilerGate": "re8"
+        }
+      ],
+      "related": [
+        "ethan",
+        "rose"
+      ],
+      "recommended": []
+    },
+    {
+      "id": "nemesis",
+      "name": "Nemesis",
+      "portrait": "https://static.wikia.nocookie.net/residentevil/images/b/bd/RERES_Nemesis.png/revision/latest?cb=20200517033425",
+      "bio": "A huge Umbrella bio-weapon that stalks its targets relentlessly.",
+      "games": [
+        "re3r"
+      ],
+      "arc": [
+        {
+          "gameId": "re3r",
+          "text": "Hunts Jill through Raccoon City to kill the remaining S.T.A.R.S. members.",
+          "spoilerGate": "re3r"
+        }
+      ],
+      "related": [
+        "jill",
+        "carlos"
+      ],
+      "recommended": [
+        "re3r"
+      ]
+    }
+  ],
+  "orgs": [
+    {
+      "id": "umbrella",
+      "name": "Umbrella Corporation",
+      "kind": "organization",
+      "desc": "A global pharmaceutical company that secretly makes viruses and bio-weapons.",
+      "games": [
+        "re0",
+        "re1",
+        "re2r",
+        "re3r",
+        "cv",
+        "re5",
+        "re6",
+        "re9"
+      ]
+    },
+    {
+      "id": "raccoon-city",
+      "name": "Raccoon City",
+      "kind": "location",
+      "desc": "A Midwestern US city that is Umbrella's company town.",
+      "games": [
+        "re0",
+        "re1",
+        "re2r",
+        "re3r"
+      ]
+    },
+    {
+      "id": "stars",
+      "name": "S.T.A.R.S.",
+      "kind": "organization",
+      "desc": "Raccoon Police special unit (Alpha and Bravo teams) sent to investigate the Arklay murders.",
+      "games": [
+        "re0",
+        "re1",
+        "re3r"
+      ]
+    },
+    {
+      "id": "bsaa",
+      "name": "BSAA",
+      "kind": "organization",
+      "desc": "Bioterrorism Security Assessment Alliance: an international anti-bioterror force.",
+      "games": [
+        "rev1",
+        "re5",
+        "re6",
+        "re7",
+        "re8"
+      ]
+    },
+    {
+      "id": "tricell",
+      "name": "Tricell",
+      "kind": "organization",
+      "desc": "A pharmaceutical company with links to Umbrella's research.",
+      "games": [
+        "re5"
+      ]
+    },
+    {
+      "id": "the-connections",
+      "name": "The Connections",
+      "kind": "organization",
+      "desc": "A shadowy bio-weapons trading group behind Eveline and the Molded.",
+      "games": [
+        "re7",
+        "re8"
+      ]
+    },
+    {
+      "id": "los-illuminados",
+      "name": "Los Illuminados",
+      "kind": "organization",
+      "desc": "A religious cult in rural Spain led by Osmund Saddler.",
+      "games": [
+        "re4r"
+      ]
+    },
+    {
+      "id": "spencer-mansion",
+      "name": "Spencer Mansion",
+      "kind": "location",
+      "desc": "A mansion in the Arklay Mountains that hides a secret Umbrella lab.",
+      "games": [
+        "re0",
+        "re1"
+      ]
+    },
+    {
+      "id": "t-virus",
+      "name": "T-virus",
+      "kind": "virus",
+      "desc": "Umbrella's virus that turns people into zombies and creates monsters.",
+      "games": [
+        "re0",
+        "re1",
+        "re2r",
+        "re3r",
+        "cv"
+      ]
+    },
+    {
+      "id": "g-virus",
+      "name": "G-virus",
+      "kind": "virus",
+      "desc": "William Birkin's mutating virus, stronger than the T-virus.",
+      "games": [
+        "re2r",
+        "re6"
+      ]
+    },
+    {
+      "id": "t-veronica",
+      "name": "T-Veronica virus",
+      "kind": "virus",
+      "desc": "The Ashford family's virus at the center of Code: Veronica.",
+      "games": [
+        "cv"
+      ]
+    },
+    {
+      "id": "las-plagas",
+      "name": "Las Plagas",
+      "kind": "virus",
+      "desc": "Ancient parasites that control their hosts, used by Los Illuminados.",
+      "games": [
+        "re4r",
+        "re5"
+      ]
+    },
+    {
+      "id": "uroboros",
+      "name": "Uroboros",
+      "kind": "virus",
+      "desc": "A virus that Wesker planned to release to remake humanity.",
+      "games": [
+        "re5"
+      ]
+    },
+    {
+      "id": "t-abyss",
+      "name": "T-Abyss",
+      "kind": "virus",
+      "desc": "A water-based virus that Veltro spreads in Revelations.",
+      "games": [
+        "rev1"
+      ]
+    },
+    {
+      "id": "t-phobos",
+      "name": "t-Phobos",
+      "kind": "virus",
+      "desc": "A fear-activated virus from Revelations 2.",
+      "games": [
+        "rev2"
+      ]
+    },
+    {
+      "id": "c-virus",
+      "name": "C-virus",
+      "kind": "virus",
+      "desc": "A virus that Neo-Umbrella spreads worldwide in RE6.",
+      "games": [
+        "re6"
+      ]
+    },
+    {
+      "id": "mold",
+      "name": "Mold / Megamycete",
+      "kind": "virus",
+      "desc": "A fungus-based life form behind the Molded in RE7 and the village in Village.",
+      "games": [
+        "re7",
+        "re8",
+        "re8-sor"
+      ]
+    },
+    {
+      "id": "ft-ds",
+      "name": "FBC / DSO",
+      "kind": "organization",
+      "desc": "US anti-bioterror agencies: FBC in Revelations; Leon works for the DSO later.",
+      "games": [
+        "rev1",
+        "re6"
+      ]
+    },
+    {
+      "id": "raccoon-destruction",
+      "name": "Destruction of Raccoon City",
+      "kind": "event",
+      "desc": "The 1998 outbreak that ends with the US government bombing the city.",
+      "games": [
+        "re2r",
+        "re3r"
+      ]
+    }
+  ]
+}
