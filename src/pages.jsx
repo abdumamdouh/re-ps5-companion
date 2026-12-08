@@ -72,9 +72,8 @@ export function Dashboard() {
         <Stat icon={Trophy} label={t(s.lang, 'Franchise progress')} value={`${Math.round((done / (core.length || 1)) * 100)}%`} sub={`${done}/${core.length} steps`} />
         <Stat icon={Clock} label={t(s.lang, 'Remaining hours')} value={`${Math.round(remH)}h`} sub="main stories (HLTB)" />
         <Stat icon={Film} label={t(s.lang, 'Remaining video')} value={fmtMin(remV)} sub="one recap per WATCH step" />
-        <Stat icon={Wallet} label={t(s.lang, 'Remaining cost')} value={fmtEgp(p.remaining)} sub={s.sharedOk ? 'cheapest route' : 'ownership route'} />
+        <Stat icon={Wallet} label={t(s.lang, 'Remaining cost')} value={fmtEgp(p.remaining)} sub={`${s.sharedOk ? 'cheapest' : 'ownership'} route${p.unverified.length ? ` · ${p.unverified.length} price(s) unverified` : ''}`} />
       </div>
-      <Progress value={(done / (core.length || 1)) * 100} label={t(s.lang, 'Franchise progress')} />
 
       <div className="two">
         <section className="card pad">
@@ -212,7 +211,6 @@ export function AllGames() {
 export function Timeline() {
   const app = useApp()
   const { state } = app
-  const spoil = state.settings.spoilers
   const list = games.filter((g) => g.storySort).sort((a, b) => a.storySort - b.storySort)
   return (
     <div className="page">
@@ -227,7 +225,7 @@ export function Timeline() {
               <div>
                 <div className="row wrap"><Tag tone={g.kind === 'spinoff' ? '' : 'red'}>{g.kind}</Tag>{isDone(state, g.id) && <Tag tone="ok">Done</Tag>}</div>
                 <b>{g.title}</b>
-                <p className="small">{(spoil || isDone(state, g.id) || g.kind !== 'spinoff') ? g.overview : 'Hidden'}</p>
+                <p className="small">{g.overview}</p>
               </div>
             </button>
           </li>

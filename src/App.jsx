@@ -29,7 +29,7 @@ export default function App() {
   const lang = state.settings.lang
 
   useEffect(() => {
-    const on = () => { setLoc(parseHash()); setMenu(false); window.scrollTo(0, 0) }
+    const on = () => { setLoc(parseHash()); setMenu(false); setDrawer(null); window.scrollTo(0, 0) }
     window.addEventListener('hashchange', on)
     return () => window.removeEventListener('hashchange', on)
   }, [])

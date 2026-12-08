@@ -7,7 +7,7 @@ const A = [
   { id: 're1', act: 'WATCH', imp: 5, why: 'The origin: S.T.A.R.S., the Spencer Mansion, Wesker’s betrayal. Essential story, but tank controls and fixed cameras are hard for newcomers.' },
   { id: 're2r', act: 'PLAY', imp: 5, why: 'The best entry point. Modern over-the-shoulder remake; introduces Leon, Claire, Ada and Raccoon City.' },
   { id: 're3r', act: 'PLAY', imp: 4, why: 'Jill’s escape from Raccoon City. Short, action-heavy, overlaps RE2’s timeline. Played after RE2R by release order to keep the reveals intact.' },
-  { id: 'cv', act: 'WATCH', imp: 4, why: 'Claire and Chris vs. the Ashfords and Wesker’s return. No remake exists; the PS2 port has dated controls.' },
+  { id: 'cv', act: 'WATCH', imp: 4, why: 'Claire and Chris vs. the Ashfords and Wesker’s return. A remake (Resident Evil Veronica) is officially announced for 2027 — watch a recap now, or wait and play it.' },
   { id: 're4r', act: 'PLAY', imp: 5, why: 'Leon six years later. Modern action-horror classic and the most beginner-friendly “big” RE.' },
   { id: 're4r-sw', act: 'OPTIONAL', imp: 3, why: 'Ada’s side of RE4. Fills in what she was doing and sets up later games. Play right after RE4R.' },
   { id: 'rev1', act: 'WATCH', imp: 2, why: 'Jill and Chris between RE4 and RE5. Side story; a recap covers it.' },

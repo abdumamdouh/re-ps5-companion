@@ -8,7 +8,7 @@ commits, pushes, redeploys to Vercel.
 
 | # | Item | Status | Notes |
 | - | ---- | ------ | ----- |
-| 1 | Research: games DB (versions, dates, story year, HLTB, ratings, PS5 tech, difficulty modes, chapters) | in progress | modern done (11 entries); classic pending |
+| 1 | Research: games DB (versions, dates, story year, HLTB, ratings, PS5 tech, difficulty modes, chapters) | done | 11 modern + 23 classic/spin-off/film entries, upcoming.json |
 | 2 | Research: PS Plus availability (US/UK/SA/AE) + official PS Store prices | not started | |
 | 3 | Research: Egyptian stores (playpack.store first) prices + shared-account rules | not started | |
 | 4 | Research: YouTube recaps (Arabic + English), real IDs, durations, channels | done | 50 oEmbed-verified videos + 25 characters |
