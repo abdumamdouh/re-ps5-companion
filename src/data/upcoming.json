@@ -1,0 +1,53 @@
+{
+  "verified": "2026-12-08",
+  "announced": [
+    {
+      "title": "Resident Evil Veronica",
+      "remakeOf": "cv",
+      "status": "Officially announced (Summer Game Fest, 5 June 2026)",
+      "release": "2027 (no exact date)",
+      "platforms": [
+        "PS5",
+        "Xbox Series X|S",
+        "Nintendo Switch 2",
+        "PC"
+      ],
+      "trailerId": "uxUMXniTfjM",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/9/92/Resident_Evil_Veronica_cover_art.jpg",
+      "sources": [
+        "https://store.playstation.com/concept/10020020",
+        "https://www.gematsu.com/2026/06/resident-evil-veronica-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "https://www.videogameschronicle.com/news/resident-evil-code-veronica-is-officially-the-next-game-in-the-series-to-get-a-remake/"
+      ]
+    },
+    {
+      "title": "Resident Evil Requiem – story expansion",
+      "remakeOf": null,
+      "status": "Confirmed in development by director Koshi Nakanishi (March 2026); release date unannounced / Dec 2026 status unverified",
+      "release": null,
+      "platforms": [
+        "PS5",
+        "Xbox Series X|S",
+        "Nintendo Switch 2",
+        "PC"
+      ],
+      "sources": [
+        "https://www.pushsquare.com/news/2026/03/resident-evil-requiem-story-dlc-confirmed-bonus-mode-in-may"
+      ]
+    }
+  ],
+  "rumors": [
+    {
+      "title": "Resident Evil 0 remake",
+      "status": "Unconfirmed rumor",
+      "detail": "Insider reports (Dusk Golem) claim it is in development, reportedly rebooted and targeting 2028. Capcom has not confirmed.",
+      "source": "https://wccftech.com/resident-evil-0-remake-reportedly-rebooted-now-led-by-capcom-div-1-team/"
+    },
+    {
+      "title": "Resident Evil Requiem story DLC \"Last Days\" September 2026 date",
+      "status": "Unconfirmed rumor",
+      "detail": "Leaked name/date; not confirmed by Capcom.",
+      "source": "https://respawn.outlookindia.com/gaming/gaming-news/resident-evil-requiem-dlc-reportedly-targets-september-2026"
+    }
+  ]
+}

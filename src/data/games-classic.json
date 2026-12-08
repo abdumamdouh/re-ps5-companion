@@ -1,0 +1,3143 @@
+[
+  {
+    "kind": "remaster",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/339340/library_600x900.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/339340/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_d5a3942f55ef3740038f47b3cba060d8f7c30796.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_b0199743726c2c5a2ce61069dce8e106a80add04.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_07f1cd2e785c0fc107727d7d3a87c6bfa8a2a14f.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_118273fd3c8aec4e98fc90e257cc01e30a133687.1920x1080.jpg"
+    ],
+    "trailerId": "1DB0b4B_RtE",
+    "gameplayId": "mBawx8QbOrs",
+    "supporting": [
+      "Albert Wesker",
+      "William Birkin",
+      "James Marcus",
+      "Enrico Marini"
+    ],
+    "related": [
+      "re1",
+      "umbrella-chronicles"
+    ],
+    "versions": [
+      {
+        "name": "Resident Evil Zero (GameCube)",
+        "year": 2002,
+        "kind": "original",
+        "ps": null,
+        "sameStory": "yes",
+        "notes": "Original GameCube release (later Wii port). Not on PlayStation."
+      },
+      {
+        "name": "Resident Evil 0 HD Remaster",
+        "year": 2016,
+        "kind": "hd",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "HD visuals, 16:9, new optional \"alternative\" (modern) controls, Wesker Mode bonus. This is the PlayStation version."
+      }
+    ],
+    "comparison": [
+      {
+        "aspect": "Camera",
+        "original": "Fixed camera angles (pre-rendered backgrounds)",
+        "remake": "Same fixed cameras in HD; 16:9 framing"
+      },
+      {
+        "aspect": "Controls",
+        "original": "Tank controls",
+        "remake": "Tank or alternative (stick direction = move direction)"
+      },
+      {
+        "aspect": "Inventory",
+        "original": "No item boxes: drop items anywhere",
+        "remake": "Same"
+      }
+    ],
+    "recommendedVersion": "Resident Evil 0 HD Remaster (PS4)",
+    "needPrevious": "No. It is the first story chapter. Many fans still play it after RE1 because its ending refers to RE1.",
+    "newPlayer": "Hard start for a modern player: fixed cameras, no item boxes (you drop items on the floor), and two-character management.",
+    "ratings": {
+      "metacritic": 70,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-0-hd-remaster/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "HD Remaster aggregate (lead platform). GameCube original: 83 (https://www.metacritic.com/game/resident-evil-0/). OpenCritic + user score unverified."
+    },
+    "difficulty": {
+      "overall": 7,
+      "combat": 6,
+      "controller": 7,
+      "aiming": 4,
+      "puzzle": 7,
+      "boss": 5,
+      "horror": 6,
+      "jumpscares": 5,
+      "action": 4,
+      "exploration": 7,
+      "resources": 8,
+      "beginner": 3
+    },
+    "beginner": {
+      "ammo": "Scarce. Avoid fights you do not need.",
+      "aimAssist": "Auto-aim at the nearest enemy (classic aiming). No free aim.",
+      "puzzles": "Many key and item puzzles. Read every file.",
+      "getLost": "Likely. Many locked doors and backtracking.",
+      "maps": "In-game map; it marks rooms you visited.",
+      "checkpoints": "No checkpoints. Manual save at typewriters only.",
+      "deathPenalty": "High. You go back to your last manual save.",
+      "inventory": "6 slots per character. No item boxes: you drop items on the floor and must remember where.",
+      "linearity": "Non-linear hub with backtracking.",
+      "focus": "horror"
+    },
+    "difficultyModes": [
+      "Easy",
+      "Normal",
+      "Hard"
+    ],
+    "recommendedDifficulty": "Easy or Normal for a first run",
+    "beforeYouStart": [
+      "Use the \"alternative\" control type if tank controls feel bad.",
+      "Drop items in one central room so you can find them again.",
+      "Do not kill every enemy; run past when you can.",
+      "Hookshot and other key items take space: plan trips."
+    ],
+    "hltb": {
+      "main": 10.3,
+      "extras": 13.3,
+      "completionist": 26.3,
+      "url": "https://howlongtobeat.com/game/33676",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "Steam app 339340",
+        "url": "https://store.steampowered.com/app/339340/"
+      },
+      {
+        "label": "PlayStation.com",
+        "url": "https://www.playstation.com/en-us/games/resident-evil-0/"
+      },
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/33676"
+      }
+    ],
+    "id": "re0",
+    "title": "Resident Evil 0 (HD Remaster)",
+    "short": "RE0",
+    "releaseDate": "2002-11-12",
+    "storyYear": "1998 (Jul)",
+    "storySort": 1998.5,
+    "overview": "A prequel set one day before the first game. Rookie S.T.A.R.S. medic Rebecca Chambers teams up with escaped convict Billy Coen on a stranded train and in an abandoned training facility. You switch between the two characters to solve puzzles.",
+    "protagonists": [
+      "rebecca",
+      "billy"
+    ],
+    "ps5": {
+      "how": "PS4 via backward compatibility",
+      "upgrade": "No PS5 upgrade",
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": false,
+      "arabicDub": false,
+      "camera": "Fixed camera angles",
+      "aimAssist": "Classic auto-aim",
+      "accessibility": null,
+      "notes": "PS4 game (2016-01-19); runs on PS5 via backward compatibility. No PS5 version. Arabic not listed on Steam release.",
+      "sources": [
+        "https://www.playstation.com/en-us/games/resident-evil-0/"
+      ]
+    }
+  },
+  {
+    "kind": "remaster",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/304240/library_600x900.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/304240/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_d75906451d3a57bb8fc65fdea7ce09fbf1d3b726.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_d27983bb8176325d81cf0ca83dfb30ec247e6f23.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_ea73c8a2900d3954fac684104167a6a1eb778026.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_2ad5847f8eb39c09187dfafc240bfd821d50a8ba.1920x1080.jpg"
+    ],
+    "trailerId": "j_6Tr67e0Bo",
+    "gameplayId": "C3JVUrltynY",
+    "supporting": [
+      "Albert Wesker",
+      "Barry Burton",
+      "Rebecca Chambers",
+      "Brad Vickers"
+    ],
+    "related": [
+      "re0",
+      "re2o",
+      "umbrella-chronicles"
+    ],
+    "versions": [
+      {
+        "name": "Resident Evil (1996, PS1)",
+        "year": 1996,
+        "kind": "original",
+        "ps": "PS1",
+        "sameStory": "yes",
+        "notes": "Original game. Live-action cutscenes and famous bad voice acting. Director's Cut (1997) added an Arranged mode."
+      },
+      {
+        "name": "Resident Evil Director's Cut (PS1 classic on PS4/PS5)",
+        "year": 2022,
+        "kind": "remaster",
+        "ps": "PS5",
+        "sameStory": "yes",
+        "notes": "Emulated PS1 original on the PS Store / PS Plus Premium Classics with rewind, quick save and up-rendering."
+      },
+      {
+        "name": "Resident Evil \"REmake\" (GameCube)",
+        "year": 2002,
+        "kind": "remake",
+        "ps": null,
+        "sameStory": "mostly",
+        "notes": "Full remake: new graphics, new areas, Lisa Trevor storyline, Crimson Heads, defense items, rewritten script. Same core plot."
+      },
+      {
+        "name": "Resident Evil HD Remaster",
+        "year": 2015,
+        "kind": "hd",
+        "ps": "PS4",
+        "sameStory": "mostly",
+        "notes": "HD port of the 2002 REmake (not of the 1996 game). Adds 16:9 and optional alternative controls."
+      }
+    ],
+    "comparison": [
+      {
+        "aspect": "Story",
+        "original": "1996 plot, cheesy script",
+        "remake": "Same plot, rewritten script, new Lisa Trevor subplot"
+      },
+      {
+        "aspect": "Camera",
+        "original": "Fixed cameras",
+        "remake": "Fixed cameras (HD: 16:9)"
+      },
+      {
+        "aspect": "Controls",
+        "original": "Tank controls",
+        "remake": "Tank or alternative controls (HD Remaster)"
+      },
+      {
+        "aspect": "Enemies",
+        "original": "Zombies stay dead",
+        "remake": "Unburned zombies can return as faster Crimson Heads"
+      },
+      {
+        "aspect": "PS5 access",
+        "original": "Director's Cut PS1 classic (native PS5 emulation)",
+        "remake": "HD Remaster (PS4 via backward compatibility)"
+      }
+    ],
+    "recommendedVersion": "Resident Evil HD Remaster (PS4). It is the 2002 remake in HD and the best way to play RE1.",
+    "needPrevious": "No. Start here or with RE0.",
+    "newPlayer": "Classic survival horror. Slow and tense, with fixed cameras and limited saves. Use Very Easy/Easy (\"Casual\") first.",
+    "ratings": {
+      "metacritic": 83,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-hd-remaster/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "HD Remaster aggregate. 2002 REmake: 91; 1996 original: 91. OpenCritic + user score unverified."
+    },
+    "difficulty": {
+      "overall": 6,
+      "combat": 5,
+      "controller": 7,
+      "aiming": 4,
+      "puzzle": 7,
+      "boss": 5,
+      "horror": 8,
+      "jumpscares": 7,
+      "action": 3,
+      "exploration": 8,
+      "resources": 7,
+      "beginner": 4
+    },
+    "beginner": {
+      "ammo": "Scarce. Avoid fights you do not need.",
+      "aimAssist": "Auto-aim at the nearest enemy (classic aiming). No free aim.",
+      "puzzles": "Many key and item puzzles. Read every file.",
+      "getLost": "Likely. Many locked doors and backtracking.",
+      "maps": "In-game map; it marks rooms you visited.",
+      "checkpoints": "None. Save at typewriters; each save uses a limited ink ribbon.",
+      "deathPenalty": "High. You go back to your last manual save.",
+      "inventory": "Very small. You must use item boxes.",
+      "linearity": "Non-linear hub with backtracking.",
+      "focus": "horror"
+    },
+    "difficultyModes": [
+      "Very Easy",
+      "Easy",
+      "Normal",
+      "Hard",
+      "Real Survivor (unlock)",
+      "Invisible Enemy (unlock)"
+    ],
+    "recommendedDifficulty": "Easy for a first run",
+    "beforeYouStart": [
+      "Burn or behead zombies you kill in rooms you revisit, or they return as Crimson Heads.",
+      "Choose Jill for a first run.",
+      "Ink ribbons are limited: save at good moments.",
+      "Use the alternative control type if tank controls feel bad."
+    ],
+    "hltb": {
+      "main": 11.2,
+      "extras": 15,
+      "completionist": 32.3,
+      "url": "https://howlongtobeat.com/game/22906",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "Two scenarios: Jill (more inventory space, easier) and Chris (harder, fewer slots). Play Jill first.",
+    "sources": [
+      {
+        "label": "Steam app 304240",
+        "url": "https://store.steampowered.com/app/304240/"
+      },
+      {
+        "label": "PlayStation.com",
+        "url": "https://www.playstation.com/en-us/games/resident-evil/"
+      },
+      {
+        "label": "PS Store: Director's Cut",
+        "url": "https://store.playstation.com/en-us/concept/10005142"
+      },
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/22906"
+      },
+      {
+        "label": "HLTB 1996 original (6.7h main)",
+        "url": "https://howlongtobeat.com/game/7716"
+      }
+    ],
+    "id": "re1",
+    "title": "Resident Evil (HD Remaster)",
+    "short": "RE1",
+    "releaseDate": "1996-03-30",
+    "storyYear": "1998 (Jul)",
+    "storySort": 1998.55,
+    "overview": "The S.T.A.R.S. Alpha team goes into the Arklay Mountains to find their missing Bravo team and is chased into a mansion full of monsters. You play as Chris Redfield or Jill Valentine. This is the game that started the series.",
+    "protagonists": [
+      "chris",
+      "jill"
+    ],
+    "ps5": {
+      "how": "PS4 via backward compatibility",
+      "upgrade": "No PS5 upgrade",
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": false,
+      "arabicDub": false,
+      "camera": "Fixed camera angles",
+      "aimAssist": "Classic auto-aim",
+      "accessibility": null,
+      "notes": "HD Remaster is a PS4 game (2015-01-20), playable on PS5 via backward compatibility. The 1996 Director's Cut also exists as a PS1 classic with a native PS5 version (store product UP0102-PPSA07811). Arabic not listed on Steam release.",
+      "sources": [
+        "https://www.playstation.com/en-us/games/resident-evil/",
+        "https://store.playstation.com/en-us/concept/10005142"
+      ]
+    }
+  },
+  {
+    "kind": "original",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/4/40/NTSC_Resident_Evil_2_Cover.png",
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "kUjLG8ZxuHQ",
+    "gameplayId": "Z7zNMDhBdio",
+    "supporting": [
+      "Ada Wong",
+      "Sherry Birkin",
+      "William Birkin",
+      "Annette Birkin"
+    ],
+    "related": [
+      "re2r",
+      "re3o"
+    ],
+    "versions": [
+      {
+        "name": "Resident Evil 2 (PS1)",
+        "year": 1998,
+        "kind": "original",
+        "ps": "PS1",
+        "sameStory": "yes",
+        "notes": "Original; A/B \"zapping\" scenarios."
+      },
+      {
+        "name": "Resident Evil 2 PS1 classic (PS4/PS5)",
+        "year": 2025,
+        "kind": "remaster",
+        "ps": "PS5",
+        "sameStory": "yes",
+        "notes": "Emulated PS1 version on the PS Store with rewind, quick save, up-rendering (store page lists 19 Aug 2025; some regions show 2022 — date unverified)."
+      },
+      {
+        "name": "Resident Evil 2 (2019 remake)",
+        "year": 2019,
+        "kind": "remake",
+        "ps": "PS5",
+        "sameStory": "mostly",
+        "notes": "See re2r."
+      }
+    ],
+    "comparison": [
+      {
+        "aspect": "Camera",
+        "original": "Fixed cameras, pre-rendered rooms",
+        "remake": "Over-the-shoulder 3D"
+      },
+      {
+        "aspect": "Controls",
+        "original": "Tank controls, auto-aim",
+        "remake": "Modern free aim"
+      },
+      {
+        "aspect": "Scenarios",
+        "original": "Leon/Claire A + B with \"zapping\" changes",
+        "remake": "A + 2nd Run, less distinct"
+      },
+      {
+        "aspect": "Mr. X",
+        "original": "Scripted appearances in B scenario",
+        "remake": "Stalks you through the police station"
+      }
+    ],
+    "recommendedVersion": "Play the 2019 remake (re2r) for story. Play the PS1 classic only for history.",
+    "needPrevious": "No.",
+    "newPlayer": "Very dated controls. Use rewind and quick save in the PS classic.",
+    "ratings": {
+      "metacritic": 89,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-2-1998/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "PS1 platform score (13 reviews). Page aggregate shows 59 for a later port. OpenCritic + user score unverified."
+    },
+    "difficulty": {
+      "overall": 5,
+      "combat": 5,
+      "controller": 8,
+      "aiming": 3,
+      "puzzle": 5,
+      "boss": 5,
+      "horror": 6,
+      "jumpscares": 6,
+      "action": 4,
+      "exploration": 6,
+      "resources": 5,
+      "beginner": 4
+    },
+    "beginner": {
+      "ammo": "Scarce. Avoid fights you do not need.",
+      "aimAssist": "Auto-aim at the nearest enemy (classic aiming). No free aim.",
+      "puzzles": "Many key and item puzzles. Read every file.",
+      "getLost": "Likely. Many locked doors and backtracking.",
+      "maps": "In-game map; it marks rooms you visited.",
+      "checkpoints": "No checkpoints. Manual save at typewriters only.",
+      "deathPenalty": "High. You go back to your last manual save.",
+      "inventory": "Very small. You must use item boxes.",
+      "linearity": "Non-linear hub with backtracking.",
+      "focus": "horror"
+    },
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": {
+      "main": 6.2,
+      "extras": 9.7,
+      "completionist": 15.8,
+      "url": "https://howlongtobeat.com/game/7718",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "Play Leon A then Claire B (or Claire A then Leon B) for the full story.",
+    "sources": [
+      {
+        "label": "PS Store: RE2 PS1 classic",
+        "url": "https://store.playstation.com/en-us/concept/10005150"
+      },
+      {
+        "label": "Metacritic PS1",
+        "url": "https://www.metacritic.com/game/resident-evil-2-1998/critic-reviews/?platform=playstation"
+      },
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7718"
+      }
+    ],
+    "id": "re2o",
+    "title": "Resident Evil 2 (1998)",
+    "short": "RE2 (1998)",
+    "releaseDate": "1998-01-21",
+    "storyYear": "1998 (Sep 29–Oct 1)",
+    "storySort": 1998.75,
+    "overview": "Rookie cop Leon Kennedy and Claire Redfield arrive in Raccoon City during the outbreak. Original PS1 version with fixed cameras; mainly here for version comparison with the 2019 remake.",
+    "protagonists": [
+      "leon",
+      "claire"
+    ],
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "PS1 classic (emulated) with PS4 and PS5 versions",
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": null,
+      "arabicDub": null,
+      "camera": "Fixed camera angles",
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "Sold as a PS1 classic with rewind/quick save. Also in PS Plus Premium Classics (status per region unverified).",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/10005150"
+      ]
+    }
+  },
+  {
+    "kind": "original",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/a/a5/Resident_Evil_3_Cover.jpg",
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "gun-MVEWg40",
+    "gameplayId": "HanEBMeas28",
+    "supporting": [
+      "Nemesis",
+      "Nikolai Zinoviev",
+      "Brad Vickers"
+    ],
+    "related": [
+      "re3r",
+      "re2o",
+      "outbreak"
+    ],
+    "versions": [
+      {
+        "name": "Resident Evil 3: Nemesis (PS1)",
+        "year": 1999,
+        "kind": "original",
+        "ps": "PS1",
+        "sameStory": "yes",
+        "notes": "Live selection choices, quick turn, dodge, Mercenaries mini-game."
+      },
+      {
+        "name": "Resident Evil 3 Nemesis PS1 classic (PS4/PS5)",
+        "year": 2025,
+        "kind": "remaster",
+        "ps": "PS5",
+        "sameStory": "yes",
+        "notes": "Emulated PS1 version (product UP0102-PPSA07815) with rewind and quick save."
+      },
+      {
+        "name": "Resident Evil 3 (2020 remake)",
+        "year": 2020,
+        "kind": "remake",
+        "ps": "PS5",
+        "sameStory": "mostly",
+        "notes": "See re3r. Cuts the clock tower and park areas."
+      }
+    ],
+    "comparison": [
+      {
+        "aspect": "Camera",
+        "original": "Fixed cameras",
+        "remake": "Over-the-shoulder"
+      },
+      {
+        "aspect": "Content",
+        "original": "Clock tower, park, cemetery, live selection choices",
+        "remake": "Shorter; several areas cut"
+      },
+      {
+        "aspect": "Nemesis",
+        "original": "Random encounters with choices",
+        "remake": "Scripted chases and boss fights"
+      }
+    ],
+    "recommendedVersion": "The 2020 remake for a modern feel; the PS1 classic has more content (clock tower, park, live selections).",
+    "needPrevious": "Recommended after RE2.",
+    "newPlayer": "Tank controls but more action than RE1/RE2.",
+    "ratings": {
+      "metacritic": 91,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-3-nemesis/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": {
+      "overall": 5,
+      "combat": 6,
+      "controller": 8,
+      "aiming": 3,
+      "puzzle": 5,
+      "boss": 6,
+      "horror": 6,
+      "jumpscares": 6,
+      "action": 6,
+      "exploration": 6,
+      "resources": 5,
+      "beginner": 4
+    },
+    "beginner": {
+      "ammo": "Scarce. Avoid fights you do not need.",
+      "aimAssist": "Auto-aim at the nearest enemy (classic aiming). No free aim.",
+      "puzzles": "Many key and item puzzles. Read every file.",
+      "getLost": "Likely. Many locked doors and backtracking.",
+      "maps": "In-game map; it marks rooms you visited.",
+      "checkpoints": "No checkpoints. Manual save at typewriters only.",
+      "deathPenalty": "High. You go back to your last manual save.",
+      "inventory": "Very small. You must use item boxes.",
+      "linearity": "Non-linear hub with backtracking.",
+      "focus": "mixed"
+    },
+    "difficultyModes": [
+      "Easy",
+      "Hard"
+    ],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": {
+      "main": 6.8,
+      "extras": 8.1,
+      "completionist": 13.4,
+      "url": "https://howlongtobeat.com/game/7719",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "PS Store: RE3 PS1 classic",
+        "url": "https://store.playstation.com/en-us/concept/10005151"
+      },
+      {
+        "label": "Metacritic",
+        "url": "https://www.metacritic.com/game/resident-evil-3-nemesis/"
+      },
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7719"
+      }
+    ],
+    "id": "re3o",
+    "title": "Resident Evil 3: Nemesis (1999)",
+    "short": "RE3 (1999)",
+    "releaseDate": "1999-11-11",
+    "storyYear": "1998 (Sep 28–Oct 1)",
+    "storySort": 1998.74,
+    "overview": "Jill Valentine tries to escape Raccoon City while the Nemesis creature hunts her. Original PS1 version; mainly here for comparison with the 2020 remake.",
+    "protagonists": [
+      "jill",
+      "carlos"
+    ],
+    "ps5": {
+      "how": "Native PS5",
+      "upgrade": "PS1 classic (emulated) with PS4 and PS5 versions",
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": null,
+      "arabicDub": null,
+      "camera": "Fixed camera angles",
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "Store lists 19 Aug 2025 release for the PS1 classic.",
+      "sources": [
+        "https://store.playstation.com/en-us/concept/10005151"
+      ]
+    }
+  },
+  {
+    "kind": "original",
+    "parent": null,
+    "developer": "Capcom, Nextech",
+    "publisher": "Capcom",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/4/44/RECV_boxart.jpg",
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "UgM3q1IJA0c",
+    "gameplayId": "W0qQQ4iSp2E",
+    "supporting": [
+      "Steve Burnside",
+      "Alfred Ashford",
+      "Alexia Ashford",
+      "Albert Wesker"
+    ],
+    "related": [
+      "re2o",
+      "darkside-chronicles",
+      "re4o"
+    ],
+    "versions": [
+      {
+        "name": "Code: Veronica (Dreamcast)",
+        "year": 2000,
+        "kind": "original",
+        "ps": null,
+        "sameStory": "yes",
+        "notes": "Original Dreamcast release."
+      },
+      {
+        "name": "Code: Veronica X / Complete (PS2, Dreamcast JP)",
+        "year": 2001,
+        "kind": "gold",
+        "ps": null,
+        "sameStory": "yes",
+        "notes": "Extra cutscenes (more Wesker), minor changes."
+      },
+      {
+        "name": "Code: Veronica X HD (PS3/360)",
+        "year": 2011,
+        "kind": "hd",
+        "ps": "PS3",
+        "sameStory": "yes",
+        "notes": "HD port. On PS3 only, not in PS Plus cloud list (unverified)."
+      },
+      {
+        "name": "Code: Veronica X (PS2 classic on PS4)",
+        "year": 2017,
+        "kind": "remaster",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "PS2 version emulated on PS4 with trophies and up-res. This is the version you can buy for PS5."
+      }
+    ],
+    "comparison": [
+      {
+        "aspect": "Camera",
+        "original": "Real-time 3D but fixed/following cameras",
+        "remake": "RE Veronica (2027) – details unannounced"
+      },
+      {
+        "aspect": "Controls",
+        "original": "Tank controls, auto-aim only",
+        "remake": "Unknown"
+      }
+    ],
+    "recommendedVersion": "Code: Veronica X (PS4, PS2 classic). A full remake, \"Resident Evil Veronica\", is announced for 2027.",
+    "needPrevious": "Play RE2 first (Claire's story continues).",
+    "newPlayer": "The hardest classic for newcomers: tank controls, few saves, long backtracking, and possible soft-lock situations late in the game.",
+    "ratings": {
+      "metacritic": 94,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-code-veronica/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "Dreamcast original. Code: Veronica X page aggregate: 67 (https://www.metacritic.com/game/resident-evil-code-veronica-x/). OpenCritic + user score unverified."
+    },
+    "difficulty": {
+      "overall": 8,
+      "combat": 6,
+      "controller": 8,
+      "aiming": 4,
+      "puzzle": 7,
+      "boss": 7,
+      "horror": 6,
+      "jumpscares": 5,
+      "action": 4,
+      "exploration": 7,
+      "resources": 8,
+      "beginner": 2
+    },
+    "beginner": {
+      "ammo": "Scarce. Avoid fights you do not need.",
+      "aimAssist": "Auto-aim at the nearest enemy (classic aiming). No free aim.",
+      "puzzles": "Many key and item puzzles. Read every file.",
+      "getLost": "Very likely. Long backtracking between Rockfort areas.",
+      "maps": "In-game map; it marks rooms you visited.",
+      "checkpoints": "No checkpoints. Manual save at typewriters only.",
+      "deathPenalty": "High. Back to last ink-ribbon save.",
+      "inventory": "Very small. You must use item boxes.",
+      "linearity": "Non-linear hub with backtracking.",
+      "focus": "horror"
+    },
+    "difficultyModes": [
+      "Normal (other modes unverified)"
+    ],
+    "recommendedDifficulty": "Normal (or Very Easy if offered)",
+    "beforeYouStart": [
+      "Keep a few healing items and ammo in the item box before the plane / late-game sections.",
+      "Save in more than one slot.",
+      "A late boss can block you if you have no ammo: do not waste ammo early.",
+      "Read files: many puzzle hints are inside them."
+    ],
+    "hltb": {
+      "main": 11.6,
+      "extras": 14.1,
+      "completionist": 17.3,
+      "url": "https://howlongtobeat.com/game/7727",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "PlayStation.com",
+        "url": "https://www.playstation.com/en-us/games/resident-evil-code-veronica-x/"
+      },
+      {
+        "label": "PS Store concept 232117",
+        "url": "https://store.playstation.com/en-us/concept/232117"
+      },
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7727"
+      }
+    ],
+    "id": "cv",
+    "title": "Resident Evil – Code: Veronica X",
+    "short": "Code: Veronica",
+    "releaseDate": "2000-03-28",
+    "storyYear": "1998 (Dec)",
+    "storySort": 1998.95,
+    "overview": "Three months after Raccoon City, Claire Redfield is captured while looking for her brother Chris and wakes up in an Umbrella prison on Rockfort Island. Later the story moves to Antarctica, and Chris takes over.",
+    "protagonists": [
+      "claire",
+      "chris"
+    ],
+    "ps5": {
+      "how": "PS4 via backward compatibility",
+      "upgrade": "No PS5 upgrade",
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": false,
+      "arabicDub": false,
+      "camera": "Fixed / semi-fixed cameras",
+      "aimAssist": "Classic auto-aim",
+      "accessibility": null,
+      "notes": "PS2 classic released on PS4 (PlayStation.com lists 2017-05-09); runs on PS5 via backward compatibility. Store notes some PS4 features may be absent on PS5. Arabic not supported (PS2 classic; unverified).",
+      "sources": [
+        "https://www.playstation.com/en-us/games/resident-evil-code-veronica-x/"
+      ]
+    }
+  },
+  {
+    "kind": "original",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/254700/library_600x900.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/254700/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_c357417228e56321988362e8bda271b58a840277.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_967184a307f57c18fbe140c23eaf137ba26b5282.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_82e7509b972bd648bce288c714973a5c3c02ce0b.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_a135a701db01338704482c144e0b8d601b489571.1920x1080.jpg"
+    ],
+    "trailerId": "fnH8Rv1Q9j0",
+    "gameplayId": "m-bzZo_sRzY",
+    "supporting": [
+      "Ashley Graham",
+      "Ada Wong",
+      "Luis Sera",
+      "Jack Krauser",
+      "Osmund Saddler"
+    ],
+    "related": [
+      "re4r",
+      "degeneration",
+      "rev1"
+    ],
+    "versions": [
+      {
+        "name": "Resident Evil 4 (GameCube)",
+        "year": 2005,
+        "kind": "original",
+        "ps": null,
+        "sameStory": "yes",
+        "notes": "Original."
+      },
+      {
+        "name": "Resident Evil 4 (PS2)",
+        "year": 2005,
+        "kind": "original",
+        "ps": null,
+        "sameStory": "yes",
+        "notes": "Added Separate Ways (Ada side story)."
+      },
+      {
+        "name": "Resident Evil 4 HD (PS3)",
+        "year": 2011,
+        "kind": "hd",
+        "ps": "PS3",
+        "sameStory": "yes",
+        "notes": "HD port."
+      },
+      {
+        "name": "Resident Evil 4 (PS4)",
+        "year": 2016,
+        "kind": "hd",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "1080p HD, higher frame rate, includes Separate Ways and Assignment Ada."
+      },
+      {
+        "name": "Resident Evil 4 (2023 remake)",
+        "year": 2023,
+        "kind": "remake",
+        "ps": "PS5",
+        "sameStory": "mostly",
+        "notes": "See re4r."
+      }
+    ],
+    "comparison": [
+      {
+        "aspect": "Movement",
+        "original": "Cannot move while aiming",
+        "remake": "Move and shoot, knife parry"
+      },
+      {
+        "aspect": "Tone",
+        "original": "Campier, more action",
+        "remake": "Darker, more horror"
+      },
+      {
+        "aspect": "Ashley",
+        "original": "Health bar, can be told to hide",
+        "remake": "Downed state, no health bar"
+      }
+    ],
+    "recommendedVersion": "The 2023 remake for most players; the PS4 original for history or a second run.",
+    "needPrevious": "Not needed. Knowing RE2 helps with Leon and Ada.",
+    "newPlayer": "Easy to start. You cannot move while aiming (stand-and-shoot), but the camera is over the shoulder. Dynamic difficulty helps.",
+    "ratings": {
+      "metacritic": 96,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-4-2005/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "GameCube original. OpenCritic + user score unverified."
+    },
+    "difficulty": {
+      "overall": 4,
+      "combat": 6,
+      "controller": 5,
+      "aiming": 6,
+      "puzzle": 3,
+      "boss": 5,
+      "horror": 4,
+      "jumpscares": 4,
+      "action": 8,
+      "exploration": 5,
+      "resources": 4,
+      "beginner": 7
+    },
+    "beginner": {
+      "ammo": "Moderate; the game drops what you need.",
+      "aimAssist": "None. Laser-sight manual aim.",
+      "puzzles": "Light.",
+      "getLost": "Rare. Mostly linear.",
+      "maps": "Map with treasure and key markers.",
+      "checkpoints": "Frequent checkpoints plus typewriter saves.",
+      "deathPenalty": "Low. Restart at checkpoint.",
+      "inventory": "Grid \"attaché case\"; upgradable.",
+      "linearity": "Linear with side paths.",
+      "focus": "action"
+    },
+    "difficultyModes": [
+      "Easy (Amateur in some versions)",
+      "Normal",
+      "Professional (unlock)"
+    ],
+    "recommendedDifficulty": "Normal",
+    "beforeYouStart": [
+      "Shoot enemies in the legs or head, then use melee kicks.",
+      "Sell treasures to the Merchant; upgrade one handgun and one shotgun.",
+      "Quick-time events happen in cutscenes: keep your hands on the controller."
+    ],
+    "hltb": {
+      "main": 15.6,
+      "extras": 19.5,
+      "completionist": 32.6,
+      "url": "https://howlongtobeat.com/game/7720",
+      "dlc": []
+    },
+    "chapters": {
+      "official": true,
+      "label": "Chapters",
+      "items": [
+        {
+          "n": 1,
+          "name": "Chapter 1 (1-1 to 1-3)",
+          "minutes": null,
+          "desc": "The village.",
+          "tip": ""
+        },
+        {
+          "n": 2,
+          "name": "Chapter 2 (2-1 to 2-3)",
+          "minutes": null,
+          "desc": "Village and lake.",
+          "tip": ""
+        },
+        {
+          "n": 3,
+          "name": "Chapter 3 (3-1 to 3-4)",
+          "minutes": null,
+          "desc": "The castle begins.",
+          "tip": ""
+        },
+        {
+          "n": 4,
+          "name": "Chapter 4 (4-1 to 4-4)",
+          "minutes": null,
+          "desc": "Castle.",
+          "tip": ""
+        },
+        {
+          "n": 5,
+          "name": "Chapter 5 (5-1 to 5-4)",
+          "minutes": null,
+          "desc": "The island.",
+          "tip": ""
+        },
+        {
+          "n": 6,
+          "name": "Final Chapter",
+          "minutes": null,
+          "desc": "The end.",
+          "tip": ""
+        }
+      ]
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "Steam app 254700",
+        "url": "https://store.steampowered.com/app/254700/"
+      },
+      {
+        "label": "PlayStation.com",
+        "url": "https://www.playstation.com/en-us/games/resident-evil-4/"
+      },
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7720"
+      }
+    ],
+    "id": "re4o",
+    "title": "Resident Evil 4 (2005)",
+    "short": "RE4 (2005)",
+    "releaseDate": "2005-01-11",
+    "storyYear": "2004 (Fall)",
+    "storySort": 2004.8,
+    "overview": "Six years after Raccoon City, agent Leon Kennedy goes to rural Spain to rescue the President's daughter from a cult. It changed the series to over-the-shoulder action.",
+    "protagonists": [
+      "leon"
+    ],
+    "ps5": {
+      "how": "PS4 via backward compatibility",
+      "upgrade": "No PS5 upgrade",
+      "resolution": "1080p",
+      "fps": "\"Increased frame rate\" (store text); 60fps unverified",
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": false,
+      "arabicDub": false,
+      "camera": "Third-person over-shoulder",
+      "aimAssist": "Laser sight, no lock-on",
+      "accessibility": null,
+      "notes": "PS4 version (2016-08-30), playable on PS5 via backward compatibility. Includes Separate Ways and Assignment Ada.",
+      "sources": [
+        "https://www.playstation.com/en-us/games/resident-evil-4/"
+      ]
+    }
+  },
+  {
+    "kind": "original",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/222480/library_600x900.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/222480/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_fd5cce21ff888076c2fae31ffa5b2b35ab166dc9.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_55d1aff65fb1cf6437b741e2fd353a0082e717c6.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_b1cb1ecf3721f31660a9a6dac9f9b66426ddbada.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_da0c1f14ab42c43a96ae017c6a41466d89138674.1920x1080.jpg"
+    ],
+    "trailerId": "Zn-dhvYybYg",
+    "gameplayId": "zo4OFWA-jt4",
+    "supporting": [
+      "Parker Luciani",
+      "Jessica Sherawat",
+      "Keith Lumley",
+      "Quint Ketchum",
+      "Raymond Vester"
+    ],
+    "related": [
+      "rev2",
+      "re5"
+    ],
+    "versions": [
+      {
+        "name": "Revelations (3DS)",
+        "year": 2012,
+        "kind": "original",
+        "ps": null,
+        "sameStory": "yes",
+        "notes": "Original handheld game."
+      },
+      {
+        "name": "Revelations (PS3/360/PC)",
+        "year": 2013,
+        "kind": "hd",
+        "ps": "PS3",
+        "sameStory": "yes",
+        "notes": "HD port, Infernal mode."
+      },
+      {
+        "name": "Revelations (PS4)",
+        "year": 2017,
+        "kind": "hd",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "1080p, all previous DLC included."
+      }
+    ],
+    "comparison": [],
+    "recommendedVersion": "PS4 version.",
+    "needPrevious": "Not needed. Knowing RE1 (Jill/Chris) helps.",
+    "newPlayer": "Good entry: over-the-shoulder, short episodes, light puzzles.",
+    "ratings": {
+      "metacritic": 82,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-revelations/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "3DS lead platform. OpenCritic + user score unverified."
+    },
+    "difficulty": {
+      "overall": 4,
+      "combat": 5,
+      "controller": 4,
+      "aiming": 5,
+      "puzzle": 3,
+      "boss": 5,
+      "horror": 6,
+      "jumpscares": 5,
+      "action": 6,
+      "exploration": 5,
+      "resources": 5,
+      "beginner": 7
+    },
+    "beginner": {
+      "ammo": "Moderate; Genesis scanner finds hidden items.",
+      "aimAssist": "None.",
+      "puzzles": "Light.",
+      "getLost": "Sometimes on the ship.",
+      "maps": "Map with objective markers.",
+      "checkpoints": "Frequent auto-checkpoints.",
+      "deathPenalty": "Low.",
+      "inventory": "3 weapons; ammo caps.",
+      "linearity": "Mostly linear, some backtracking.",
+      "focus": "mixed"
+    },
+    "difficultyModes": [
+      "Casual",
+      "Normal",
+      "Infernal (unlock)"
+    ],
+    "recommendedDifficulty": "Normal",
+    "beforeYouStart": [
+      "Scan enemies and rooms with the Genesis tool for ammo and herbs.",
+      "The dodge is timing-based; learn it early.",
+      "Raid Mode is a separate co-op/score mode."
+    ],
+    "hltb": {
+      "main": 8.3,
+      "extras": 12.7,
+      "completionist": 38.1,
+      "url": "https://howlongtobeat.com/game/7742",
+      "dlc": []
+    },
+    "chapters": {
+      "official": true,
+      "label": "Episodes",
+      "items": [
+        {
+          "n": 1,
+          "name": "Episode 1",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 2,
+          "name": "Episode 2",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 3,
+          "name": "Episode 3",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 4,
+          "name": "Episode 4",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 5,
+          "name": "Episode 5",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 6,
+          "name": "Episode 6",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 7,
+          "name": "Episode 7",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 8,
+          "name": "Episode 8",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 9,
+          "name": "Episode 9",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 10,
+          "name": "Episode 10",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 11,
+          "name": "Episode 11",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        },
+        {
+          "n": 12,
+          "name": "Episode 12",
+          "minutes": null,
+          "desc": "",
+          "tip": ""
+        }
+      ]
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "Steam app 222480",
+        "url": "https://store.steampowered.com/app/222480/"
+      },
+      {
+        "label": "PlayStation.com",
+        "url": "https://www.playstation.com/en-us/games/resident-evil-revelations/"
+      },
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7742"
+      }
+    ],
+    "id": "rev1",
+    "title": "Resident Evil Revelations",
+    "short": "Revelations",
+    "releaseDate": "2012-02-07",
+    "storyYear": "2005",
+    "storySort": 2005.4,
+    "overview": "Jill Valentine searches for her missing partner Chris Redfield on an abandoned cruise ship in the Mediterranean. Set between RE4 and RE5, it returns to slower, tighter horror in episodic chapters.",
+    "protagonists": [
+      "jill",
+      "chris"
+    ],
+    "ps5": {
+      "how": "PS4 via backward compatibility",
+      "upgrade": "No PS5 upgrade",
+      "resolution": "1080p",
+      "fps": "60fps per PCGames.de review (not official)",
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": false,
+      "arabicDub": false,
+      "camera": "Third-person over-shoulder",
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "PS4 version (2017-08-29), playable on PS5 via backward compatibility.",
+      "sources": [
+        "https://www.playstation.com/en-us/games/resident-evil-revelations/"
+      ]
+    }
+  },
+  {
+    "kind": "original",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/287290/library_600x900.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/287290/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_bb0414dcd697a834a5f5187376c4ab0eff22d77c.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_93b6fcbb5eeb239f61ed344996210cbaa08923d3.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_2ba8c62586daf4cdd750aba8dc936cee01f2bef9.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_4977dc5b787f0818b06d1f3589858dce1ad358eb.1920x1080.jpg"
+    ],
+    "trailerId": "8NgxsI9meMc",
+    "gameplayId": "48GRvmt-Fcw",
+    "supporting": [
+      "Moira Burton",
+      "Natalia Korda",
+      "Alex Wesker",
+      "Neil Fisher"
+    ],
+    "related": [
+      "rev1",
+      "re6"
+    ],
+    "versions": [
+      {
+        "name": "Revelations 2 (episodic)",
+        "year": 2015,
+        "kind": "original",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "4 episodes released weekly, Feb–Mar 2015; also PS3/Vita."
+      },
+      {
+        "name": "Revelations 2 Complete Season",
+        "year": 2015,
+        "kind": "deluxe",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "All 4 episodes. Extra episodes \"The Struggle\" and \"Little Miss\" are separate DLC (bundled in some editions)."
+      }
+    ],
+    "comparison": [],
+    "recommendedVersion": "PS4 Complete Season (with the two extra episodes).",
+    "needPrevious": "Not needed. Claire and Barry come from RE1/RE2/CV.",
+    "newPlayer": "Friendly: over-the-shoulder, short episodes, couch co-op. Two endings — collect the right outcome in Episode 3 for the good ending (spoiler-light: the choice is at the end of Claire's Episode 3).",
+    "ratings": {
+      "metacritic": 75,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-revelations-2/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": {
+      "overall": 4,
+      "combat": 5,
+      "controller": 4,
+      "aiming": 5,
+      "puzzle": 3,
+      "boss": 5,
+      "horror": 6,
+      "jumpscares": 5,
+      "action": 6,
+      "exploration": 5,
+      "resources": 5,
+      "beginner": 7
+    },
+    "beginner": {
+      "ammo": "Moderate. Use stealth kills.",
+      "aimAssist": "None.",
+      "puzzles": "Light.",
+      "getLost": "Rare.",
+      "maps": "Map available.",
+      "checkpoints": "Frequent auto-checkpoints.",
+      "deathPenalty": "Low.",
+      "inventory": "Grid inventory; crafting.",
+      "linearity": "Mostly linear.",
+      "focus": "mixed"
+    },
+    "difficultyModes": [
+      "Casual",
+      "Survival",
+      "Invisible (unlock)"
+    ],
+    "recommendedDifficulty": "Survival (Casual if new)",
+    "beforeYouStart": [
+      "Natalia can see enemies through walls: use her to plan.",
+      "Use stealth with Barry to save ammo.",
+      "Make a decision in Episode 3 carefully: it changes the ending."
+    ],
+    "hltb": {
+      "main": 10.3,
+      "extras": 15.8,
+      "completionist": 36.3,
+      "url": "https://howlongtobeat.com/game/21258",
+      "dlc": []
+    },
+    "chapters": {
+      "official": true,
+      "label": "Episodes",
+      "items": [
+        {
+          "n": 1,
+          "name": "Episode 1: Penal Colony",
+          "minutes": null,
+          "desc": "Claire and Moira wake up in the prison; Barry arrives.",
+          "tip": ""
+        },
+        {
+          "n": 2,
+          "name": "Episode 2: Contemplation",
+          "minutes": null,
+          "desc": "The island's village and mines.",
+          "tip": ""
+        },
+        {
+          "n": 3,
+          "name": "Episode 3: Judgment",
+          "minutes": null,
+          "desc": "Into the tower.",
+          "tip": "A choice at the end of Claire's part affects the ending."
+        },
+        {
+          "n": 4,
+          "name": "Episode 4: Metamorphosis",
+          "minutes": null,
+          "desc": "Finale.",
+          "tip": ""
+        },
+        {
+          "n": 5,
+          "name": "Extra: The Struggle",
+          "minutes": null,
+          "desc": "Moira side story (DLC).",
+          "tip": ""
+        },
+        {
+          "n": 6,
+          "name": "Extra: Little Miss",
+          "minutes": null,
+          "desc": "Natalia side story (DLC).",
+          "tip": ""
+        }
+      ]
+    },
+    "campaignsNote": "Each episode: Claire part first, then Barry part. Partners (Moira, Natalia) find items and stun enemies.",
+    "sources": [
+      {
+        "label": "Steam app 287290",
+        "url": "https://store.steampowered.com/app/287290/"
+      },
+      {
+        "label": "PlayStation.com",
+        "url": "https://www.playstation.com/en-us/games/resident-evil-revelations-2/"
+      },
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/21258"
+      }
+    ],
+    "id": "rev2",
+    "title": "Resident Evil Revelations 2",
+    "short": "Revelations 2",
+    "releaseDate": "2015-02-24",
+    "storyYear": "2011",
+    "storySort": 2011.5,
+    "overview": "Claire Redfield and Moira Burton are kidnapped and wake up in an island prison. Six months later Barry Burton comes to find his daughter. Released in four weekly episodes, each with a Claire part and a Barry part.",
+    "protagonists": [
+      "claire",
+      "barry"
+    ],
+    "ps5": {
+      "how": "PS4 via backward compatibility",
+      "upgrade": "No PS5 upgrade",
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": false,
+      "arabicDub": false,
+      "camera": "Third-person over-shoulder",
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "PS4 game (2015-02-24), playable on PS5 via backward compatibility. Offline couch co-op on PS4 version.",
+      "sources": [
+        "https://www.playstation.com/en-us/games/resident-evil-revelations-2/"
+      ]
+    }
+  },
+  {
+    "kind": "original",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/21690/library_600x900.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/21690/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_88c3dc8ebcdc75b1bfc588f9db597604110741a3.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_b45879022ff47044cfe8efe6ff6f5b52727330a4.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_ae5285a9d30103cc9a5ca107d4e9c597bbd0b6cd.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/ss_a941c302f0855214a3514a09b6adeed52d9826ef.1920x1080.jpg"
+    ],
+    "trailerId": "kJmwCygg0r0",
+    "gameplayId": "4FxWdXiM8MA",
+    "supporting": [
+      "Albert Wesker",
+      "Jill Valentine",
+      "Josh Stone",
+      "Excella Gionne"
+    ],
+    "related": [
+      "re4o",
+      "rev1",
+      "re6"
+    ],
+    "versions": [
+      {
+        "name": "Resident Evil 5 (PS3/360)",
+        "year": 2009,
+        "kind": "original",
+        "ps": "PS3",
+        "sameStory": "yes",
+        "notes": "Original."
+      },
+      {
+        "name": "Resident Evil 5 Gold Edition",
+        "year": 2010,
+        "kind": "gold",
+        "ps": "PS3",
+        "sameStory": "yes",
+        "notes": "Adds Lost in Nightmares and Desperate Escape."
+      },
+      {
+        "name": "Resident Evil 5 (PS4)",
+        "year": 2016,
+        "kind": "hd",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "Includes all previously released DLC (both story episodes)."
+      }
+    ],
+    "comparison": [],
+    "recommendedVersion": "PS4 version (all DLC included).",
+    "needPrevious": "Recommended: RE1 and CV (Chris, Jill, Wesker).",
+    "newPlayer": "Easy to start. Action-heavy; you cannot move while aiming (default). The AI partner Sheva can waste items — give her a weapon and ammo.",
+    "ratings": {
+      "metacritic": 83,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-5/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": {
+      "overall": 4,
+      "combat": 6,
+      "controller": 5,
+      "aiming": 6,
+      "puzzle": 2,
+      "boss": 6,
+      "horror": 3,
+      "jumpscares": 3,
+      "action": 9,
+      "exploration": 3,
+      "resources": 4,
+      "beginner": 7
+    },
+    "beginner": {
+      "ammo": "Plenty on Normal.",
+      "aimAssist": "None (laser sight).",
+      "puzzles": "Very light.",
+      "getLost": "Rare.",
+      "maps": "Map with objective markers.",
+      "checkpoints": "Frequent checkpoints.",
+      "deathPenalty": "Low.",
+      "inventory": "9 slots each, real-time (no pause).",
+      "linearity": "Linear.",
+      "focus": "action"
+    },
+    "difficultyModes": [
+      "Amateur",
+      "Normal",
+      "Veteran",
+      "Professional (unlock)"
+    ],
+    "recommendedDifficulty": "Normal (co-op if possible)",
+    "beforeYouStart": [
+      "The inventory does not pause the game: set healing items on the D-pad.",
+      "Upgrade weapons between chapters.",
+      "Play co-op with a friend for the best experience."
+    ],
+    "hltb": {
+      "main": 12.1,
+      "extras": 16.7,
+      "completionist": 35.4,
+      "url": "https://howlongtobeat.com/game/7722",
+      "dlc": [
+        {
+          "name": "Lost in Nightmares",
+          "hours": 1
+        },
+        {
+          "name": "Desperate Escape",
+          "hours": 0.9
+        }
+      ]
+    },
+    "chapters": {
+      "official": true,
+      "label": "Chapters",
+      "items": [
+        {
+          "n": 1,
+          "name": "Chapter 1 (1-1, 1-2)",
+          "minutes": null,
+          "desc": "Arrival in Kijuju.",
+          "tip": ""
+        },
+        {
+          "n": 2,
+          "name": "Chapter 2 (2-1, 2-2, 2-3)",
+          "minutes": null,
+          "desc": "Town outskirts and mines.",
+          "tip": ""
+        },
+        {
+          "n": 3,
+          "name": "Chapter 3 (3-1, 3-2, 3-3)",
+          "minutes": null,
+          "desc": "Marshlands.",
+          "tip": ""
+        },
+        {
+          "n": 4,
+          "name": "Chapter 4 (4-1, 4-2)",
+          "minutes": null,
+          "desc": "Caves and ruins.",
+          "tip": ""
+        },
+        {
+          "n": 5,
+          "name": "Chapter 5 (5-1, 5-2, 5-3)",
+          "minutes": null,
+          "desc": "Facility.",
+          "tip": "Play Lost in Nightmares after this chapter."
+        },
+        {
+          "n": 6,
+          "name": "Chapter 6 (6-1, 6-2, 6-3)",
+          "minutes": null,
+          "desc": "Finale.",
+          "tip": ""
+        }
+      ]
+    },
+    "campaignsNote": "Story DLC: Lost in Nightmares (Chris & Jill, 2006 flashback; play after Chapter 5) and Desperate Escape (Jill & Josh, during the final chapters; play after the ending).",
+    "sources": [
+      {
+        "label": "Steam app 21690",
+        "url": "https://store.steampowered.com/app/21690/"
+      },
+      {
+        "label": "PlayStation.com",
+        "url": "https://www.playstation.com/en-us/games/resident-evil-5/"
+      },
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7722"
+      }
+    ],
+    "id": "re5",
+    "title": "Resident Evil 5",
+    "short": "RE5",
+    "releaseDate": "2009-03-13",
+    "storyYear": "2009",
+    "storySort": 2009.2,
+    "overview": "BSAA agent Chris Redfield and partner Sheva Alomar go to Kijuju, Africa, to stop a bio-weapon deal. A co-op action game that closes the Umbrella/Wesker story arc.",
+    "protagonists": [
+      "chris",
+      "sheva"
+    ],
+    "ps5": {
+      "how": "PS4 via backward compatibility",
+      "upgrade": "No PS5 upgrade",
+      "resolution": "1080p (announced)",
+      "fps": "60fps per announcement coverage (unverified)",
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": false,
+      "arabicDub": false,
+      "camera": "Third-person over-shoulder",
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "PS4 version (2016-06-28) with all DLC; PS5 via backward compatibility. Online and split-screen co-op.",
+      "sources": [
+        "https://www.playstation.com/en-us/games/resident-evil-5/"
+      ]
+    }
+  },
+  {
+    "kind": "dlc",
+    "parent": "re5",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": null,
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "WeH5p7BAhEE",
+    "gameplayId": null,
+    "supporting": [
+      "Ozwell E. Spencer",
+      "Albert Wesker"
+    ],
+    "related": [
+      "re5"
+    ],
+    "versions": [],
+    "comparison": [],
+    "recommendedVersion": "Included in RE5 on PS4.",
+    "needPrevious": "Play RE5 up to Chapter 5 first.",
+    "newPlayer": "",
+    "ratings": {
+      "metacritic": null,
+      "metacriticUrl": null,
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": {
+      "main": 1,
+      "extras": 1.1,
+      "completionist": 1.9,
+      "url": "https://howlongtobeat.com/game/7724",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7724"
+      }
+    ],
+    "id": "re5-lin",
+    "title": "Resident Evil 5: Lost in Nightmares",
+    "short": "Lost in Nightmares",
+    "releaseDate": "2010-02-18",
+    "storyYear": "2006",
+    "storySort": 2006.6,
+    "overview": "Chris and Jill raid the Spencer estate in 2006. A short episode with a classic-RE mansion feel.",
+    "protagonists": [
+      "chris",
+      "jill"
+    ],
+    "ps5": {
+      "how": "PS4 via backward compatibility",
+      "upgrade": "No PS5 upgrade",
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": false,
+      "arabicDub": false,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "Included in the PS4 version of RE5.",
+      "sources": [
+        "https://www.playstation.com/en-us/games/resident-evil-5/"
+      ]
+    }
+  },
+  {
+    "kind": "dlc",
+    "parent": "re5",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": null,
+    "hero": null,
+    "screenshots": [],
+    "trailerId": null,
+    "gameplayId": null,
+    "supporting": [
+      "Josh Stone"
+    ],
+    "related": [
+      "re5"
+    ],
+    "versions": [],
+    "comparison": [],
+    "recommendedVersion": "Included in RE5 on PS4.",
+    "needPrevious": "Finish RE5 first.",
+    "newPlayer": "",
+    "ratings": {
+      "metacritic": null,
+      "metacriticUrl": null,
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": {
+      "main": 0.9,
+      "extras": 1.1,
+      "completionist": 1.5,
+      "url": "https://howlongtobeat.com/game/7723",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7723"
+      }
+    ],
+    "id": "re5-de",
+    "title": "Resident Evil 5: Desperate Escape",
+    "short": "Desperate Escape",
+    "releaseDate": "2010-03-03",
+    "storyYear": "2009",
+    "storySort": 2009.25,
+    "overview": "Jill and Josh Stone fight their way out during the final events of RE5. Action-focused.",
+    "protagonists": [
+      "jill"
+    ],
+    "ps5": {
+      "how": "PS4 via backward compatibility",
+      "upgrade": "No PS5 upgrade",
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": false,
+      "arabicDub": false,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "Included in the PS4 version of RE5.",
+      "sources": [
+        "https://www.playstation.com/en-us/games/resident-evil-5/"
+      ]
+    }
+  },
+  {
+    "kind": "original",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/221040/library_600x900.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/221040/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_42cfd0ed6ef0bf03a28e48f1faf25c21777d6fa6.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_23c74c345e615e8296d03dc78f328e7a75f8d5d5.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_5908a7f8e9dec8385ad657025b1ac0873ed56443.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_14d9261471fea1cf17a7874132c1c10bedf2d7f7.1920x1080.jpg"
+    ],
+    "trailerId": "sS_bGpe9qE8",
+    "gameplayId": "1ySsmWxP6V4",
+    "supporting": [
+      "Derek Simmons",
+      "Carla Radames"
+    ],
+    "related": [
+      "re5",
+      "damnation",
+      "vendetta"
+    ],
+    "versions": [
+      {
+        "name": "Resident Evil 6 (PS3/360)",
+        "year": 2012,
+        "kind": "original",
+        "ps": "PS3",
+        "sameStory": "yes",
+        "notes": "Original. A December 2012 patch unlocked Ada's campaign from the start."
+      },
+      {
+        "name": "Resident Evil 6 (PS4)",
+        "year": 2016,
+        "kind": "hd",
+        "ps": "PS4",
+        "sameStory": "yes",
+        "notes": "1080p/60fps (announced), previously released extra content included (per store page)."
+      }
+    ],
+    "comparison": [],
+    "recommendedVersion": "PS4 version.",
+    "needPrevious": "Recommended: RE2/RE4 (Leon), RE5 (Chris), Degeneration/Damnation optional.",
+    "newPlayer": "Fast action game, not horror. Controls are complex (rolls, slides, counters). Long — four campaigns.",
+    "ratings": {
+      "metacritic": 67,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-6/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": {
+      "overall": 5,
+      "combat": 7,
+      "controller": 7,
+      "aiming": 6,
+      "puzzle": 2,
+      "boss": 7,
+      "horror": 3,
+      "jumpscares": 4,
+      "action": 10,
+      "exploration": 2,
+      "resources": 3,
+      "beginner": 5
+    },
+    "beginner": {
+      "ammo": "Plenty.",
+      "aimAssist": "None by default (aim options in settings).",
+      "puzzles": "Almost none.",
+      "getLost": "Sometimes in dark Leon sections; press for objective marker.",
+      "maps": "Objective marker on demand.",
+      "checkpoints": "Frequent.",
+      "deathPenalty": "Low.",
+      "inventory": "Simple; herbs combine into tablets.",
+      "linearity": "Very linear.",
+      "focus": "action"
+    },
+    "difficultyModes": [
+      "Amateur",
+      "Normal",
+      "Veteran",
+      "Professional (unlock)",
+      "No Hope (unlock)"
+    ],
+    "recommendedDifficulty": "Normal",
+    "beforeYouStart": [
+      "Learn the quick shot and counter moves: they save ammo.",
+      "Combine herbs into tablets and assign the heal button.",
+      "Quick-time events are frequent.",
+      "Take breaks between campaigns: four campaigns is a lot."
+    ],
+    "hltb": {
+      "main": 20.8,
+      "extras": 27.1,
+      "completionist": 51.7,
+      "url": "https://howlongtobeat.com/game/7725",
+      "dlc": []
+    },
+    "chapters": {
+      "official": true,
+      "label": "Campaigns",
+      "items": [
+        {
+          "n": 1,
+          "name": "Leon & Helena (5 chapters)",
+          "minutes": null,
+          "desc": "Most horror-like campaign; zombies.",
+          "tip": "Start here."
+        },
+        {
+          "n": 2,
+          "name": "Chris & Piers (5 chapters)",
+          "minutes": null,
+          "desc": "Military shooter style.",
+          "tip": ""
+        },
+        {
+          "n": 3,
+          "name": "Jake & Sherry (5 chapters)",
+          "minutes": null,
+          "desc": "Chase and escape; a stalker enemy.",
+          "tip": ""
+        },
+        {
+          "n": 4,
+          "name": "Ada (5 chapters)",
+          "minutes": null,
+          "desc": "Stealth and puzzles; explains the plot.",
+          "tip": "Play last."
+        }
+      ]
+    },
+    "campaignsNote": "Play order suggestion: Leon → Chris → Jake → Ada. Each campaign has 5 chapters; stories cross at shared moments. Ada's campaign ties the story together.",
+    "sources": [
+      {
+        "label": "Steam app 221040",
+        "url": "https://store.steampowered.com/app/221040/"
+      },
+      {
+        "label": "PlayStation.com",
+        "url": "https://www.playstation.com/en-us/games/resident-evil-6/"
+      },
+      {
+        "label": "Capcom manual (Ada campaign)",
+        "url": "https://game.capcom.com/manual/bio6/en/page-81.html"
+      },
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7725"
+      }
+    ],
+    "id": "re6",
+    "title": "Resident Evil 6",
+    "short": "RE6",
+    "releaseDate": "2012-10-02",
+    "storyYear": "2012–2013",
+    "storySort": 2013,
+    "overview": "A global bio-terror attack links four stories: Leon in the USA and China, Chris in Eastern Europe and China, Jake Muller (Wesker's son) with Sherry Birkin, and Ada Wong. The most action-focused main game.",
+    "protagonists": [
+      "leon",
+      "chris",
+      "jake",
+      "sherry",
+      "ada",
+      "helena",
+      "piers"
+    ],
+    "ps5": {
+      "how": "PS4 via backward compatibility",
+      "upgrade": "No PS5 upgrade",
+      "resolution": "1080p",
+      "fps": "60fps (Capcom announcement via PSU)",
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": false,
+      "arabicDub": false,
+      "camera": "Third-person over-shoulder",
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "PS4 version (2016-03-29); PS5 via backward compatibility. Online and split-screen co-op.",
+      "sources": [
+        "https://www.playstation.com/en-us/games/resident-evil-6/",
+        "https://www.psu.com/news/29655/Resident-Evil-6-on-PS4-will-run-at-1080p60fps-also-includes-No-Mercy-mode"
+      ]
+    }
+  },
+  {
+    "kind": "spinoff",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/a/ad/Re_outbreak_a.jpg",
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "bTMurb3xcC8",
+    "gameplayId": null,
+    "supporting": [
+      "Kevin Ryman",
+      "Cindy Lennox",
+      "George Hamilton"
+    ],
+    "related": [
+      "re2o",
+      "re3o"
+    ],
+    "versions": [
+      {
+        "name": "Outbreak (PS2)",
+        "year": 2004,
+        "kind": "original",
+        "ps": null,
+        "sameStory": "yes",
+        "notes": "5 scenarios."
+      },
+      {
+        "name": "Outbreak File #2 (PS2)",
+        "year": 2005,
+        "kind": "original",
+        "ps": null,
+        "sameStory": "yes",
+        "notes": "5 more scenarios."
+      }
+    ],
+    "comparison": [],
+    "recommendedVersion": "",
+    "needPrevious": "",
+    "newPlayer": "Story relevance: low–medium. Side stories in Raccoon City; no main character appears as a lead.",
+    "ratings": {
+      "metacritic": 71,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-outbreak/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "File #2: 58 (https://www.metacritic.com/game/resident-evil-outbreak-file-2/). OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": {
+      "main": 8.1,
+      "extras": 10.4,
+      "completionist": 14.4,
+      "url": "https://howlongtobeat.com/game/7730",
+      "dlc": [
+        {
+          "name": "Outbreak File #2",
+          "hours": 9.1
+        }
+      ]
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7730"
+      }
+    ],
+    "id": "outbreak",
+    "title": "Resident Evil Outbreak (File #1 & File #2)",
+    "short": "Outbreak",
+    "releaseDate": "2004-03-31",
+    "storyYear": "1998 (Sep–Oct)",
+    "storySort": 1998.73,
+    "overview": "Eight ordinary Raccoon City citizens try to survive the outbreak in short scenarios. Built for online co-op on PS2.",
+    "protagonists": [],
+    "ps5": {
+      "how": "Not on PS5",
+      "upgrade": null,
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": null,
+      "arabicDub": null,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "PS2 only. Not on PS Store or PS Plus (as of research; unverified for every region). Official online servers are long closed.",
+      "sources": []
+    }
+  },
+  {
+    "kind": "spinoff",
+    "parent": null,
+    "developer": "Capcom, Cavia",
+    "publisher": "Capcom",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/b/b5/Resident_Evil%2C_The_Umbrella_Chronicles_%282007_video_game%29.jpg",
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "gOZ1iYGvR9M",
+    "gameplayId": null,
+    "supporting": [],
+    "related": [
+      "re0",
+      "re1",
+      "re3o"
+    ],
+    "versions": [
+      {
+        "name": "Wii",
+        "year": 2007,
+        "kind": "original",
+        "ps": null,
+        "sameStory": "mostly",
+        "notes": ""
+      },
+      {
+        "name": "Chronicles HD Selection (PS3)",
+        "year": 2012,
+        "kind": "hd",
+        "ps": "PS3",
+        "sameStory": "mostly",
+        "notes": "PS Move support."
+      }
+    ],
+    "comparison": [],
+    "recommendedVersion": "",
+    "needPrevious": "",
+    "newPlayer": "Story relevance: medium. The \"Umbrella's End\" scenario (2003) is canon and not shown elsewhere.",
+    "ratings": {
+      "metacritic": 75,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-the-umbrella-chronicles/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": {
+      "main": 7.5,
+      "extras": 10.9,
+      "completionist": 23.6,
+      "url": "https://howlongtobeat.com/game/7746",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "Cloud listing (third-party)",
+        "url": "https://clouddosage.com/games/resident-evil-the-umbrella-chronicles"
+      },
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7746"
+      }
+    ],
+    "id": "umbrella-chronicles",
+    "title": "Resident Evil: The Umbrella Chronicles",
+    "short": "Umbrella Chronicles",
+    "releaseDate": "2007-11-13",
+    "storyYear": "1998–2003",
+    "storySort": 1998.6,
+    "overview": "On-rails light-gun shooter that retells RE0, RE1 and RE3, plus new scenarios about the fall of Umbrella in 2003.",
+    "ps5": {
+      "how": "PS3 cloud streaming only",
+      "upgrade": null,
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": null,
+      "arabicDub": null,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "PS3 version was listed on PS Plus Premium cloud streaming from June 2022 (third-party directory); current status unverified.",
+      "sources": []
+    }
+  },
+  {
+    "kind": "spinoff",
+    "parent": null,
+    "developer": "Capcom, Cavia",
+    "publisher": "Capcom",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/9/91/REDC_Cover.jpg",
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "0CcQL39bcCs",
+    "gameplayId": null,
+    "supporting": [],
+    "related": [
+      "re2o",
+      "cv",
+      "re4o"
+    ],
+    "versions": [
+      {
+        "name": "Wii",
+        "year": 2009,
+        "kind": "original",
+        "ps": null,
+        "sameStory": "mostly",
+        "notes": ""
+      },
+      {
+        "name": "Chronicles HD Selection (PS3)",
+        "year": 2012,
+        "kind": "hd",
+        "ps": "PS3",
+        "sameStory": "mostly",
+        "notes": ""
+      }
+    ],
+    "comparison": [],
+    "recommendedVersion": "",
+    "needPrevious": "",
+    "newPlayer": "Story relevance: medium. Operation Javier introduces Krauser before RE4.",
+    "ratings": {
+      "metacritic": 75,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-the-darkside-chronicles/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": {
+      "main": 8,
+      "extras": 11.1,
+      "completionist": 17,
+      "url": "https://howlongtobeat.com/game/7744",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "Cloud listing (third-party)",
+        "url": "https://clouddosage.com/games/resident-evil-the-darkside-chronicles"
+      },
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7744"
+      }
+    ],
+    "id": "darkside-chronicles",
+    "title": "Resident Evil: The Darkside Chronicles",
+    "short": "Darkside Chronicles",
+    "releaseDate": "2009-11-17",
+    "storyYear": "1998 & 2002",
+    "storySort": 1998.76,
+    "overview": "On-rails shooter that retells RE2 and Code: Veronica, plus \"Operation Javier\", a new 2002 Leon and Krauser mission in South America.",
+    "ps5": {
+      "how": "PS3 cloud streaming only",
+      "upgrade": null,
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": null,
+      "arabicDub": null,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "PS3 version reported on PS Plus Premium cloud (Japan launch list 2022); current status unverified.",
+      "sources": []
+    }
+  },
+  {
+    "kind": "spinoff",
+    "parent": null,
+    "developer": "Slant Six Games",
+    "publisher": "Capcom",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/5/52/OperationRaccoonCity.jpg",
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "dy4sUsldPlc",
+    "gameplayId": null,
+    "supporting": [],
+    "related": [
+      "re2o",
+      "re3o"
+    ],
+    "versions": [
+      {
+        "name": "PS3/360/PC",
+        "year": 2012,
+        "kind": "original",
+        "ps": "PS3",
+        "sameStory": "no",
+        "notes": "Delisted from Steam."
+      }
+    ],
+    "comparison": [],
+    "recommendedVersion": "",
+    "needPrevious": "",
+    "newPlayer": "Story relevance: none (non-canon). Skip unless curious.",
+    "ratings": {
+      "metacritic": 52,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-operation-raccoon-city/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": {
+      "main": 6,
+      "extras": 8.2,
+      "completionist": 16.7,
+      "url": "https://howlongtobeat.com/game/7739",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "HowLongToBeat",
+        "url": "https://howlongtobeat.com/game/7739"
+      }
+    ],
+    "id": "op-raccoon",
+    "title": "Resident Evil: Operation Raccoon City",
+    "short": "Operation Raccoon City",
+    "releaseDate": "2012-03-20",
+    "storyYear": "1998 (Sep, non-canon)",
+    "storySort": 1998.74,
+    "overview": "Squad shooter where an Umbrella Security Service team works during the Raccoon City outbreak. Officially non-canon.",
+    "ps5": {
+      "how": "Not on PS5",
+      "upgrade": null,
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": null,
+      "arabicDub": null,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "PS3 only; not found in PS Plus Premium cloud (unverified).",
+      "sources": []
+    }
+  },
+  {
+    "kind": "spinoff",
+    "parent": null,
+    "developer": "NeoBards Entertainment",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/952070/library_600x900.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/952070/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952070/ss_d0a4e8d7ad132b84dcfa81b159e9966546a3c4d8.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952070/ss_43b2e9f4a8ae4669bba7aec19c5c05abcbfa61da.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952070/ss_3cad66e33d8bb3030e958a48a236bb1d65031c0e.1920x1080.jpg"
+    ],
+    "trailerId": "ASax53Pk6Mg",
+    "gameplayId": null,
+    "supporting": [],
+    "related": [
+      "re3r"
+    ],
+    "versions": [
+      {
+        "name": "PS4 (with RE3 2020)",
+        "year": 2020,
+        "kind": "original",
+        "ps": "PS4",
+        "sameStory": "no",
+        "notes": "Online only."
+      }
+    ],
+    "comparison": [],
+    "recommendedVersion": "",
+    "needPrevious": "",
+    "newPlayer": "Story relevance: minimal. Multiplayer only.",
+    "ratings": {
+      "metacritic": 64,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-resistance/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": {
+      "main": 1.1,
+      "extras": 36.1,
+      "completionist": 66.3,
+      "url": "https://howlongtobeat.com/game/76473",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "Steam app 952070",
+        "url": "https://store.steampowered.com/app/952070/"
+      }
+    ],
+    "id": "resistance",
+    "title": "Resident Evil Resistance",
+    "short": "Resistance",
+    "releaseDate": "2020-04-03",
+    "storyYear": "1998 (side, minimal)",
+    "storySort": 1998.7,
+    "overview": "Asymmetric 4-vs-1 online game: survivors escape traps set by a Mastermind. Bundled with Resident Evil 3 (2020).",
+    "ps5": {
+      "how": "PS4 via backward compatibility",
+      "upgrade": "No PS5 upgrade",
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": false,
+      "arabicDub": false,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "PS4 game bundled with RE3 (2020); runs on PS5 via backward compatibility. Online server status in Dec 2026 unverified.",
+      "sources": [
+        "https://www.metacritic.com/game/resident-evil-resistance/"
+      ]
+    }
+  },
+  {
+    "kind": "spinoff",
+    "parent": null,
+    "developer": "Capcom, NeoBards Entertainment",
+    "publisher": "Capcom",
+    "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1236300/library_600x900.jpg",
+    "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/1236300/library_hero.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1236300/ss_61a6f9e6ef373c8b769dfb8ad3260e64ede65840.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1236300/ss_a94f4305cc44fb4481e2a53c5a0eca67a2383415.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1236300/ss_003532a57a2080232232e14783db7d686e435c9c.1920x1080.jpg"
+    ],
+    "trailerId": "M_UZXARzNJg",
+    "gameplayId": null,
+    "supporting": [],
+    "related": [],
+    "versions": [
+      {
+        "name": "PS4/PS5",
+        "year": 2022,
+        "kind": "original",
+        "ps": "PS5",
+        "sameStory": "no",
+        "notes": "Service ended 29 June 2025."
+      }
+    ],
+    "comparison": [],
+    "recommendedVersion": "",
+    "needPrevious": "",
+    "newPlayer": "Story relevance: none. No longer playable.",
+    "ratings": {
+      "metacritic": null,
+      "metacriticUrl": "https://www.metacritic.com/game/resident-evil-reverse/",
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "No Metascore shown. OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": {
+      "main": 2.1,
+      "extras": 3.6,
+      "completionist": 6.3,
+      "url": "https://howlongtobeat.com/game/88135",
+      "dlc": []
+    },
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [
+      {
+        "label": "Gematsu (end of service)",
+        "url": "https://gematsu.com/2025/02/resident-evil-reverse-to-end-service-on-june-30"
+      }
+    ],
+    "id": "re-verse",
+    "title": "Resident Evil Re:Verse",
+    "short": "Re:Verse",
+    "releaseDate": "2022-10-28",
+    "storyYear": "Non-canon",
+    "storySort": null,
+    "overview": "Online deathmatch with series characters. Shipped with Resident Evil Village.",
+    "ps5": {
+      "how": "Not on PS5",
+      "upgrade": null,
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": null,
+      "arabicDub": null,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "Servers shut down 29 June 2025; removed from stores 3 March 2025.",
+      "sources": [
+        "https://gematsu.com/2025/02/resident-evil-reverse-to-end-service-on-june-30"
+      ]
+    }
+  },
+  {
+    "kind": "spinoff",
+    "parent": null,
+    "developer": "Capcom, Digital Frontier",
+    "publisher": "Sony Pictures",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/a/a1/BioDPoster.jpg",
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "5Rpob-xQX_A",
+    "gameplayId": null,
+    "supporting": [],
+    "related": [],
+    "versions": [],
+    "comparison": [],
+    "recommendedVersion": "",
+    "needPrevious": "",
+    "newPlayer": "Story relevance: medium (canon; links to RE5 via WilPharma/T-virus market). Optional.",
+    "ratings": {
+      "metacritic": null,
+      "metacriticUrl": null,
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": null,
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [],
+    "ps5": {
+      "how": "Not on PS5",
+      "upgrade": null,
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": null,
+      "arabicDub": null,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "Film/series — not a game. Watch on video services.",
+      "sources": []
+    },
+    "id": "degeneration",
+    "title": "Resident Evil: Degeneration (CGI film)",
+    "short": "Degeneration",
+    "releaseDate": "2008-10-17",
+    "storyYear": "2005",
+    "storySort": 2005.5,
+    "protagonists": [
+      "leon",
+      "claire"
+    ],
+    "overview": "CGI film: Leon and Claire face an outbreak at Harvardville Airport."
+  },
+  {
+    "kind": "spinoff",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Sony Pictures",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/b/bd/BioDamnationPoster.jpg",
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "MNK1qT7RGvc",
+    "gameplayId": null,
+    "supporting": [
+      "Ada Wong"
+    ],
+    "related": [],
+    "versions": [],
+    "comparison": [],
+    "recommendedVersion": "",
+    "needPrevious": "",
+    "newPlayer": "Story relevance: medium (canon; follows RE4 Plaga story, before RE6).",
+    "ratings": {
+      "metacritic": null,
+      "metacriticUrl": null,
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": null,
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [],
+    "ps5": {
+      "how": "Not on PS5",
+      "upgrade": null,
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": null,
+      "arabicDub": null,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "Film/series — not a game. Watch on video services.",
+      "sources": []
+    },
+    "id": "damnation",
+    "title": "Resident Evil: Damnation (CGI film)",
+    "short": "Damnation",
+    "releaseDate": "2012-10-27",
+    "storyYear": "2011",
+    "storySort": 2011.3,
+    "protagonists": [
+      "leon"
+    ],
+    "overview": "CGI film: Leon in an Eastern European civil war where Plagas are used as weapons."
+  },
+  {
+    "kind": "spinoff",
+    "parent": null,
+    "developer": "Marza Animation Planet",
+    "publisher": "Sony Pictures",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/0/00/Biohazard_vendetta_poster.jpg",
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "Uw2Styd2RAU",
+    "gameplayId": null,
+    "supporting": [
+      "Rebecca Chambers"
+    ],
+    "related": [],
+    "versions": [],
+    "comparison": [],
+    "recommendedVersion": "",
+    "needPrevious": "",
+    "newPlayer": "Story relevance: low–medium (canon; set after RE6).",
+    "ratings": {
+      "metacritic": null,
+      "metacriticUrl": null,
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": null,
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [],
+    "ps5": {
+      "how": "Not on PS5",
+      "upgrade": null,
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": null,
+      "arabicDub": null,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "Film/series — not a game. Watch on video services.",
+      "sources": []
+    },
+    "id": "vendetta",
+    "title": "Resident Evil: Vendetta (CGI film)",
+    "short": "Vendetta",
+    "releaseDate": "2017-05-27",
+    "storyYear": "2014",
+    "storySort": 2014.5,
+    "protagonists": [
+      "chris",
+      "leon"
+    ],
+    "overview": "CGI film: Chris, Leon and Rebecca hunt a bio-terrorist in New York."
+  },
+  {
+    "kind": "spinoff",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Netflix",
+    "cover": null,
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "P-js-Eww1OI",
+    "gameplayId": null,
+    "supporting": [],
+    "related": [],
+    "versions": [],
+    "comparison": [],
+    "recommendedVersion": "",
+    "needPrevious": "",
+    "newPlayer": "Story relevance: low–medium (canon). Cover image unverified (none on Wikipedia).",
+    "ratings": {
+      "metacritic": null,
+      "metacriticUrl": null,
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": null,
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [],
+    "ps5": {
+      "how": "Not on PS5",
+      "upgrade": null,
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": null,
+      "arabicDub": null,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "Film/series — not a game. Watch on video services.",
+      "sources": []
+    },
+    "id": "infinite-darkness",
+    "title": "Resident Evil: Infinite Darkness (CGI series)",
+    "short": "Infinite Darkness",
+    "releaseDate": "2021-07-08",
+    "storyYear": "2006",
+    "storySort": 2006.5,
+    "protagonists": [
+      "leon",
+      "claire"
+    ],
+    "overview": "Four-episode Netflix CGI series: Leon investigates a White House hacking incident; Claire investigates a refugee mystery."
+  },
+  {
+    "kind": "spinoff",
+    "parent": null,
+    "developer": "Capcom",
+    "publisher": "Sony Pictures",
+    "cover": "https://upload.wikimedia.org/wikipedia/en/4/4f/Resident_Evil_-_Death_Island.png",
+    "hero": null,
+    "screenshots": [],
+    "trailerId": "L-vkuA8oqMY",
+    "gameplayId": null,
+    "supporting": [],
+    "related": [],
+    "versions": [],
+    "comparison": [],
+    "recommendedVersion": "",
+    "needPrevious": "",
+    "newPlayer": "Story relevance: low–medium (canon; set before RE7).",
+    "ratings": {
+      "metacritic": null,
+      "metacriticUrl": null,
+      "opencritic": null,
+      "opencriticUrl": null,
+      "user": null,
+      "userSource": null,
+      "userUrl": null,
+      "note": "OpenCritic + user score unverified."
+    },
+    "difficulty": null,
+    "beginner": null,
+    "difficultyModes": [],
+    "recommendedDifficulty": "",
+    "beforeYouStart": [],
+    "hltb": null,
+    "chapters": {
+      "official": false,
+      "label": "Areas (unofficial)",
+      "items": []
+    },
+    "campaignsNote": "",
+    "sources": [],
+    "ps5": {
+      "how": "Not on PS5",
+      "upgrade": null,
+      "resolution": null,
+      "fps": null,
+      "fps120": false,
+      "rayTracing": false,
+      "hdr": false,
+      "haptics": false,
+      "triggers": false,
+      "sizeGB": null,
+      "psvr2": "No",
+      "arabicSubs": null,
+      "arabicDub": null,
+      "camera": null,
+      "aimAssist": null,
+      "accessibility": null,
+      "notes": "Film/series — not a game. Watch on video services.",
+      "sources": []
+    },
+    "id": "death-island",
+    "title": "Resident Evil: Death Island (CGI film)",
+    "short": "Death Island",
+    "releaseDate": "2023-07-07",
+    "storyYear": "2015",
+    "storySort": 2015.5,
+    "protagonists": [
+      "leon",
+      "chris",
+      "jill",
+      "claire",
+      "rebecca"
+    ],
+    "overview": "CGI film: the main heroes meet on Alcatraz Island. The first time Leon, Chris, Jill, Claire and Rebecca appear together."
+  }
+]
