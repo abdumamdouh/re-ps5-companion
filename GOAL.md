@@ -11,8 +11,8 @@ commits, pushes, redeploys to Vercel.
 | 1 | Research: games DB (versions, dates, story year, HLTB, ratings, PS5 tech, difficulty modes, chapters) | not started | |
 | 2 | Research: PS Plus availability (US/UK/SA/AE) + official PS Store prices | not started | |
 | 3 | Research: Egyptian stores (playpack.store first) prices + shared-account rules | not started | |
-| 4 | Research: YouTube recaps (Arabic + English), real IDs, durations, channels | not started | |
-| 5 | App shell: dark RE theme, nav (12 sections), state + localStorage, export/import/reset, EN/AR RTL | not started | |
+| 4 | Research: YouTube recaps (Arabic + English), real IDs, durations, channels | done | 50 oEmbed-verified videos + 25 characters | |
+| 5 | App shell: dark RE theme, nav (12 sections), state + localStorage, export/import/reset, EN/AR RTL | done | | |
 | 6 | Dashboard + My Journey (4 modes, mark complete, continue) | not started | |
 | 7 | All Games + game detail drawer (versions, PS5 tech, difficulty, before-you-start) | not started | |
 | 8 | Story Timeline + Watchlist (total watch time, mark watched, embed) | not started | |
@@ -25,3 +25,4 @@ commits, pushes, redeploys to Vercel.
 ## Carry-forward
 
 ## Loop log
+- 2026-12-08 tick 1: scaffolded repo, schema, 4 research agents, all 12 pages coded (awaiting games/prices data); repo pushed public.

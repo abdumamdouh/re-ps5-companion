@@ -1,12 +1,34 @@
-# React + Vite
+# Resident Evil — PS5 Playthrough Companion
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal, research-backed companion for playing the Resident Evil series on PS5 as a newcomer.
+Built with React + Vite. No backend: your progress is saved in your browser (localStorage) with JSON export/import.
 
-Currently, two official plugins are available:
+## Sections
+Dashboard · My Journey (4 modes) · All Games · Story Timeline · Watchlist · Mission Tracker ·
+PlayStation Plus · Prices & Deals · Buying Planner · Characters · Game Comparison · Settings (EN / AR-RTL).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Data (edit without touching code)
+All research lives in `src/data/*.json` — schema in `src/data/SCHEMA.md`.
 
-## Expanding the ESLint configuration
+| File | What |
+| --- | --- |
+| `games-modern.json`, `games-classic.json` | Game DB: versions, PS5 tech, difficulty, HLTB, chapters |
+| `psplus.json` | PS Plus catalog per region, PS Store prices, bundles |
+| `stores.json` | Egyptian store offers (EGP) + shared-account guide |
+| `videos.json` | Verified YouTube recaps / guides (Arabic + English) |
+| `characters.json` | Characters, arcs (spoiler-gated), orgs / viruses / places |
+| `journeys.js` | The 4 journey modes |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Research snapshot: **2026-12-08**. Prices and PS Plus catalogs are **not live** — every entry carries its verification date and source.
+
+## Run
+```bash
+npm install
+npm run dev
+```
+
+## Build loop
+`GOAL.md` is the backlog. It is drained with `/loop` (pattern from the agents repo `implement-feature-loop` blueprint):
+pick next item → build → verify in browser → update GOAL.md → commit → push → `vercel --prod`.
+
+Fan-made. Not affiliated with Capcom or Sony Interactive Entertainment. Game art © Capcom.
