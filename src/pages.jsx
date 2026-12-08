@@ -435,7 +435,7 @@ export function Planner() {
           </section>
         ))}
       </div>
-      <p className="small muted"><Info size={12} /> Cheapest uses shared accounts only if you allow them. Ownership excludes shared accounts and follows your format choice. Complete prefers editions bundling story DLC. PS Store prices are converted with your USD→EGP rate (SAR/AED pegs; GBP ≈ 1.27 USD). “Edition” preference is informational — offers are matched to whatever editions were verified.</p>
+      <p className="small muted"><Info size={12} /> Cheapest uses shared accounts only if you allow them. Ownership excludes shared accounts and follows your format choice. Complete prefers editions bundling story DLC. PS Store prices are converted with your USD→EGP rate (SAR/AED pegs; GBP ≈ 1.27 USD). Edition: Gold/Deluxe picks that edition when a verified offer exists, otherwise the cheapest edition.</p>
     </div>
   )
 }

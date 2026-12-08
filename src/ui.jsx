@@ -1,7 +1,7 @@
 import { useState, createContext, useContext } from 'react'
 import { X, Play, Eye, Check, ExternalLink, Gamepad2, Clock, Star, ShoppingCart, Tv, AlertTriangle, MonitorPlay } from 'lucide-react'
 import { gameById, games, characters } from './data/index.js'
-import { videosFor, candidates, psEntries, fmtEgp, fmtMin, vidMin, year } from './lib.js'
+import { videosFor, candidates, psEntries, fmtEgp, fmtMin, year } from './lib.js'
 import { t } from './i18n.js'
 
 export const Ctx = createContext(null)
@@ -248,4 +248,3 @@ export const Fact = ({ k, v, src }) => (v == null || v === '' ? null : <div clas
 
 export const Sources = ({ list }) => list?.length ? <details className="sources"><summary>Sources ({list.length})</summary><ul>{list.map((s, i) => <li key={i}><Src href={s.url}>{s.label || s.url}</Src></li>)}</ul></details> : null
 
-export const minutesOf = vidMin

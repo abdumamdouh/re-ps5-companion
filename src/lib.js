@@ -1,4 +1,5 @@
 import { games, gameById, psplus, stores, videos, toMin } from './data/index.js'
+export { toMin as vidMin }
 import { MODES } from './data/journeys.js'
 
 export const steps = (mode) => MODES[mode].steps().filter((s) => gameById[s.id]).map((s) => ({ ...s, game: gameById[s.id] }))
@@ -25,7 +26,6 @@ export const recapsFor = (gameId, lang) => {
   const r = videosFor(gameId).filter((v) => v.kind?.startsWith('recap'))
   return [...r.filter((v) => v.lang === lang), ...r.filter((v) => v.lang !== lang)]
 }
-export const vidMin = toMin
 
 // All purchase candidates for a game, normalised to EGP.
 export function candidates(gameId, s) {
@@ -74,7 +74,11 @@ export function plan(state, strategy) {
       const parentRow = rows.find((r) => r.g.id === g.parent)
       if (parentRow?.best && hasDlc(parentRow.best)) { rows.push({ g, status: 'included', egp: 0, note: `In ${parentRow.best.label}` }); continue }
     }
-    const pool = STRATEGIES[strategy].pick(candidates(g.id, s).filter((c) => !c.bundle), s, g)
+    let pool = STRATEGIES[strategy].pick(candidates(g.id, s).filter((c) => !c.bundle), s, g)
+    if (s.edition !== 'standard') {
+      const want = pool.filter((c) => new RegExp(s.edition, 'i').test(`${c.edition} ${c.label}`))
+      if (want.length) pool = want // fall back to any edition when the preferred one was not found
+    }
     const best = pool[0]
     rows.push({ g, status: best ? 'buy' : 'unverified', egp: best?.egp ?? null, best, alts: pool.slice(1, 4) })
   }
