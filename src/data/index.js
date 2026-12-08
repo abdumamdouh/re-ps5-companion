@@ -3,7 +3,12 @@
 const files = import.meta.glob('./*.json', { eager: true, import: 'default' })
 const get = (name, fallback) => files[`./${name}.json`] ?? fallback
 
-export const games = [...get('games-modern', []), ...get('games-classic', [])]
+const raw = [...get('games-modern', []), ...get('games-classic', [])]
+// DLC without its own art borrows the parent's cover/hero so cards never render empty
+export const games = raw.map((g) => {
+  const p = g.parent && raw.find((x) => x.id === g.parent)
+  return p ? { ...g, cover: g.cover ?? p.cover, hero: g.hero ?? p.hero, screenshots: g.screenshots?.length ? g.screenshots : p.screenshots } : g
+})
 export const gameById = Object.fromEntries(games.map((g) => [g.id, g]))
 export const psplus = get('psplus', { verified: null, entries: [], storePrices: [], bundles: [], tiers: {} })
 export const stores = get('stores', { verified: null, stores: [], offers: [] })
