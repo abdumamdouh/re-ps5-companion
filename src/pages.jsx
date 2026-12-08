@@ -55,7 +55,7 @@ export function Dashboard() {
               <div className="row wrap">
                 <Tag><Clock size={12} /> {g.hltb?.main ?? '?'}h main story</Tag>
                 <Tag>Difficulty {g.difficulty?.overall ?? '?'}/10 (est.)</Tag>
-                <Tag tone={ps ? 'ok' : ''}>{ps ? `In your PS Plus ${s.tier}` : s.tier === 'none' ? 'No PS Plus set' : `Not in PS Plus ${s.tier} (${s.region})`}</Tag>
+                <Tag tone={ps ? 'ok' : ''}>{ps ? `In your PS Plus ${s.tier}` : s.tier === 'none' ? 'PS Plus tier not set (Settings)' : `Not in PS Plus ${s.tier} (${s.region})`}</Tag>
                 {state.owned[g.id] ? <Tag tone="ok">Owned</Tag> : best && <Tag tone="red">Best: {fmtEgp(best.egp)} · {best.src}</Tag>}
               </div>
               <div className="row wrap">
@@ -80,7 +80,7 @@ export function Dashboard() {
           <h3><Eye size={18} /> {t(s.lang, 'Watch next')}</h3>
           {nextWatch ? <>
             <p className="small">{short(nextWatch.game)} — {nextWatch.why}</p>
-            {recap ? <VideoCard v={recap} /> : <p className="muted">No verified recap yet.</p>}
+            {recap ? <VideoCard v={recap} /> : <p className="muted">No verified recap for this game yet. Use “Search YouTube” on the Watchlist page.</p>}
             <button className="btn btn-sm btn-ghost" onClick={() => app.set('games', nextWatch.id, 'done')}><Check size={14} /> Mark {short(nextWatch.game)} as understood</button>
           </> : <p className="muted">No recaps left in this journey.</p>}
         </section>
@@ -90,7 +90,7 @@ export function Dashboard() {
             <p><b>{playing.title}</b></p>
             {(() => { const it = playing.chapters?.items ?? []; const d = it.filter((c) => ['done', 'skipped'].includes(state.chapters[`${playing.id}:${c.n}`])).length; return <Progress value={it.length ? (d / it.length) * 100 : 0} label={`${d}/${it.length} ${playing.chapters?.label ?? 'chapters'}`} /> })()}
             <button className="btn btn-sm" onClick={() => app.go('missions', playing.id)}>Open mission tracker</button>
-          </> : <p className="muted">Set a game to “In Progress” to see it here.</p>}
+          </> : <p className="muted">No game in progress. Open your next game and tap “In Progress”.</p>}
           {nextStep && <p className="small">Next journey step: <Act act={nextStep.act} /> {short(nextStep.game)}</p>}
         </section>
       </div>
@@ -102,7 +102,7 @@ export function Dashboard() {
       </section>
       <section>
         <h3><Crown size={18} /> In your subscription ({s.tier === 'none' ? 'no PS Plus set' : `${s.tier}, ${s.region}`})</h3>
-        <div className="chips">{subGames.length ? subGames.map((x) => <button key={x.id} className="chip" onClick={() => app.openGame(x.id)}>{short(x)}</button>) : <span className="muted small">None — set your tier and region in Settings.</span>}</div>
+        <div className="chips">{subGames.length ? subGames.map((x) => <button key={x.id} className="chip" onClick={() => app.openGame(x.id)}>{short(x)}</button>) : <span className="muted small">No games — set your PS Plus tier and region in Settings.</span>}</div>
       </section>
     </div>
   )
@@ -156,7 +156,7 @@ function StepCard({ st, i, prev, next }) {
           <div className="small muted">{prev && <>← {short(prev.game)} </>}{next && <> · next → {short(next.game)}</>}</div>
           <div className="row wrap">
             <button className={`btn btn-sm ${done ? 'btn-ok' : ''}`} onClick={() => app.set('games', g.id, done ? 'not' : 'done')}><Check size={14} />{done ? 'Completed' : 'Mark completed'}</button>
-            <button className="btn btn-sm btn-ghost" onClick={() => (watch && recap ? app.openVideo(recap) : app.openGame(g.id))}>{watch ? 'Watch recap' : 'Continue'} <ChevronRight size={14} /></button>
+            <button className="btn btn-sm btn-ghost" onClick={() => (watch && recap ? app.openVideo(recap) : app.openGame(g.id))}>{watch ? 'Watch recap' : 'Open details'} <ChevronRight size={14} /></button>
           </div>
         </div>
       </div>
@@ -196,7 +196,7 @@ export function AllGames() {
             {state.games[g.id] === 'done' && <span className="gcard-badge"><Check size={14} /></span>}
           </button>
         ))}
-        {!list.length && <p className="muted">Nothing here yet.</p>}
+        {!list.length && <p className="muted">No games in this list. Open a game, then set its status, mark it owned, or add it to your wishlist.</p>}
       </div>
       {(upcoming.announced?.length > 0 || upcoming.rumors?.length > 0) && <section className="card pad">
         <h3>Upcoming</h3>

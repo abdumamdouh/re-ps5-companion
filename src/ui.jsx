@@ -154,7 +154,7 @@ export function GameDrawer({ id, onClose }) {
               <p className="muted small">{g.developer} · {g.publisher}</p>
               <StatusPicker id={g.id} />
               <div className="row wrap" style={{ marginTop: 8 }}>
-                <button className={`btn btn-sm ${state.owned[g.id] ? 'btn-ok' : 'btn-ghost'}`} onClick={() => toggle('owned', g.id)}>{state.owned[g.id] ? '✓ Owned' : 'I own this'}</button>
+                <button className={`btn btn-sm ${state.owned[g.id] ? 'btn-ok' : 'btn-ghost'}`} onClick={() => toggle('owned', g.id)}>{state.owned[g.id] ? '✓ Owned' : 'Mark as owned'}</button>
                 <button className={`btn btn-sm ${state.wishlist[g.id] ? 'btn-ok' : 'btn-ghost'}`} onClick={() => toggle('wishlist', g.id)}>{state.wishlist[g.id] ? '♥ Wishlisted' : '♡ Wishlist'}</button>
               </div>
             </div>
@@ -222,12 +222,12 @@ export function GameDrawer({ id, onClose }) {
             {g.beforeYouStart?.length > 0 && <div className="callout"><b>Before you start</b><ul>{g.beforeYouStart.map((x, i) => <li key={i}>{x}</li>)}</ul></div>}
           </>}
           {tab === 'missions' && <ChapterList g={g} />}
-          {tab === 'media' && <div className="grid-videos">{vids.length ? vids.map((v) => <VideoCard key={v.youtubeId} v={v} />) : <p className="muted">No verified videos for this title yet.</p>}</div>}
+          {tab === 'media' && <div className="grid-videos">{vids.length ? vids.map((v) => <VideoCard key={v.youtubeId} v={v} />) : <p className="muted">No verified videos for this game yet.</p>}</div>}
           {tab === 'buy' && <>
             <h4>PlayStation Plus</h4>
-            {ps.length ? <div className="facts">{ps.map((e, i) => <Fact key={i} k={`${e.region} · ${e.edition ?? ''}`} v={`${e.tier} (${e.status})${e.removal ? ' · leaves ' + e.removal : ''}`} src={e.source} />)}</div> : <p className="muted">No PS Plus record found.</p>}
+            {ps.length ? <div className="facts">{ps.map((e, i) => <Fact key={i} k={`${e.region} · ${e.edition ?? ''}`} v={`${e.tier} (${e.status})${e.removal ? ' · leaves ' + e.removal : ''}`} src={e.source} />)}</div> : <p className="muted">Not found in any PS Plus catalog we checked (2026-12-08).</p>}
             <h4>Offers (best first, {s.region} store prices converted at 1 USD = {s.usdToEgp} EGP)</h4>
-            {cands.length ? <div className="offers">{cands.map((c, i) => <Offer key={i} c={c} />)}</div> : <p className="muted">No verified offers.</p>}
+            {cands.length ? <div className="offers">{cands.map((c, i) => <Offer key={i} c={c} />)}</div> : <p className="muted">No verified offers. Check the PS Store page for your region.</p>}
           </>}
         </div>
       </aside>
