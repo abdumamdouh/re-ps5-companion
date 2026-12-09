@@ -1,0 +1,200 @@
+version: 1
+source: tutorial.beats.yaml
+style: clean
+scenes:
+- beat: 0
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: title
+    text: How to use the RE PS5 Companion
+    style: hero
+    at:
+      t: 0.3
+      dur: 3.0
+- beat: 1
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: lower_third
+    text: Dashboard
+    sub: Step 1 of 12
+    at:
+      t: 0.4
+      dur: 2.6
+- beat: 2
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+- beat: 3
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: lower_third
+    text: My Journey
+    sub: Step 2 of 12
+    at:
+      t: 0.4
+      dur: 2.6
+- beat: 4
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: lower_third
+    text: Four modes
+    sub: Step 3 of 12
+    at:
+      t: 0.4
+      dur: 2.6
+- beat: 5
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: lower_third
+    text: Game profile
+    sub: Step 4 of 12
+    at:
+      t: 0.4
+      dur: 2.6
+- beat: 6
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: lower_third
+    text: Watchlist
+    sub: Step 5 of 12
+    at:
+      t: 0.4
+      dur: 2.6
+- beat: 7
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: lower_third
+    text: Mission Tracker
+    sub: Step 6 of 12
+    at:
+      t: 0.4
+      dur: 2.6
+- beat: 8
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: lower_third
+    text: PlayStation Plus
+    sub: Step 7 of 12
+    at:
+      t: 0.4
+      dur: 2.6
+- beat: 9
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: lower_third
+    text: Prices & Deals
+    sub: Step 8 of 12
+    at:
+      t: 0.4
+      dur: 2.6
+- beat: 10
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: lower_third
+    text: Buying Planner
+    sub: Step 9 of 12
+    at:
+      t: 0.4
+      dur: 2.6
+- beat: 11
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: lower_third
+    text: Characters
+    sub: Step 10 of 12
+    at:
+      t: 0.4
+      dur: 2.6
+- beat: 12
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: lower_third
+    text: Game Comparison
+    sub: Step 11 of 12
+    at:
+      t: 0.4
+      dur: 2.6
+- beat: 13
+  action: keep
+  color_grade: none
+  transition_out:
+    type: cut
+    dur: 0.0
+  overlays:
+  - type: lower_third
+    text: Settings
+    sub: Step 12 of 12
+    at:
+      t: 0.4
+      dur: 2.6
+- beat: 14
+  action: keep
+  color_grade: none
+  transition_out:
+    type: fadeblack
+    dur: 0.6
+  overlays:
+  - type: title
+    text: re-ps5-companion.vercel.app
+    style: hero
+    at:
+      t: 0.3
+      dur: 3.4
+music_cues:
+- at:
+    beat: 0
+    t: 0.0
+  gain: -10
+logo_sting:
+  at: end
+  dur: 1.0
